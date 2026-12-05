@@ -27,7 +27,7 @@ button{cursor:pointer}
 button:hover{border-color:#3f4c66}
 button.primary{background:#1d3a2c;border-color:#2f6b4f;color:#bdf0d0}
 button.ghost{background:transparent}
-.spacer{flex:1}
+.actions{display:flex;gap:8px;margin-left:auto;flex-wrap:nowrap}
 .page{display:flex;flex-direction:column;gap:14px;padding:14px}
 .wrap{display:grid;grid-template-columns:minmax(0,1fr) 400px;gap:14px;align-items:start}
 @media(max-width:1150px){.wrap{grid-template-columns:1fr}.wrap>section:nth-child(2){order:-1}}
@@ -206,9 +206,10 @@ tr.sep td{background:#151a24;color:var(--muted);font-size:11px;text-align:left;l
   </select></label>
   <button id="srcbtn">Sources</button>
   <button id="wbtn">Setup</button>
-  <div class="spacer"></div>
-  <button class="primary" id="bis">Best in slot</button>
-  <button class="ghost" id="clear">Clear build</button>
+  <div class="actions">
+    <button class="primary" id="bis">Best in slot</button>
+    <button class="ghost" id="clear">Clear build</button>
+  </div>
 </header>
 
 <div class="pop" id="srcpop">
