@@ -17,17 +17,18 @@
 html{height:100%}
 body{margin:0;min-height:100%}
 body{background:var(--bg);color:var(--text);font:13.5px/1.45 "Segoe UI",system-ui,-apple-system,sans-serif}
-header{display:flex;gap:12px;align-items:flex-end;flex-wrap:wrap;padding:10px 16px;background:var(--panel);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:50}
+header{display:flex;gap:8px;align-items:flex-end;flex-wrap:wrap;padding:8px 12px;background:var(--panel);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:50}
 #srcbtn{white-space:nowrap}
-header h1{font-size:15px;margin:0 10px 2px 0;letter-spacing:.4px;font-weight:600}
+header h1{font-size:15px;margin:0 6px 1px 0;white-space:nowrap;letter-spacing:.4px;font-weight:600}
 label.f{display:flex;flex-direction:column;gap:2px;font-size:10.5px;letter-spacing:.7px;color:var(--muted);text-transform:uppercase}
+@media(min-width:1200px){.actions{margin-left:auto}}
 select,input[type=range],input[type=number],button{font:inherit;color:var(--text);background:var(--panel2);border:1px solid var(--line);border-radius:6px;padding:5px 8px}
 input[type=number]{width:88px}
 button{cursor:pointer}
 button:hover{border-color:#3f4c66}
 button.primary{background:#1d3a2c;border-color:#2f6b4f;color:#bdf0d0}
 button.ghost{background:transparent}
-.actions{display:flex;gap:8px;margin-left:auto;flex-wrap:nowrap}
+.actions{display:flex;gap:6px;flex-wrap:nowrap}
 .page{display:flex;flex-direction:column;gap:14px;padding:14px}
 .wrap{display:grid;grid-template-columns:minmax(0,1fr) 400px;gap:14px;align-items:start}
 @media(max-width:1150px){.wrap{grid-template-columns:1fr}.wrap>section:nth-child(2){order:-1}}
