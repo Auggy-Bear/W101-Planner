@@ -202,7 +202,6 @@ tr.sep td{background:#151a24;color:var(--muted);font-size:11px;text-align:left;l
   </select></label>
   <label class="f">Optimiser<select id="opt">
     <option value="set">Set search — thorough</option>
-    <option value="greedy">Greedy — fast</option>
   </select></label>
   <label class="f">Picks<select id="keep">
     <option value="0">Replace all</option>
@@ -369,14 +368,14 @@ const MINDEFS = [
 const state = {
   schoolIndex: SCHOOLS.indexOf('Life'),
   typeIndex: 0,
-  level: 170,
+  level: MAX_LEVEL,
   weights: {},
   order: PRIORITY_DEFS.map(x => x[0]),
   enabled: {},
   locked: {},
   excluded: new Set(),
   query: '',
-  filters: {hideRetired:false, tradeable:false, auctionable:false, seasonalOff:false, hideBadges:false, hidePvp:false, world:'', minItemLevel:0},
+  filters: {hideRetired:false, tradeable:false, auctionable:false, seasonalOff:false, hideBadges:false, hidePvp:true, world:'', minItemLevel:0},
   slotRanges: null,
   listLimit: 250,
   listKey: '',
@@ -915,7 +914,7 @@ function restoreState(){
   }
   if (d.caps && typeof d.caps === 'object') Object.assign(state.caps, d.caps);
   if (d.mins && typeof d.mins === 'object') Object.assign(state.mins, d.mins);
-  if (d.optimizer === 'greedy' || d.optimizer === 'set') state.optimizer = d.optimizer;
+  if (d.optimizer === 'set') state.optimizer = d.optimizer;
   if (typeof d.goal === 'string') state.goal = d.goal;
   if (typeof d.keepPicks === 'boolean') state.keepPicks = d.keepPicks;
 
@@ -2186,8 +2185,8 @@ function bestInSlot(){
     renderSlots(); renderTotals();
   };
 
-  // A greedy left-to-right pass, used as a starting point and as fast mode.
-  const greedyFill = () => {
+  // Left-to-right seed pass used as a starting point for thorough search.
+  const seedFill = () => {
     const build = Object.assign({}, fixed);
     let gt = Object.assign({}, start);
     for (const t of open){
@@ -2202,7 +2201,7 @@ function bestInSlot(){
     return build;
   };
 
-  if (state.optimizer === 'greedy'){ finish(evalBuild(greedyFill())); return; }
+  
 
   // Thorough mode. Several starting points, then repeated coordinate ascent
   // until no single-slot change improves the result, then pairwise swaps.
@@ -2212,7 +2211,7 @@ function bestInSlot(){
   for (const t of open){ const rows = rankedByType[t]; if (rows.length) rank1[t] = rows[0].i; }
   starts.push(rank1);
 
-  starts.push(greedyFill());
+  starts.push(seedFill());
 
   if (Object.keys(state.build).length){
     const cur = {};
@@ -2506,7 +2505,7 @@ $('pasteSetup').onclick = () => {
     if (d.school && SCHOOLS.includes(d.school)) state.schoolIndex = SCHOOLS.indexOf(d.school);
     if (Number.isFinite(+d.level)) state.level = Math.max(1, Math.min(MAX_LEVEL, +d.level));
     if (d.goal) state.goal = d.goal;
-    if (d.optimizer) state.optimizer = d.optimizer;
+    state.optimizer = 'set';
     if (typeof d.keepPicks === 'boolean') state.keepPicks = d.keepPicks;
     if (Array.isArray(d.order) && d.order.length) state.order = d.order.slice();
     if (d.enabled && typeof d.enabled === 'object') state.enabled = Object.assign({}, d.enabled);
