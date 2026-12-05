@@ -1,69 +1,55 @@
-# Data
+# Data layout
 
-All captures, the uploadable item database and derived catalogues live here,
-separate from the app versions.
-
-## Layout
+The committed files are the small, reproducible outputs needed to build and run
+the planner:
 
 ```
-items/
-  manifest.json               row counts, sizes and SHA-256 per part
-  amulet.db.gz ... wand.db.gz eight per-type SQLite parts, 3-9 MB each
-raw/
-  Jewels/All/                 9 Ask pages, all jewels
-  Jewels/Pins/                3 Ask pages, all pins
-  Raid/                       2 Ask pages, Category:Raid Items
-  New Since 2025-11-02/       22 item pages for the item DB refresh window
-  Base Values/base_table.txt  base-stat source table
 processed/
-  gems.json                   2,127 gear gems
-  pins.json                   1,218 pins
-  base_stats.json             level 1-180 base stats
-  gem_catalog.csv             flat gem export
-  pins_catalog.csv            flat pin export
-reports/
-  gear_anomalies.xlsx         phantom bases, duplicate-stat groups, raid list
-  wizard101_jewels_pins.xlsx  full jewel/pin validation workbook
-reference/
-  jewel/pin query definitions, property lists, sync notes
+  base_stats.json       Level base-stat tables
+  gems_w404.json        1,990 usable Wizard404 gems
+  pins_w404.json        1,422 usable Wizard404 pins
+  wiki_sources.json     51,516-key source/world overlay (2.8 MB)
 ```
 
-## Uploadable database
+`base_stats.json` is the one retained wiki-derived table. Wizard404 does not
+expose level base-stat progression in the captured API.
 
-`items/` is the full item database split by `item_type` and gzip-compressed. The
-largest part is 9.2 MB, so each file can be uploaded through GitHub's web UI.
+## Local-only inputs
 
-The app builders read the directory directly:
+These are required to recapture or rebuild the data but are not committed:
+
+```
+data/raw/Wizard404 Site/          Wizard404 list captures
+data/raw/Wizard404 Details/       Item detail JSONL + raw responses
+data/raw/Wizard404 Mob Drops/     Mob drops + item_sources.jsonl
+data/items/                       Split wiki SQLite parts for source overlay
+```
+
+The raw captures total roughly 1.7 GB. Keep them outside source control or in a
+release asset.
+
+## Rebuilding the source overlay
+
+If the wiki database under `data/items/` changes:
 
 ```powershell
-cd versions/v2
-python build_app.py
+python tools/build_wiki_source_index.py
 ```
 
-The uncompressed `wizard101_items.db` (~376 MB) is **not needed** for a normal
-build and is not committed. If you need a single SQLite file, concatenate the
-parts or keep the original locally and pass `--db /path/to/wizard101_items.db`.
-`versions/*/db_reader.py` accepts either a DB file or the split directory.
+This produces the committed `data/processed/wiki_sources.json`. The current
+planner reads that index, not the SQLite database.
 
-To regenerate the parts after a database update:
+## Refreshing Wizard404 data
 
-```powershell
-python tools/split_database.py --db /path/to/wizard101_items.db
-```
+1. Recapture the W404 lists under `data/raw/Wizard404 Site/`.
+2. Fetch details with `tools/fetch_wizard404_details.py`.
+3. Fetch mob drops with `tools/fetch_wizard404_mob_drops.py`.
+4. Run `build.py` from the repository root.
 
-## Refreshing catalogues
+The build script regenerates the W404-only jewel catalogues, rebuilds the app,
+and runs `tools/verify_build.py`.
 
-1. Capture wiki pages manually (the wiki blocks automated requests).
-2. Save them under `raw/` using the query definitions in `reference/`.
-3. Run the v2 builders.
+## Reference material
 
-The gem/pin builders read `raw/Jewels/All` and `raw/Jewels/Pins`. The app builder
-also reads `raw/Raid` for the 866 raid-tagged items.
-
-## Reports
-
-The workbooks document:
-
-- 112 phantom level-170 base duplicates removed from the app payload;
-- 6,087 identical-stat groups (20,778 items);
-- 866 raid items, all matched to the database.
+`data/reference/` contains the Wizard404 API notes and data checklist. Large
+capture spreadsheets under `data/reports/` are local-only and ignored.
