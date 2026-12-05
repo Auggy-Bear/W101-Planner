@@ -18,6 +18,7 @@ html{height:100%}
 body{margin:0;min-height:100%}
 body{background:var(--bg);color:var(--text);font:13.5px/1.45 "Segoe UI",system-ui,-apple-system,sans-serif}
 header{display:flex;gap:12px;align-items:flex-end;flex-wrap:wrap;padding:10px 16px;background:var(--panel);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:50}
+#srcbtn{white-space:nowrap}
 header h1{font-size:15px;margin:0 10px 2px 0;letter-spacing:.4px;font-weight:600}
 label.f{display:flex;flex-direction:column;gap:2px;font-size:10.5px;letter-spacing:.7px;color:var(--muted);text-transform:uppercase}
 select,input[type=range],input[type=number],button{font:inherit;color:var(--text);background:var(--panel2);border:1px solid var(--line);border-radius:6px;padding:5px 8px}
@@ -56,6 +57,13 @@ tbody tr:hover{background:#1b2230}
 .pophead button{padding:0 6px;font-size:10px}
 .srow{display:flex;align-items:center;gap:7px;font-size:12px;padding:2px 0}
 .srow .muted{margin-left:auto;font-size:10.5px}
+.srcchip{display:flex;align-items:center;gap:5px;width:100%;text-align:left;background:transparent;border:1px solid #2b3445;border-radius:5px;padding:4px 6px;color:var(--text);font:inherit;font-size:11.5px;cursor:pointer}
+.srcchip .muted{margin-left:auto;font-size:10px}
+.srcchip .srcmark{width:12px;font-weight:700;text-align:center}
+.srcchip.inc{border-color:#3fa66a;background:rgba(63,166,106,.14)}
+.srcchip.exc{border-color:#d05a5a;background:rgba(208,90,90,.14);color:#ffb0b0}
+.srcchip.ign{opacity:.55}
+.srcchip:hover{filter:brightness(1.15)}
 .src{color:var(--muted);font-size:10.5px}
 .drawer{display:none;padding:12px 16px;background:var(--panel);border-bottom:1px solid var(--line);
   position:sticky;top:var(--hh);z-index:40;max-height:calc(100vh - var(--hh) - 8px);overflow:auto}
@@ -96,6 +104,8 @@ tbody tr:hover{background:#1b2230}
 .itemlink{color:var(--accent2);text-decoration:none}
 .itemlink:hover{text-decoration:underline}
 .dupbadge{color:#f0c674;font-size:11px;margin-left:4px;cursor:help}
+.badgebadge{color:#e8a0ff;border:1px solid rgba(232,160,255,.5);border-radius:4px;font-size:9px;padding:0 3px;margin-left:4px;cursor:help}
+.pvptag{color:#ffb28a;border:1px solid rgba(255,178,138,.5);border-radius:4px;font-size:9px;padding:0 3px;margin-left:4px;cursor:help}
 .fchk{display:flex;align-items:center;gap:7px;font-size:12px;padding:3px 0}
 .sock{display:inline-flex;align-items:center;gap:3px;margin-left:8px;font-size:11px}
 .sock i{font-style:normal;color:var(--muted);border:1px solid var(--line);border-radius:4px;padding:0 4px}
@@ -174,7 +184,7 @@ tr.sep td{background:#151a24;color:var(--muted);font-size:11px;text-align:left;l
 <header>
   <h1>Wizard101 Build Planner</h1>
   <label class="f">School<select id="school"></select></label>
-  <label class="f">Level<input type="number" id="lvl" min="1" max="180" value="170"></label>
+  <label class="f">Level<input type="number" id="lvl" min="1" value="170"></label>
   <label class="f">Goal<select id="goal">
     <option value="score">Balanced (weights)</option>
     <option value="damage">Max damage</option>
@@ -207,10 +217,10 @@ tr.sep td{background:#151a24;color:var(--muted);font-size:11px;text-align:left;l
 
 <div class="pop" id="srcpop">
   <div class="pophead"><span>Include sources</span>
-    <span><button id="srcAll">all</button> <button id="srcNone">none</button></span></div>
+    <span><button id="srcAll">all +</button> <button id="srcNone">clear</button></span></div>
   <div id="srcgrid"></div>
-  <div class="hint">An item is kept if any of its sources is ticked, so excluding
-    Card Pack hides pack-only gear but keeps items that also drop or craft.</div>
+  <div class="hint">Click to cycle include, exclude, ignore. Excludes win; multiple
+    includes are OR.</div>
 </div>
 
 <div class="drawer" id="drawer">
@@ -305,17 +315,22 @@ const SCHOOLS = DATA.schools, TYPES = DATA.types, ITEMS = DATA.items;
 const ITEMS_BY_LEVEL = [];
 ITEMS.forEach((it, i) => { (ITEMS_BY_LEVEL[it.l] = ITEMS_BY_LEVEL[it.l] || []).push(i); });
 const MAX_ITEM_LEVEL = ITEMS.reduce((m, it) => Math.max(m, it.l || 0), 0);
+const MAX_LEVEL = DATA.maxLevel || MAX_ITEM_LEVEL;
 const ZERO = [0,0,0,0,0,0,0,0];
 const $ = id => document.getElementById(id);
+const lvlInput = $('lvl');
+if (lvlInput) lvlInput.max = MAX_LEVEL;
 const BASE_CFG = DATA.base || {};
 const SOURCES = DATA.sources || [];
 const RAID_BIT = SOURCES.indexOf('Raid') >= 0 ? 1 << SOURCES.indexOf('Raid') : 0;
-function sourceAllowed(it){
+function sourceAllowedBits(src){
   if (!SOURCES.length) return true;
-  if (RAID_BIT && (it.src & RAID_BIT) && !(state.srcMask & RAID_BIT)) return false;
-  return !!(it.src & state.srcMask);
+  if (state.srcEx && (src & state.srcEx)) return false;
+  if (state.srcMask && !(src & state.srcMask)) return false;
+  return true;
 }
-const SRC_SHORT = ['CP','Drop','Craft','Vendor','Quest','Fish','Gift','Chest','Promo','?','Garden','Raid'];
+function sourceAllowed(it){ return sourceAllowedBits(it.src); }
+const SRC_SHORT = ['CP','Drop','Craft','Vendor','Quest','Fish','Gift','Chest','Promo','?','Raid'];
 const SRC_COUNTS = SOURCES.map((_, b) => ITEMS.reduce((n, it) => n + ((it.src >> b) & 1 ? 1 : 0), 0));
 const SAVE_KEY = 'w101planner.v2';
 const OLD_SCHOOLS = ['Fire','Ice','Myth','Storm','Life','Death','Balance','Shadow'];
@@ -361,12 +376,14 @@ const state = {
   locked: {},
   excluded: new Set(),
   query: '',
-  filters: {hideRetired:false, tradeable:false, auctionable:false, seasonalOff:false, world:'', minItemLevel:0},
+  filters: {hideRetired:false, tradeable:false, auctionable:false, seasonalOff:false, hideBadges:false, hidePvp:false, world:'', minItemLevel:0},
   slotRanges: null,
   listLimit: 250,
   listKey: '',
+  srcState: (DATA.sources || []).map(() => 0),
   srcOn: (DATA.sources || []).map(() => true),
-  srcMask: (1 << (DATA.sources || []).length) - 1,
+  srcMask: 0,
+  srcEx: 0,
   caps: {pp:100, a:100, r:100, st:100},
   mins: {d:0, r:0, a:0, c:0, b:0, p:0, hp:0, pp:0, sp:0, st:0, ho:0, hi:0, pc:0},
   base: {hp:0, mn:0, pp:0, en:0, sp:0, am:0},
@@ -427,13 +444,55 @@ function comps(it, s){
           hp:it.hp, sp:it.sp, deck:it.ds + 3*it.mc + it.sb,
           st:it.st, ho:it.ho, hi:it.hi, pp:it.pp, pc:e.pc, rsum};
 }
+function setStatComp(stats, si){
+  const c = {d:0,f:0,r:0,a:0,c:0,b:0,p:0,pc:0,fr:0,hp:0,pp:0,sp:0,st:0,
+             ho:0,hi:0,en:0,mn:0,am:0};
+  const school = SCHOOLS[si];
+  const all = {
+    CanonicalAllDamage:'d', CanonicalAllReduceDamage:'r', CanonicalAllCriticalHit:'c',
+    CanonicalAllBlock:'b', CanonicalAllArmorPiercing:'p', CanonicalAllAccuracy:'a',
+    CanonicalAllPipConversion:'pc', CanonicalMaxHealth:'hp', CanonicalPowerPip:'pp',
+    CanonicalMaxMana:'mn', CanonicalMaxEnergy:'en', CanonicalShadowPipRating:'sp',
+    CanonicalAllArchmastery:'am', CanonicalStunResistance:'st',
+    CanonicalIncHealing:'hi', CanonicalOutHealing:'ho'
+  };
+  const per = {Damage:'d', ReduceDamage:'r', CriticalHit:'c', Block:'b',
+               ArmorPiercing:'p', Accuracy:'a', FlatDamage:'f',
+               FlatReduceDamage:'fr', PipConversion:'pc'};
+  for (const key in (stats || {})){
+    const value = +stats[key] || 0;
+    if (!value) continue;
+    if (all[key]){ c[all[key]] += value; continue; }
+    const m = key.match(/^Canonical(Fire|Ice|Storm|Myth|Life|Death|Balance)(.+)$/);
+    if (m && m[1] === school && per[m[2]]) c[per[m[2]]] += value;
+  }
+  return c;
+}
+function setBonusComp(build){
+  const counts = {};
+  for (const t in build){
+    const it = ITEMS[build[t]];
+    if (it && it.sid) counts[it.sid] = (counts[it.sid] || 0) + 1;
+  }
+  const out = {};
+  for (const sid in counts){
+    const set = (DATA.sets || {})[sid];
+    if (!set) continue;
+    for (const tier of (set.tiers || [])){
+      if (counts[sid] < (tier.n || 0)) continue;
+      const c = setStatComp(tier.stats, state.schoolIndex);
+      for (const k in c) out[k] = (out[k] || 0) + c[k];
+    }
+  }
+  return out;
+}
 function gemById(id){ return state.gems.find(g => g.id === id) || null; }
 function gemMatches(g, shape, si){
   if (g.shape !== shape) return false;
   if (g.school !== 'Any' && g.school !== SCHOOLS[si]) return false;
   if (state.filters.auctionable && g.na) return false;
   if (!g.level || g.level <= state.level) {
-    return g.src == null || !SOURCES.length || !!(g.src & state.srcMask);
+    return g.src == null || sourceAllowedBits(g.src);
   }
   return false;
 }
@@ -457,6 +516,16 @@ function gemScore(g){
   }
   return base;
 }
+function gemRelevant(g){
+  if (!g) return false;
+  if ((state.mins[g.stat] || 0) > 0) return true;
+  if ((state.weights[g.stat] || 0) > 0) return true;
+  if (state.goal !== 'score'){
+    const gs = GEM_GOAL_STATS[state.goal] || [state.goal];
+    return gs.includes(g.stat);
+  }
+  return false;
+}
 function bestGem(shape, si){
   if (!gemIndex){
     gemIndex = {};
@@ -468,12 +537,12 @@ function bestGem(shape, si){
   if (gemBestCache.has(key)) return gemBestCache.get(key);
   let best = null, bs = -1;
   for (const g of (gemIndex[shape] || [])){
-    if (!gemMatches(g, shape, si)) continue;
+    if (!gemMatches(g, shape, si) || !gemRelevant(g)) continue;
     const sc = gemScore(g);
     if (sc > bs){ bs = sc; best = g; }
   }
   gemBestCache.set(key, best);
-  return best;
+  return bs > 0 ? best : null;
 }
 function gemComp(g, si){
   if (!g) return {};
@@ -484,17 +553,22 @@ function addGemComp(dst, src){
   for (const k in src) dst[k] = (dst[k] || 0) + src[k];
   return dst;
 }
-function chosenGems(it, si, assigned){
+function chosenGemSlots(it, si, assigned){
   const out = [];
   if (!state.useGems || !state.showGems) return out;
   const socks = it.so || [];
   for (let k = 0; k < socks.length; k++){
-    let g = assigned && assigned[k] ? gemById(assigned[k]) : null;
+    const slot = assigned && assigned[k];
+    if (slot === 'none'){ out.push(null); continue; }
+    let g = slot && slot !== 'auto' ? gemById(slot) : null;
     if (g && g.shape !== socks[k]) g = null;
     if (!g && state.autoGems) g = bestGem(socks[k], si);
-    if (g) out.push(g);
+    out.push(g || null);
   }
   return out;
+}
+function chosenGems(it, si, assigned){
+  return chosenGemSlots(it, si, assigned).filter(Boolean);
 }
 function applyGem(g, selected, rows, scal){
   const PER = {d:1, c:1, p:1, a:1, pc:1, f:1, fr:1};
@@ -519,9 +593,11 @@ function resetPinCache(){ pinIndex = null; pinBestCache.clear(); }
 function pinById(id){ return state.pins.find(p => p.id === id) || null; }
 function pinMatches(p, shape, si){
   if (p.shape !== shape) return false;
+  if (p.req_mode === 'only' && p.req_school !== SCHOOLS[si]) return false;
+  if (p.req_mode === 'exclude' && p.req_school === SCHOOLS[si]) return false;
   if (p.level && p.level > state.level) return false;
   if (state.filters.auctionable && p.no_auction) return false;
-  if (p.src != null && SOURCES.length && !(p.src & state.srcMask)) return false;
+  if (p.src != null && !sourceAllowedBits(p.src)) return false;
   return true;
 }
 function pinEffects(p, si){
@@ -571,7 +647,7 @@ function chosenPins(it, si, assigned){
   const socks = it.pi || [];
   for (let k = 0; k < socks.length; k++){
     let p = assigned && assigned[k] ? pinById(assigned[k]) : null;
-    if (p && p.shape !== socks[k]) p = null;
+    if (p && !pinMatches(p, socks[k], si)) p = null;
     if (!p && state.autoPins) p = bestPin(socks[k], si);
     if (p) out.push(p);
   }
@@ -663,6 +739,8 @@ function passesFilters(it){
   if (f.tradeable && !it.tr) return false;
   if (f.auctionable && !it.au) return false;
   if (f.seasonalOff && it.seas) return false;
+  if (f.hideBadges && it.bd) return false;
+  if (f.hidePvp && it.pvp) return false;
   if (f.minItemLevel && it.l < f.minItemLevel) return false;
   if (f.world && !(it.w || []).includes(f.world)) return false;
   return true;
@@ -678,18 +756,22 @@ function typeIds(t, sIdx){
 function renderFiltersUI(){
   const f = state.filters;
   const worlds = DATA.worlds || [];
+  if (!worlds.length) state.filters.world = '';
   $('fgrid').innerHTML =
     `<label class="fchk"><input type="checkbox" data-f="hideRetired"${f.hideRetired?' checked':''}> Hide retired</label>
      <label class="fchk"><input type="checkbox" data-f="tradeable"${f.tradeable?' checked':''}> Tradeable only</label>
      <label class="fchk"><input type="checkbox" data-f="auctionable"${f.auctionable?' checked':''}> Auctionable only</label>
      <label class="fchk"><input type="checkbox" data-f="seasonalOff"${f.seasonalOff?' checked':''}> Exclude seasonal / event gear</label>
-     <div class="frow"><span>Minimum item level</span><input id="f_minlvl" type="number" min="0" max="180" value="${f.minItemLevel || 0}"></div>
-     <div class="frow"><span>World</span><select id="f_world"><option value="">Any world</option>` +
-     worlds.map(w => `<option${f.world === w ? ' selected' : ''}>${w}</option>`).join('') + `</select></div>`;
+     <label class="fchk"><input type="checkbox" data-f="hideBadges"${f.hideBadges?' checked':''}> Hide badge-locked purchases</label>
+     <label class="fchk"><input type="checkbox" data-f="hidePvp"${f.hidePvp?' checked':''}> Hide PvP-only gear</label>
+     <div class="frow"><span>Minimum item level</span><input id="f_minlvl" type="number" min="0" max="${MAX_LEVEL}" value="${f.minItemLevel || 0}"></div>
+     ${worlds.length ? `<div class="frow"><span>World</span><select id="f_world"><option value="">Any world</option>` +
+       worlds.map(w => `<option${f.world === w ? ' selected' : ''}>${w}</option>`).join('') + `</select></div>` : ''}`;
   $('fgrid').querySelectorAll('input[type=checkbox]').forEach(cb=>{
     cb.onchange = ()=>{ state.filters[cb.dataset.f] = cb.checked; applyFilters(); };
   });
-  $('f_world').onchange = e => { state.filters.world = e.target.value; applyFilters(); };
+  const worldEl = $('f_world');
+  if (worldEl) worldEl.onchange = e => { state.filters.world = e.target.value; applyFilters(); };
   $('f_minlvl').onchange = e => {
     state.filters.minItemLevel = +e.target.value || 0;
     applyFilters();
@@ -713,7 +795,7 @@ function getRanked(t){
 }
 
 function setLevel(v){
-  state.level = Math.max(1, Math.min(180, Math.round(v) || 1));
+  state.level = Math.max(1, Math.min(MAX_LEVEL, Math.round(v) || 1));
   const lv = $('lvl'); if (lv) lv.value = state.level;
   syncBase();
   bumpRank();
@@ -779,13 +861,19 @@ function saveState(){
         .filter(([k, v]) => v).map(([k]) => [TYPES[+k], true])),
       caps: state.caps, mins: state.mins, base: state.base,
       optimizer: state.optimizer, goal: state.goal, keepPicks: state.keepPicks,
-      build, excluded, srcOn: state.srcOn, query: state.query, filters: state.filters,
+      build, excluded, srcOn: state.srcOn, srcState: state.srcState, query: state.query, filters: state.filters,
+      catalogStamp: DATA.catalogStamp,
       gems: state.gems, gemAssign: state.gemAssign, autoGems: state.autoGems,
       useGems: state.useGems, gemSeq: state.gemSeq,
       pinAssign: state.pinAssign, autoPins: state.autoPins, usePins: state.usePins,
       showGems: state.showGems, showPins: state.showPins
     }));
   } catch (e) { /* storage unavailable: run without persistence */ }
+}
+function normalizeSourceArray(a){
+  if (!Array.isArray(a)) return null;
+  if (a.length === 12) return a.filter((_, i) => i !== 10); // drop old Gardened slot
+  return a;
 }
 function restoreState(){
   let d = null;
@@ -807,7 +895,7 @@ function restoreState(){
     const oldType = OLD_TYPES[d.typeIndex];
     state.typeIndex = TYPES.includes(oldType) ? TYPES.indexOf(oldType) : d.typeIndex;
   }
-  if (typeof d.level === 'number') state.level = d.level;
+  if (typeof d.level === 'number') state.level = Math.max(1, Math.min(MAX_LEVEL, d.level));
 
   if (Array.isArray(d.order)){
     const known = PRIORITY_DEFS.map(x => x[0]);
@@ -831,7 +919,13 @@ function restoreState(){
   if (typeof d.goal === 'string') state.goal = d.goal;
   if (typeof d.keepPicks === 'boolean') state.keepPicks = d.keepPicks;
 
-  if (Array.isArray(d.srcOn) && d.srcOn.length === SOURCES.length) state.srcOn = d.srcOn;
+  const savedState = normalizeSourceArray(d.srcState);
+  const savedOn = normalizeSourceArray(d.srcOn);
+  if (Array.isArray(savedState) && savedState.length === SOURCES.length){
+    state.srcState = savedState.map(v => v === 1 ? 1 : (v === -1 ? -1 : 0));
+  } else if (Array.isArray(savedOn) && savedOn.length === SOURCES.length){
+    state.srcState = savedOn.map(v => v ? 1 : -1);
+  }
 
   state.build = {};
   if (d.build && typeof d.build === 'object'){
@@ -842,13 +936,22 @@ function restoreState(){
   }
   if (typeof d.query === 'string') state.query = d.query;
   if (d.filters && typeof d.filters === 'object') Object.assign(state.filters, d.filters);
-  if (Array.isArray(d.gems)) state.gems = d.gems;
-  if (d.gemAssign && typeof d.gemAssign === 'object') state.gemAssign = d.gemAssign;
+  const catalogChanged = d.catalogStamp !== DATA.catalogStamp;
+  if (catalogChanged){
+    state.gems = DEFAULT_GEMS.slice();
+    state.pins = DEFAULT_PINS.slice();
+    state.gemAssign = {};
+    state.pinAssign = {};
+    state.gemSeq = DEFAULT_GEMS.length + 1;
+  } else {
+
+    if (d.gemAssign && typeof d.gemAssign === 'object') state.gemAssign = d.gemAssign;
+    if (typeof d.gemSeq === 'number') state.gemSeq = d.gemSeq;
+    else state.gemSeq = state.gems.length + 1;
+    if (d.pinAssign && typeof d.pinAssign === 'object') state.pinAssign = d.pinAssign;
+  }
   if (typeof d.autoGems === 'boolean') state.autoGems = d.autoGems;
   if (typeof d.useGems === 'boolean') state.useGems = d.useGems;
-  if (typeof d.gemSeq === 'number') state.gemSeq = d.gemSeq;
-  else state.gemSeq = state.gems.length + 1;
-  if (d.pinAssign && typeof d.pinAssign === 'object') state.pinAssign = d.pinAssign;
   if (typeof d.autoPins === 'boolean') state.autoPins = d.autoPins;
   if (typeof d.usePins === 'boolean') state.usePins = d.usePins;
   if (typeof d.showGems === 'boolean') state.showGems = d.showGems;
@@ -862,9 +965,7 @@ function restoreState(){
   }
   refreshWeights();
   bumpRank();
-  let m = 0;
-  state.srcOn.forEach((v, i) => { if (v) m |= 1 << i; });
-  state.srcMask = m;
+  rebuildSourceMasks();
 }
 
 function buildHeader(){
@@ -929,7 +1030,13 @@ function srcTags(it){
       full.push(SOURCES[b]);
     }
   }
-  return `<span title="${escAttr(full.join(', ') || 'No source')}">${out.join(' ')}</span>`;
+  const badge = it.bd
+    ? ` <span class="badgebadge" title="Purchase requires: ${escAttr(it.bg || 'badge')}">Badge</span>`
+    : '';
+  const pvp = it.pvp
+    ? ` <span class="pvptag" title="PvP-only item">PvP</span>`
+    : '';
+  return `<span title="${escAttr(full.join(', ') || 'No source')}">${out.join(' ')}</span>${badge}${pvp}`;
 }
 function renderGemList(){
   const q = ($('gemSearch').value || '').toLowerCase();
@@ -979,6 +1086,11 @@ function renderGemsUI(){
   $('autoPins').checked = state.autoPins;
   $('autoPins').onchange = e => {
     state.autoPins = e.target.checked;
+    if (state.autoPins){
+      state.usePins = true;
+      state.showPins = true;
+      $('usePins').checked = true;
+    }
     resetGemCache();
     renderSlots(); renderTotals();
   };
@@ -1005,24 +1117,46 @@ function renderGemsUI(){
   };
 }
 
+function visibleSourceIndices(){
+  return SOURCES.map((_, i) => i).filter(i => (SRC_COUNTS[i] || 0) > 0);
+}
 function renderSrcUI(){
-  $('srcgrid').innerHTML = SOURCES.map((name, i) =>
-    `<label class="srow"><input type="checkbox" data-s="${i}"${state.srcOn[i] ? ' checked' : ''}>
-      ${name}<span class="muted">${SRC_COUNTS[i].toLocaleString()}</span></label>`).join('')
-    + `<div class="hint" style="grid-column:1/-1">Sources are OR: a multi-source item stays if any checked source applies. Raid is the exception - Raid-tagged items are excluded whenever Raid is unchecked.</div>`;
-  $('srcgrid').querySelectorAll('input').forEach(cb => {
-    cb.onchange = () => {
-      state.srcOn[+cb.dataset.s] = cb.checked;
+  const visible = visibleSourceIndices();
+  $('srcgrid').innerHTML = visible.map(i => {
+    const name = SOURCES[i];
+    const v = state.srcState[i] || 0;
+    const cls = v === 1 ? 'inc' : (v === -1 ? 'exc' : 'ign');
+    const mark = v === 1 ? '+' : (v === -1 ? '×' : '');
+    const label = v === 1 ? 'Required' : (v === -1 ? 'Excluded' : 'Ignored');
+    return `<button type="button" class="srcchip ${cls}" data-s="${i}" title="${name}: ${label}">
+      <span class="srcmark">${mark}</span><span>${name}</span>
+      <span class="muted">${SRC_COUNTS[i].toLocaleString()}</span></button>`;
+  }).join('')
+    + `<div class="hint" style="grid-column:1/-1">Click a source to cycle: <b>+ include</b> → <b>× exclude</b> → <b>ignore</b>. Excludes win; multiple includes are OR.</div>`;
+  $('srcgrid').querySelectorAll('button').forEach(btn => {
+    btn.onclick = () => {
+      const i = +btn.dataset.s;
+      const v = state.srcState[i] || 0;
+      state.srcState[i] = v === 1 ? -1 : (v === -1 ? 0 : 1);
       applySources();
     };
   });
-  const on = state.srcOn.filter(Boolean).length;
-  $('srcbtn').textContent = `Sources (${on}/${SOURCES.length})`;
+  const inc = visible.filter(i => state.srcState[i] === 1).length;
+  const exc = visible.filter(i => state.srcState[i] === -1).length;
+  $('srcbtn').textContent = `Sources (${inc}/${visible.length})`;
+}
+function rebuildSourceMasks(){
+  let m = 0, x = 0;
+  state.srcState.forEach((v, i) => {
+    if (v === 1) m |= 1 << i;
+    if (v === -1) x |= 1 << i;
+  });
+  state.srcMask = m;
+  state.srcEx = x;
+  state.srcOn = state.srcState.map(v => v === 1);
 }
 function applySources(){
-  let m = 0;
-  state.srcOn.forEach((v, i) => { if (v) m |= 1 << i; });
-  state.srcMask = m;
+  rebuildSourceMasks();
   bumpRank();
   state.setScore = null;
   renderSrcUI();
@@ -1113,7 +1247,7 @@ function renderList(){
   const hit = name => !q || String(name).toLowerCase().includes(q);
 
   const PAGE = 250;
-  const listKey = [t, sIdx, state.level, q, state.srcMask,
+  const listKey = [t, sIdx, state.level, q, state.srcMask, state.srcEx,
                    [...state.excluded].sort((a, b) => a - b).join('.'),
                    rankRev, JSON.stringify(state.filters)].join('|');
   const keyChanged = listKey !== state.listKey;
@@ -1218,7 +1352,7 @@ function renderList(){
   };
 
   const rawCount = BY_TYPE[t].filter(i => ITEMS[i].l <= state.level && usable(ITEMS[i], sIdx)).length;
-  const hiddenSources = state.srcOn.filter(v => !v).length;
+  const hiddenSources = state.srcState.filter(v => v === -1).length;
   let foot = `${allRanked.length} equippable ${TYPES[t]} for ${SCHOOLS[sIdx]} at level ${state.level}`;
   if (allAbove.length) foot += ` - ${allAbove.length} above level shown greyed`;
   if (ranked.length < allRanked.length) foot += ` - showing ${ranked.length}`;
@@ -1283,9 +1417,9 @@ function renderList(){
   }
 }
 
-function wikiUrl(name){
-  return 'https://wiki.wizard101central.com/wiki/Item:' +
-    encodeURIComponent(String(name).replace(/ /g, '_'));
+function itemUrl(it){
+  if (it && it.tid) return 'https://wizard404.com/gear/' + it.tid;
+  return 'https://wizard404.com/gear';
 }
 function renderSlots(){
   scheduleSave();
@@ -1294,23 +1428,26 @@ function renderSlots(){
     const idx = state.build[t];
     const it = idx != null ? ITEMS[idx] : null;
     const val = it
-      ? `<a class="itemlink" href="${wikiUrl(it.n)}" target="_blank" rel="noopener" title="Open this item on Wizard101 Central">${it.n}</a>`
+      ? `<a class="itemlink" href="${itemUrl(it)}" target="_blank" rel="noopener" title="Open this item on Wizard404">${it.n}</a>`
       : '<span class="muted">not set</span>';
     let sockHtml = '';
     if (it && state.useGems && state.showGems){
       const socks = it.so || [];
       for (let k = 0; k < socks.length; k++){
         const assigned = (state.gemAssign[t] || [])[k];
-        const auto = (!assigned && state.autoGems) ? bestGem(socks[k], state.schoolIndex) : null;
-        const cur = assigned || (auto ? auto.id : '');
+        const auto = ((!assigned || assigned === 'auto') && state.autoGems)
+          ? bestGem(socks[k], state.schoolIndex) : null;
+        const cur = assigned === 'none' ? 'none'
+          : (assigned && assigned !== 'auto' ? assigned : (auto ? auto.id : 'auto'));
         const opts = state.gems.filter(g => g.shape === socks[k]
           && (!g.level || g.level <= state.level)
           && !(state.filters.auctionable && g.na)
-          && (g.src == null || !SOURCES.length || !!(g.src & state.srcMask)));
+          && (g.src == null || sourceAllowedBits(g.src)));
         sockHtml += `<div class="gemrow-slot">
           <span class="shapetag">${socks[k]}</span>
           <select data-gt="${t}" data-gk="${k}">
-            <option value="">-</option>
+            <option value="auto"${cur === 'auto' ? ' selected' : ''}>Auto</option>
+            <option value="none"${cur === 'none' ? ' selected' : ''}>None</option>
             ${opts.map(g => `<option value="${g.id}"${cur === g.id ? ' selected' : ''}>${g.name} (+${g.value}${g.pct ? '%' : ''} ${GEM_LABEL[g.stat]}) [${g.school}]</option>`).join('')}
           </select>
           <button class="ex" data-gemclear="${t}:${k}" title="clear gem">x</button></div>`;
@@ -1328,7 +1465,13 @@ function renderSlots(){
           <span class="shapetag">${psocks[k]}</span>
           <select data-qt="${t}" data-qk="${k}">
             <option value="">-</option>
-            ${opts.map(p => `<option value="${p.id}"${cur === p.id ? ' selected' : ''}>${p.name} [${p.effect || p.shape}] [${p.school}]</option>`).join('')}
+            ${opts.map(p => {
+            const owner = p.owner || p.school;
+            const base = p.name.replace(new RegExp(`, ${owner}\\)$`), ')');
+            const req = p.req_mode === 'exclude' ? `Not ${p.req_school}`
+              : (p.req_mode === 'only' ? `${p.req_school} only` : 'Any school');
+            return `<option value="${p.id}"${cur === p.id ? ' selected' : ''}>${base} — ${p.school || 'Any'} ${p.effect || p.shape} [${req}]</option>`;
+          }).join('')}
           </select>
           <button class="ex" data-pinclear="${t}:${k}" title="clear pin">x</button></div>`;
       }
@@ -1375,7 +1518,7 @@ function renderSlots(){
     b.onclick = ()=>{
       const [t, k] = b.dataset.gemclear.split(':').map(Number);
       state.gemAssign[t] = state.gemAssign[t] || [];
-      state.gemAssign[t][k] = null;
+      state.gemAssign[t][k] = 'none';
       renderSlots(); renderTotals();
     };
   });
@@ -1464,7 +1607,7 @@ function totalsFor(build){
   const rows = {d:Array(nS).fill(0), f:Array(nS).fill(0), r:Array(nS).fill(0),
                 acc:Array(nS).fill(0), c:Array(nS).fill(0), b:Array(nS).fill(0),
                 p:Array(nS).fill(0), pc:Array(nS).fill(0), fr:Array(nS).fill(0)};
-  const scal = {hp:0, mn:0, pp:0, sp:0, am:0, ho:0, hi:0, st:0, ds:0, en:0};
+  const scal = {hp:0, mn:0, pp:0, sp:0, am:0, ho:0, hi:0, st:0, ds:0, mc:0, sb:0, en:0};
   let count = 0;
   for (const t in build){
     const it = ITEMS[build[t]];
@@ -1480,6 +1623,7 @@ function totalsFor(build){
     }
     scal.hp+=it.hp; scal.mn+=it.mn; scal.pp+=it.pp; scal.sp+=it.sp;
     scal.am+=it.am; scal.ho+=it.ho; scal.hi+=it.hi; scal.st+=it.st; scal.ds+=it.ds;
+    scal.mc+=it.mc; scal.sb+=it.sb;
 
     if (state.useGems){
       for (const g of chosenGems(it, state.schoolIndex, state.gemAssign[t])){
@@ -1502,13 +1646,15 @@ function totalsFor(build){
                 hp:scal.hp+state.base.hp, pp:scal.pp+state.base.pp,
                 sp:scal.sp + state.base.sp, st:scal.st, ho:scal.ho, hi:scal.hi,
                 am:scal.am + state.base.am, mn:scal.mn + state.base.mn,
-                en:state.base.en};
+                en:state.base.en, deck:scal.ds + 3*scal.mc + scal.sb};
+  const setComp = setBonusComp(build);
+  for (const k in setComp) comp[k] = (comp[k] || 0) + setComp[k];
   return {rows, scal, count, comp};
 }
 function quickComp(build){
   const s = SCHOOLS[state.schoolIndex];
   const c = {d:0,f:0,r:0,a:0,c:0,b:0,p:0,pc:0,fr:0,
-             hp:state.base.hp, pp:state.base.pp, sp:0, st:0};
+             hp:state.base.hp, pp:state.base.pp, sp:0, st:0, deck:0};
   for (const t in build){
     const it = ITEMS[build[t]];
     if (!it) continue;
@@ -1518,7 +1664,10 @@ function quickComp(build){
     c.r+=dsum(a[5], it.gr); c.a+=dsum(a[6], it.ga);
     if (s !== 'Shadow') c.pc+=dsum(a[7], it.gpc, it.pc);
     c.hp+=it.hp; c.pp+=it.pp; c.sp+=it.sp; c.st+=it.st;
+    c.deck += (it.ds || 0) + 3*(it.mc || 0) + (it.sb || 0);
   }
+  const sb = setBonusComp(build);
+  for (const k in sb) c[k] = (c[k] || 0) + sb[k];
   return c;
 }
 function shortfallOf(c){
@@ -1779,11 +1928,6 @@ function buildKey(e){
 }
 
 function bestInSlot(){
-  const goalEl = typeof document !== 'undefined' ? document.getElementById('goal') : null;
-  if (goalEl && goalEl.value && goalEl.value !== state.goal){
-    state.goal = goalEl.value;
-    state.setScore = null;
-  }
   bumpRank();
   const sIdx = state.schoolIndex;
 
@@ -1903,6 +2047,8 @@ function bestInSlot(){
                      fixed[t] != null ? state.pinAssign[t] : null);
       for (const k of STAT_KEYS) tot[k] = (tot[k] || 0) + (c[k] || 0);
     }
+    const sb = setBonusComp(build);
+    for (const k in sb) tot[k] = (tot[k] || 0) + sb[k];
     const e = evalTot(tot);
     e.build = Object.assign({}, build);
     return e;
@@ -1910,6 +2056,7 @@ function bestInSlot(){
   const finish = e => {
     state.searchInfo = {passes: searchPasses, swaps: searchSwaps, starts: starts.length, gemRepairs: 0};
     state.searchRef = ref;
+    resetGemCache();
     state.build = e.build;
 
     const plan = {};
@@ -1925,8 +2072,8 @@ function bestInSlot(){
             g = id ? gemById(id) : null;
             if (g && g.shape !== socks[k]) g = null;
           }
-          if (!g && state.autoGems) g = bestGem(socks[k], state.schoolIndex);
-          arr.push(g ? g.id : null);
+          if (!g && state.autoGems) arr.push('auto');
+          else arr.push(g ? g.id : null);
         }
         plan[t] = arr;
       }
@@ -2113,10 +2260,17 @@ function bestInSlot(){
       for (const t of open){
         const curC = build[t] != null ? getC(build[t]) : null;
         const base = curC ? subTotals(cur.tot, curC) : cur.tot;
+        const curSet = setBonusComp(build);
+        const hasSet = Object.values(build).some(i => ITEMS[i] && ITEMS[i].sid);
         let bestI = build[t], bestE = cur;
         for (const i of idsByType[t]){
           if (i === build[t]) continue;
           const tot = addTotals(base, getC(i));
+          if (hasSet || (ITEMS[i] && ITEMS[i].sid)){
+            const nextBuild = Object.assign({}, build, {[t]: i});
+            const nextSet = setBonusComp(nextBuild);
+            for (const k in nextSet) tot[k] = (tot[k] || 0) + (nextSet[k] || 0) - (curSet[k] || 0);
+          }
           const e = {tot, sf: shortfallTot(tot), sc: setScoreTot(tot, ref)};
           if (cmpBuild(e, bestE) > 0){ bestE = e; bestI = i; }
         }
@@ -2200,7 +2354,7 @@ function bestInSlot(){
         const cand = ITEMS[i];
         if (cand.t !== t || !usable(cand, sIdx)) continue;
         if (state.excluded.has(i) || !passesFilters(cand)) continue;
-        if (SOURCES.length && !(cand.src & state.srcMask)) continue;
+        if (!sourceAllowed(cand)) continue;
         const e = evalBuild(Object.assign({}, best.build, {[t]: i}));
         if (cmpBuild(e, best) > 0){ rep = lv; break; }
       }
@@ -2236,8 +2390,12 @@ $('keep').onchange = e => {
 };
 $('wbtn').onclick = () => $('drawer').classList.toggle('on');
 $('srcbtn').onclick = e => { e.stopPropagation(); $('srcpop').classList.toggle('on'); };
-$('srcAll').onclick = () => { state.srcOn = SOURCES.map(() => true); applySources(); };
-$('srcNone').onclick = () => { state.srcOn = SOURCES.map(() => false); applySources(); };
+$('srcAll').onclick = () => {
+  const visible = new Set(visibleSourceIndices());
+  state.srcState = SOURCES.map((_, i) => visible.has(i) ? 1 : 0);
+  applySources();
+};
+$('srcNone').onclick = () => { state.srcState = SOURCES.map(() => 0); applySources(); };
 if (document.addEventListener) {
   document.addEventListener('click', e => {
     const pop = $('srcpop');
@@ -2264,7 +2422,16 @@ function buildText(){
   lines.push('');
   for (let t = 0; t < TYPES.length; t++){
     const idx = state.build[t];
-    lines.push(`${TYPES[t]}: ${idx != null ? ITEMS[idx].n : '-'}`);
+    const it = idx != null ? ITEMS[idx] : null;
+    lines.push(`${TYPES[t]}: ${it ? it.n : '-'}`);
+    if (it && state.useGems){
+      const used = chosenGemSlots(it, state.schoolIndex, state.gemAssign[t] || null);
+      const parts = [];
+      for (let k = 0; k < used.length; k++){
+        if (used[k]) parts.push(`${(it.so || [])[k]} socket: ${used[k].name}`);
+      }
+      if (parts.length) lines.push(`  Gems: ${parts.join('; ')}`);
+    }
   }
   const tot = totalsFor(state.build);
   lines.push('');
@@ -2289,8 +2456,6 @@ async function copyText(text){
   document.body.removeChild(ta);
 }
 function setupText(){
-  const goalEl = typeof document !== 'undefined' ? document.getElementById('goal') : null;
-  if (goalEl && goalEl.value) state.goal = goalEl.value;
   return JSON.stringify({
     kind: 'w101-setup',
     v: 2,
@@ -2312,6 +2477,7 @@ function setupText(){
     mins: state.mins,
     filters: state.filters,
     srcOn: state.srcOn,
+    srcState: state.srcState,
     srcNames: (DATA.sources || []),
     useGems: state.useGems,
     autoGems: state.autoGems,
@@ -2338,7 +2504,7 @@ $('pasteSetup').onclick = () => {
     const d = JSON.parse(raw);
     if (d.kind && d.kind !== 'w101-setup') throw new Error('wrong kind');
     if (d.school && SCHOOLS.includes(d.school)) state.schoolIndex = SCHOOLS.indexOf(d.school);
-    if (Number.isFinite(+d.level)) state.level = Math.max(1, Math.min(180, +d.level));
+    if (Number.isFinite(+d.level)) state.level = Math.max(1, Math.min(MAX_LEVEL, +d.level));
     if (d.goal) state.goal = d.goal;
     if (d.optimizer) state.optimizer = d.optimizer;
     if (typeof d.keepPicks === 'boolean') state.keepPicks = d.keepPicks;
@@ -2347,16 +2513,22 @@ $('pasteSetup').onclick = () => {
     if (d.caps && typeof d.caps === 'object') state.caps = Object.assign({}, state.caps, d.caps);
     if (d.mins && typeof d.mins === 'object') state.mins = Object.assign({}, state.mins, d.mins);
     if (d.filters && typeof d.filters === 'object') state.filters = Object.assign({}, state.filters, d.filters);
-    if (Array.isArray(d.srcOn)){
-      state.srcOn = d.srcOn.map(Boolean);
-      state.srcMask = state.srcOn.reduce((m, on, i) => on ? (m | (1 << i)) : m, 0);
+    const savedState = normalizeSourceArray(d.srcState);
+    const savedOn = normalizeSourceArray(d.srcOn);
+    if (Array.isArray(savedState) && savedState.length === SOURCES.length){
+      state.srcState = savedState.map(v => v === 1 ? 1 : (v === -1 ? -1 : 0));
+    } else if (Array.isArray(savedOn) && savedOn.length === SOURCES.length){
+      state.srcState = savedOn.map(v => v ? 1 : -1);
     }
+    rebuildSourceMasks();
     if (typeof d.useGems === 'boolean') state.useGems = d.useGems;
     if (typeof d.autoGems === 'boolean') state.autoGems = d.autoGems;
     if (typeof d.showGems === 'boolean') state.showGems = d.showGems;
     if (typeof d.usePins === 'boolean') state.usePins = d.usePins;
     if (typeof d.autoPins === 'boolean') state.autoPins = d.autoPins;
     if (typeof d.showPins === 'boolean') state.showPins = d.showPins;
+    state.gemAssign = {};
+    state.pinAssign = {};
     refreshWeights();
     saveState();
     if (typeof location !== 'undefined' && location.reload) location.reload();
@@ -2384,6 +2556,7 @@ $('copyBuild').onclick = async () => {
 
 $('clear').onclick = () => {
   state.build = {}; state.buildRange = null; state.setScore = null;
+  state.gemAssign = {}; state.pinAssign = {};
   renderSlots(); renderTotals();
 };
 $('resetSaved').onclick = () => {
@@ -2400,6 +2573,14 @@ function setHeaderHeight(){
 
 restoreState();
 buildHeader();
+function syncHeaderControls(){
+  const goal = $('goal'); if (goal) goal.value = state.goal;
+  const opt = $('opt'); if (opt) opt.value = state.optimizer;
+  const lvl = $('lvl'); if (lvl) lvl.value = state.level;
+  const keep = $('keep'); if (keep) keep.value = state.keepPicks ? '1' : '0';
+  const school = $('school'); if (school) school.value = String(state.schoolIndex);
+}
+syncHeaderControls();
 setHeaderHeight();
 if (typeof window !== 'undefined' && window.addEventListener) {
   window.addEventListener('resize', setHeaderHeight);

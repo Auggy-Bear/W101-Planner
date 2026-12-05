@@ -1,76 +1,83 @@
 # Wizard101 Build Planner
 
-A standalone, single-file build planner for Wizard101 gear. Version 2 supersedes
-v1 and incorporates its functionality.
+A standalone, single-file Wizard101 gear planner. It runs locally in the browser
+from one HTML file with no server or network requests.
 
-Everything runs locally in the browser from one HTML file. No server, no network
-requests.
+**Open:** [versions/v2/dist/wizard101_build_v2.html](versions/v2/dist/wizard101_build_v2.html)
 
-## Quick start
+The GitHub Pages entry point is [index.html](index.html), which redirects to the
+current build.
 
-Open:
+## Current data
 
-`versions/v2/dist/wizard101_build_v2.html`
+The app is built from Wizard404 data:
 
-The GitHub Pages entry point is `index.html`, which redirects there.
+```text
+54,528 items
+16,696 items with creature-drop sources
+1,990 gems
+1,422 pins
+41 item sets
+59,635 item-detail records
+```
+
+Wizard404 is authoritative for items, stats, levels, sockets, decks, badges,
+sets and acquisition. The wiki is used only for the temporary source/world
+overlay and the level base-stat table, both stored as compact committed indexes.
 
 ## Repository layout
 
-```
-versions/
-  v2/
-    app_template.html
-    build_app.py
-    build_gem_catalog.py
-    build_pin_catalog.py
-    config.py
-    db_reader.py
-    dist/wizard101_build_v2.html
-    V2_NON_GEM_FIXES.md
-data/
-  items/             8 gzipped per-item-type database parts + manifest
-  raw/               saved wiki captures
-  processed/         gems.json, pins.json, base_stats.json, CSVs
-  reports/           anomaly and jewel/pin workbooks
-  reference/         query definitions and capture notes
+```text
+index.html                     GitHub Pages entry point
+build.py                       Rebuild + verification
+build.ps1                      PowerShell convenience wrapper
+versions/v2/
+  app_template.html            UI and client-side logic
+  planner_core.py              Shared item payload helpers
+  build_w404_app.py            Wizard404-only build
+  wizard404.py                 W404 list/detail normalization
+  config.py                    Defaults and number coercion
+  dist/wizard101_build_v2.html Current standalone app
+
 tools/
-  split_database.py  splits a full SQLite DB into the per-type parts
-  merge_database.py  rebuilds a full SQLite DB from the parts
+  build_wiki_source_index.py   Builds the compact source/world overlay
+  db_reader.py                 Reads split wiki SQLite parts for the source index
+  merge_wizard404_jewels.py    Builds W404-only gems/pins
+  fetch_wizard404_details.py   Item-detail capture
+  fetch_wizard404_mob_drops.py Mob-drop capture + reverse index
+  verify_build.py              Validates the generated payload
+
+data/
+  processed/                   Committed small indexes/catalogues
+  reference/                   API and capture notes
+  raw/                         Local-only captures (ignored)
+  items/                       Local-only SQLite parts (ignored)
 ```
 
-## Rebuild v2
+## Rebuild
 
 ```powershell
-cd versions/v2
-python build_app.py
+python build.py
 ```
 
-The builder defaults to `data/items` and the processed gem/pin/base files. It
-accepts `--db`, `--gems`, `--pins`, `--base`, `--template` and `--out`.
+The script:
 
-## Data
+1. rebuilds `wiki_sources.json` when `data/items/` is present
+2. regenerates the Wizard404 gem/pin catalogues
+3. builds `versions/v2/dist/wizard101_build_v2.html`
+4. validates item/source/gem/pin counts
 
-The full database is split into **eight compressed per-type parts** under
-`data/items/`. They total **49.3 MB** and the largest is **9.2 MB**, so every file
-can be uploaded through GitHub's web UI.
-
-The builders read the parts directly. To reconstruct a single SQLite file:
-
-```powershell
-python tools/merge_database.py
-```
-
-The original 376 MB database is not needed. See [data/README.md](data/README.md).
+The current build is under 25 MB and can be served directly by GitHub Pages.
 
 ## GitHub Pages
 
-`index.html` redirects to the v2 build:
+The site is intended to serve from `main` and `/ (root)`:
 
 `https://auggy-bear.github.io/W101-Planner/`
 
-Pages should serve from `main` / `/ (root)`.
+Keep `index.html` and `versions/v2/dist/wizard101_build_v2.html` in the repo.
 
-## History
+## Data updates
 
-v1 has been retired. [versions/v2/V2_NON_GEM_FIXES.md](versions/v2/V2_NON_GEM_FIXES.md)
-documents what changed from v1 to v2.
+See [data/README.md](data/README.md). The large capture folders are intentionally
+not committed; the committed processed files are enough to run the planner.

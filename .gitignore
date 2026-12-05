@@ -3,12 +3,15 @@ __pycache__/
 .venv/
 .idea/
 .ask-profile/
-tools/
+.DS_Store
+*.zip
 
-# The 376 MB database is a local build input / release asset, not a repo file.
+# Large local inputs. The processed indexes needed by the app are committed.
+data/raw/
+data/items/
+data/reports/
+
+# SQLite / database artifacts
 *.db
 *.db.bak*
 *.sqlite
-
-*.zip
-.DS_Store

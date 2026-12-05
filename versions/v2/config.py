@@ -25,6 +25,14 @@ DEFAULT_WEIGHTS = {
     'Value': 0.00,
 }
 
+# Base stats that reach a hard cap. The last wiki points already sit at these
+# values; the cap also prevents a small slope from pushing them higher.
+BASE_CAPS = {
+    'power_pips': 40,
+    'mana': 150,
+    'energy': 130,
+}
+
 
 def num(value):
     """Coerce wiki values (numbers, numeric strings, booleans) to a finite float."""
@@ -48,3 +56,33 @@ def as_bool(value):
     if isinstance(value, str):
         return value.strip().lower() in ('true', 'yes', '1')
     return bool(value)
+
+
+def _extend_table(table, target, cap=None):
+    """Extend a {level: value} table to target using its last two points."""
+    levels = sorted(int(k) for k in table if str(k).isdigit())
+    if len(levels) < 2 or levels[-1] >= target:
+        return
+    last, previous = levels[-1], levels[-2]
+    delta = float(table[str(last)]) - float(table[str(previous)])
+    for level in range(last + 1, target + 1):
+        value = round(float(table[str(last)]) + delta * (level - last))
+        if cap is not None:
+            value = min(value, cap)
+        table[str(level)] = value
+
+
+def extend_base(base, target):
+    """Extend all base-stat tables to the highest gear level."""
+    for key, table in base.items():
+        if not isinstance(table, dict):
+            continue
+        if key == 'health':
+            for school_table in table.values():
+                _extend_table(school_table, target)
+        elif key == 'pip_conversion':
+            for school_table in table.values():
+                _extend_table(school_table, target)
+        else:
+            _extend_table(table, target, BASE_CAPS.get(key))
+    return base
