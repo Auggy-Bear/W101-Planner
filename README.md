@@ -3,9 +3,9 @@
 A standalone, single-file Wizard101 gear planner. It runs locally in the browser
 from one HTML file with no server or network requests.
 
-**Open in GitHub:** [versions/v2/dist/wizard101_build_v2.html](https://github.com/Auggy-Bear/W101-Planner/blob/main/versions/v2/dist/wizard101_build_v2.html)
+**Open the planner:** [auggy-bear.github.io/W101-Planner](https://auggy-bear.github.io/W101-Planner/)
 
-**GitHub Pages:** [auggy-bear.github.io/W101-Planner](https://auggy-bear.github.io/W101-Planner/)
+**Build file on GitHub:** [versions/v2/dist/wizard101_build_v2.html](https://github.com/Auggy-Bear/W101-Planner/blob/main/versions/v2/dist/wizard101_build_v2.html)
 
 The GitHub Pages entry point is [index.html](index.html), which redirects to the
 current build.
