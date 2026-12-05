@@ -2180,24 +2180,6 @@ function bestInSlot(){
     renderSlots(); renderTotals();
   };
 
-  // Left-to-right seed pass used as a starting point for thorough search.
-  const seedFill = () => {
-    const build = Object.assign({}, fixed);
-    let gt = Object.assign({}, start);
-    for (const t of open){
-      let pick = null, bestE = null;
-      for (const i of idsByType[t]){
-        const c = getC(i);
-        const e = evalTot(addTotals(gt, c));
-        if (!bestE || cmpBuild(e, bestE) > 0){ bestE = e; pick = {i, c}; }
-      }
-      if (pick){ build[t] = pick.i; gt = addTotals(gt, pick.c); }
-    }
-    return build;
-  };
-
-  
-
   // Thorough mode. Several starting points, then repeated coordinate ascent
   // until no single-slot change improves the result, then pairwise swaps.
   const starts = [];
@@ -2205,8 +2187,6 @@ function bestInSlot(){
   const rank1 = Object.assign({}, fixed);
   for (const t of open){ const rows = rankedByType[t]; if (rows.length) rank1[t] = rows[0].i; }
   starts.push(rank1);
-
-  starts.push(seedFill());
 
   if (Object.keys(state.build).length){
     const cur = {};
