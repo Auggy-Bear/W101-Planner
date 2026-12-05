@@ -200,9 +200,6 @@ tr.sep td{background:#151a24;color:var(--muted);font-size:11px;text-align:left;l
     <option value="powerpips">Max power pips</option>
     <option value="shadowpip">Max shadow pip</option>
   </select></label>
-  <label class="f">Optimiser<select id="opt">
-    <option value="set">Set search — thorough</option>
-  </select></label>
   <label class="f">Picks<select id="keep">
     <option value="0">Replace all</option>
     <option value="1">Keep my picks</option>
@@ -399,7 +396,6 @@ const state = {
   usePins: false,
   showPins: false,
   pinSeq: DEFAULT_PINS.length + 1,
-  optimizer: 'set',
   goal: 'score',
   keepPicks: false
 };
@@ -859,7 +855,7 @@ function saveState(){
       locked: Object.fromEntries(Object.entries(state.locked)
         .filter(([k, v]) => v).map(([k]) => [TYPES[+k], true])),
       caps: state.caps, mins: state.mins, base: state.base,
-      optimizer: state.optimizer, goal: state.goal, keepPicks: state.keepPicks,
+      goal: state.goal, keepPicks: state.keepPicks,
       build, excluded, srcOn: state.srcOn, srcState: state.srcState, query: state.query, filters: state.filters,
       catalogStamp: DATA.catalogStamp,
       gems: state.gems, gemAssign: state.gemAssign, autoGems: state.autoGems,
@@ -914,7 +910,6 @@ function restoreState(){
   }
   if (d.caps && typeof d.caps === 'object') Object.assign(state.caps, d.caps);
   if (d.mins && typeof d.mins === 'object') Object.assign(state.mins, d.mins);
-  if (d.optimizer === 'set') state.optimizer = d.optimizer;
   if (typeof d.goal === 'string') state.goal = d.goal;
   if (typeof d.keepPicks === 'boolean') state.keepPicks = d.keepPicks;
 
@@ -2369,8 +2364,6 @@ $('school').onchange = e => {
   syncBase(); renderList(); renderSlots(); renderTotals();
 };
 $('lvl').oninput = e => setLevel(+e.target.value);
-$('opt').value = state.optimizer;
-$('opt').onchange = e => { state.optimizer = e.target.value; };
 $('goal').value = state.goal;
 const applyGoal = e => {
   if (e.target.value === state.goal) return;
@@ -2467,7 +2460,6 @@ function setupText(){
       : (GOALS[state.goal] ? GOALS[state.goal][1] : state.goal),
     goalUI: (typeof document !== 'undefined' && document.getElementById('goal'))
       ? document.getElementById('goal').value : null,
-    optimizer: state.optimizer,
     keepPicks: state.keepPicks,
     order: state.order,
     enabled: Object.fromEntries(PRIORITY_DEFS.map(([k]) => [k, state.enabled[k] !== false])),
@@ -2505,7 +2497,6 @@ $('pasteSetup').onclick = () => {
     if (d.school && SCHOOLS.includes(d.school)) state.schoolIndex = SCHOOLS.indexOf(d.school);
     if (Number.isFinite(+d.level)) state.level = Math.max(1, Math.min(MAX_LEVEL, +d.level));
     if (d.goal) state.goal = d.goal;
-    state.optimizer = 'set';
     if (typeof d.keepPicks === 'boolean') state.keepPicks = d.keepPicks;
     if (Array.isArray(d.order) && d.order.length) state.order = d.order.slice();
     if (d.enabled && typeof d.enabled === 'object') state.enabled = Object.assign({}, d.enabled);
@@ -2574,7 +2565,6 @@ restoreState();
 buildHeader();
 function syncHeaderControls(){
   const goal = $('goal'); if (goal) goal.value = state.goal;
-  const opt = $('opt'); if (opt) opt.value = state.optimizer;
   const lvl = $('lvl'); if (lvl) lvl.value = state.level;
   const keep = $('keep'); if (keep) keep.value = state.keepPicks ? '1' : '0';
   const school = $('school'); if (school) school.value = String(state.schoolIndex);
