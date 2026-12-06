@@ -3,9 +3,9 @@
 A standalone, single-file Wizard101 gear planner. It runs locally in the browser
 from one HTML file with no server or network requests.
 
-**Open the planner:** [auggy-bear.github.io/W101-Planner](https://auggy-bear.github.io/W101-Planner/versions/v2/dist/wizard101_build_v2.html?v=20261204-2027)
+**Open the planner:** [auggy-bear.github.io/W101-Planner](https://auggy-bear.github.io/W101-Planner/versions/v3/dist/wizard101_build_v3.html?v=20261206-v3)
 
-**Build file on GitHub:** [versions/v2/dist/wizard101_build_v2.html](https://github.com/Auggy-Bear/W101-Planner/blob/main/versions/v2/dist/wizard101_build_v2.html)
+**Build file on GitHub:** [versions/v3/dist/wizard101_build_v3.html](https://github.com/Auggy-Bear/W101-Planner/blob/main/versions/v3/dist/wizard101_build_v3.html)
 
 The GitHub Pages entry point is [index.html](index.html), which redirects to the
 current build.
@@ -33,13 +33,17 @@ overlay and the level base-stat table, both stored as compact committed indexes.
 index.html                     GitHub Pages entry point
 build.py                       Rebuild + verification
 build.ps1                      PowerShell convenience wrapper
-versions/v2/
-  app_template.html            UI and client-side logic
+versions/v3/
+  app_template.html            Current UI and client-side logic
   planner_core.py              Shared item payload helpers
-  build_w404_app.py            Wizard404-only build
+  build_v3_app.py              Wizard404-only build
   wizard404.py                 W404 list/detail normalization
   config.py                    Defaults and number coercion
-  dist/wizard101_build_v2.html Current standalone app
+  assets/                      Embedded game fonts, icons and sheet art
+  dist/wizard101_build_v3.html Current standalone app
+
+versions/v2/
+  dist/wizard101_build_v2.html Previous standalone app (kept available)
 
 tools/
   build_wiki_source_index.py   Builds the compact source/world overlay
@@ -75,7 +79,7 @@ The current build is under 25 MB and can be served directly by GitHub Pages.
 
 The site is intended to serve from `main` and `/ (root)`:
 
-`https://auggy-bear.github.io/W101-Planner/versions/v2/dist/wizard101_build_v2.html?v=20261204-2027`
+`https://auggy-bear.github.io/W101-Planner/versions/v3/dist/wizard101_build_v3.html?v=20261206-v3`
 
 Keep `index.html` and `versions/v2/dist/wizard101_build_v2.html` in the repo.
 

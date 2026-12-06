@@ -9,6 +9,10 @@ processed/
   gems_w404.json        1,990 usable Wizard404 gems
   pins_w404.json        1,422 usable Wizard404 pins
   wiki_sources.json     51,516-key source/world overlay (2.8 MB)
+  w404_pet_talents.json 632 W404 pet talents with attribute/effect data
+  w404_mounts.json      51 W404 mounts with character stats or set bonuses
+  pet_jewels_w404.json  391 W404 Star-socket pet jewels
+  w404_raid_badge_report.md Raid/badge audit summary
 ```
 
 `base_stats.json` is the one retained wiki-derived table. Wizard404 does not

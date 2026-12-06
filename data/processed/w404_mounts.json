@@ -1,0 +1,785 @@
+{
+ "count": 51,
+ "mounts": [
+  {
+   "id": 1392135,
+   "name": "Balance Ghulture (PERM)",
+   "school": "",
+   "level": 0,
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color54_Index_3432.webp",
+   "stats": {
+    "CanonicalAllDamage": 2,
+    "SpeedBuff": 40
+   },
+   "gearStats": {
+    "CanonicalAllDamage": 2,
+    "SpeedBuff": 40
+   },
+   "set": 0
+  },
+  {
+   "id": 1447003,
+   "name": "Battle Havox (PERM)",
+   "school": "",
+   "level": 0,
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color61_Index_3871.webp",
+   "stats": {
+    "CanonicalAllDamage": 2,
+    "SpeedBuff": 40
+   },
+   "gearStats": {
+    "CanonicalAllDamage": 2,
+    "SpeedBuff": 40
+   },
+   "set": 0
+  },
+  {
+   "id": 1479029,
+   "name": "Battle Horned Sweeper (1 Day)",
+   "school": "",
+   "level": 0,
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color04_Index_205.webp",
+   "stats": {
+    "CanonicalAllDamage": 2,
+    "SpeedBuff": 40
+   },
+   "gearStats": {
+    "CanonicalAllDamage": 2,
+    "SpeedBuff": 40
+   },
+   "set": 0
+  },
+  {
+   "id": 1483002,
+   "name": "Battle Horned Sweeper (7 Day)",
+   "school": "",
+   "level": 0,
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color04_Index_205.webp",
+   "stats": {
+    "CanonicalAllDamage": 2,
+    "SpeedBuff": 40
+   },
+   "gearStats": {
+    "CanonicalAllDamage": 2,
+    "SpeedBuff": 40
+   },
+   "set": 0
+  },
+  {
+   "id": 1359633,
+   "name": "Battle Narwhal (PERM)",
+   "school": "",
+   "level": 0,
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2972.webp",
+   "stats": {
+    "CanonicalAllDamage": 2,
+    "SpeedBuff": 40
+   },
+   "gearStats": {
+    "CanonicalAllDamage": 2,
+    "SpeedBuff": 40
+   },
+   "set": 0
+  },
+  {
+   "id": 1479028,
+   "name": "Battle Purple Glider (1 Day)",
+   "school": "",
+   "level": 0,
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color04_Index_203.webp",
+   "stats": {
+    "CanonicalAllDamage": 2,
+    "SpeedBuff": 40
+   },
+   "gearStats": {
+    "CanonicalAllDamage": 2,
+    "SpeedBuff": 40
+   },
+   "set": 0
+  },
+  {
+   "id": 1524591,
+   "name": "Charon's Ferry (1 Day)",
+   "school": "",
+   "level": 0,
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color77_Index_4911.webp",
+   "stats": {
+    "CanonicalAllDamage": 1,
+    "SpeedBuff": 40
+   },
+   "gearStats": {
+    "CanonicalAllDamage": 1,
+    "SpeedBuff": 40
+   },
+   "set": 1530287
+  },
+  {
+   "id": 1524590,
+   "name": "Charon's Ferry (7 Day)",
+   "school": "",
+   "level": 0,
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color77_Index_4911.webp",
+   "stats": {
+    "CanonicalAllDamage": 1,
+    "SpeedBuff": 40
+   },
+   "gearStats": {
+    "CanonicalAllDamage": 1,
+    "SpeedBuff": 40
+   },
+   "set": 1530287
+  },
+  {
+   "id": 1524589,
+   "name": "Charon's Ferry (Perm)",
+   "school": "",
+   "level": 0,
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color77_Index_4911.webp",
+   "stats": {
+    "CanonicalAllDamage": 1,
+    "SpeedBuff": 40
+   },
+   "gearStats": {
+    "CanonicalAllDamage": 1,
+    "SpeedBuff": 40
+   },
+   "set": 1530287
+  },
+  {
+   "id": 1507026,
+   "name": "Chompy Bronto (1 Day)",
+   "school": "",
+   "level": 0,
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color70_Index_4419.webp",
+   "stats": {
+    "SpeedBuff": 40
+   },
+   "gearStats": {
+    "SpeedBuff": 40
+   },
+   "set": 1505229
+  },
+  {
+   "id": 1507022,
+   "name": "Chompy Bronto (7 Day)",
+   "school": "",
+   "level": 0,
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color70_Index_4419.webp",
+   "stats": {
+    "SpeedBuff": 40
+   },
+   "gearStats": {
+    "SpeedBuff": 40
+   },
+   "set": 1505229
+  },
+  {
+   "id": 1499222,
+   "name": "Chompy Bronto (PERM)",
+   "school": "",
+   "level": 0,
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color70_Index_4419.webp",
+   "stats": {
+    "SpeedBuff": 40
+   },
+   "gearStats": {
+    "SpeedBuff": 40
+   },
+   "set": 1505229
+  },
+  {
+   "id": 1374853,
+   "name": "Clockwork Courser (PERM)",
+   "school": "",
+   "level": 0,
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color52_Index_3313.webp",
+   "stats": {
+    "CanonicalAllArmorPiercing": 2,
+    "SpeedBuff": 40
+   },
+   "gearStats": {
+    "CanonicalAllArmorPiercing": 2,
+    "SpeedBuff": 40
+   },
+   "set": 0
+  },
+  {
+   "id": 1359779,
+   "name": "Crystal Unicorn (PERM)",
+   "school": "",
+   "level": 0,
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color48_Index_3016.webp",
+   "stats": {
+    "CanonicalAllAccuracy": 2,
+    "SpeedBuff": 40
+   },
+   "gearStats": {
+    "CanonicalAllAccuracy": 2,
+    "SpeedBuff": 40
+   },
+   "set": 0
+  },
+  {
+   "id": 1392136,
+   "name": "Death Ghulture (PERM)",
+   "school": "",
+   "level": 0,
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color54_Index_3433.webp",
+   "stats": {
+    "CanonicalDeathDamage": 3,
+    "SpeedBuff": 40
+   },
+   "gearStats": {
+    "CanonicalDeathDamage": 3,
+    "SpeedBuff": 40
+   },
+   "set": 0
+  },
+  {
+   "id": 1383147,
+   "name": "Desert Racer (PERM)",
+   "school": "",
+   "level": 0,
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color53_Index_3335.webp",
+   "stats": {
+    "CanonicalPowerPip": 2,
+    "SpeedBuff": 40
+   },
+   "gearStats": {
+    "CanonicalPowerPip": 2,
+    "SpeedBuff": 40
+   },
+   "set": 0
+  },
+  {
+   "id": 1479027,
+   "name": "Enchanted Battle Broom (1 Day)",
+   "school": "",
+   "level": 0,
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color04_Index_200.webp",
+   "stats": {
+    "CanonicalAllDamage": 2,
+    "SpeedBuff": 40
+   },
+   "gearStats": {
+    "CanonicalAllDamage": 2,
+    "SpeedBuff": 40
+   },
+   "set": 0
+  },
+  {
+   "id": 1470112,
+   "name": "Festive Fox (PERM)",
+   "school": "",
+   "level": 0,
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color64_Index_4095.webp",
+   "stats": {
+    "CanonicalAllArmorPiercing": 1,
+    "SpeedBuff": 40
+   },
+   "gearStats": {
+    "CanonicalAllArmorPiercing": 1,
+    "SpeedBuff": 40
+   },
+   "set": 0
+  },
+  {
+   "id": 1392137,
+   "name": "Fire Ghulture (PERM)",
+   "school": "",
+   "level": 0,
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color54_Index_3434.webp",
+   "stats": {
+    "CanonicalFireDamage": 3,
+    "SpeedBuff": 40
+   },
+   "gearStats": {
+    "CanonicalFireDamage": 3,
+    "SpeedBuff": 40
+   },
+   "set": 0
+  },
+  {
+   "id": 1524588,
+   "name": "Haros' Ferry (1 Day)",
+   "school": "",
+   "level": 0,
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color77_Index_4909.webp",
+   "stats": {
+    "CanonicalAllDamage": 1,
+    "SpeedBuff": 40
+   },
+   "gearStats": {
+    "CanonicalAllDamage": 1,
+    "SpeedBuff": 40
+   },
+   "set": 1530288
+  },
+  {
+   "id": 1524587,
+   "name": "Haros' Ferry (7 Day)",
+   "school": "",
+   "level": 0,
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color77_Index_4909.webp",
+   "stats": {
+    "CanonicalAllDamage": 1,
+    "SpeedBuff": 40
+   },
+   "gearStats": {
+    "CanonicalAllDamage": 1,
+    "SpeedBuff": 40
+   },
+   "set": 1530288
+  },
+  {
+   "id": 1524586,
+   "name": "Haros' Ferry (PERM)",
+   "school": "",
+   "level": 0,
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color77_Index_4909.webp",
+   "stats": {
+    "CanonicalAllDamage": 1,
+    "SpeedBuff": 40
+   },
+   "gearStats": {
+    "CanonicalAllDamage": 1,
+    "SpeedBuff": 40
+   },
+   "set": 1530288
+  },
+  {
+   "id": 1392138,
+   "name": "Ice Ghulture (PERM)",
+   "school": "",
+   "level": 0,
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color54_Index_3435.webp",
+   "stats": {
+    "CanonicalIceDamage": 3,
+    "SpeedBuff": 40
+   },
+   "gearStats": {
+    "CanonicalIceDamage": 3,
+    "SpeedBuff": 40
+   },
+   "set": 0
+  },
+  {
+   "id": 1392139,
+   "name": "Life Ghulture (PERM)",
+   "school": "",
+   "level": 0,
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color54_Index_3436.webp",
+   "stats": {
+    "CanonicalLifeDamage": 3,
+    "SpeedBuff": 40
+   },
+   "gearStats": {
+    "CanonicalLifeDamage": 3,
+    "SpeedBuff": 40
+   },
+   "set": 0
+  },
+  {
+   "id": 1553750,
+   "name": "Lil' Steam Engine (PERM)",
+   "school": "",
+   "level": 0,
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color85_Index_5432.webp",
+   "stats": {
+    "SpeedBuff": 40
+   },
+   "gearStats": {
+    "SpeedBuff": 40
+   },
+   "set": 1569213
+  },
+  {
+   "id": 1499135,
+   "name": "Majestic Crane (1 Day)",
+   "school": "",
+   "level": 0,
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color69_Index_4390.webp",
+   "stats": {
+    "SpeedBuff": 40
+   },
+   "gearStats": {
+    "SpeedBuff": 40
+   },
+   "set": 1502810
+  },
+  {
+   "id": 1499134,
+   "name": "Majestic Crane (7 Day)",
+   "school": "",
+   "level": 0,
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color69_Index_4390.webp",
+   "stats": {
+    "SpeedBuff": 40
+   },
+   "gearStats": {
+    "SpeedBuff": 40
+   },
+   "set": 1502810
+  },
+  {
+   "id": 1499133,
+   "name": "Majestic Crane (PERM)",
+   "school": "",
+   "level": 0,
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color69_Index_4390.webp",
+   "stats": {
+    "SpeedBuff": 40
+   },
+   "gearStats": {
+    "SpeedBuff": 40
+   },
+   "set": 1502810
+  },
+  {
+   "id": 1359716,
+   "name": "Mammoth Mini (PERM)",
+   "school": "",
+   "level": 0,
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2974.webp",
+   "stats": {
+    "CanonicalLifeHealing": 2,
+    "SpeedBuff": 40
+   },
+   "gearStats": {
+    "CanonicalLifeHealing": 2,
+    "SpeedBuff": 40
+   },
+   "set": 0
+  },
+  {
+   "id": 1392140,
+   "name": "Myth Ghulture (PERM)",
+   "school": "",
+   "level": 0,
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color54_Index_3437.webp",
+   "stats": {
+    "CanonicalMythDamage": 3,
+    "SpeedBuff": 40
+   },
+   "gearStats": {
+    "CanonicalMythDamage": 3,
+    "SpeedBuff": 40
+   },
+   "set": 0
+  },
+  {
+   "id": 1470041,
+   "name": "Roc (PERM)",
+   "school": "",
+   "level": 0,
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color65_Index_4110.webp",
+   "stats": {
+    "CanonicalPowerPip": 3,
+    "SpeedBuff": 40
+   },
+   "gearStats": {
+    "CanonicalPowerPip": 3,
+    "SpeedBuff": 40
+   },
+   "set": 0
+  },
+  {
+   "id": 1494948,
+   "name": "Rubber Ducky (1-day)",
+   "school": "",
+   "level": 0,
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color50_Index_3172.webp",
+   "stats": {
+    "SpeedBuff": 20
+   },
+   "gearStats": {
+    "SpeedBuff": 20
+   },
+   "set": 1494943
+  },
+  {
+   "id": 1502570,
+   "name": "Rubber Ducky (1-day)",
+   "school": "",
+   "level": 0,
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color50_Index_3172.webp",
+   "stats": {
+    "SpeedBuff": 20
+   },
+   "gearStats": {
+    "SpeedBuff": 20
+   },
+   "set": 1502572
+  },
+  {
+   "id": 1507025,
+   "name": "Stompy Bronto (1 Day)",
+   "school": "",
+   "level": 0,
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color70_Index_4418.webp",
+   "stats": {
+    "SpeedBuff": 40
+   },
+   "gearStats": {
+    "SpeedBuff": 40
+   },
+   "set": 1505228
+  },
+  {
+   "id": 1507021,
+   "name": "Stompy Bronto (7 Day)",
+   "school": "",
+   "level": 0,
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color70_Index_4418.webp",
+   "stats": {
+    "SpeedBuff": 40
+   },
+   "gearStats": {
+    "SpeedBuff": 40
+   },
+   "set": 1505228
+  },
+  {
+   "id": 1499219,
+   "name": "Stompy Bronto (PERM)",
+   "school": "",
+   "level": 0,
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color70_Index_4418.webp",
+   "stats": {
+    "SpeedBuff": 40
+   },
+   "gearStats": {
+    "SpeedBuff": 40
+   },
+   "set": 1505228
+  },
+  {
+   "id": 1392141,
+   "name": "Storm Ghulture (PERM)",
+   "school": "",
+   "level": 0,
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color54_Index_3438.webp",
+   "stats": {
+    "CanonicalStormDamage": 3,
+    "SpeedBuff": 40
+   },
+   "gearStats": {
+    "CanonicalStormDamage": 3,
+    "SpeedBuff": 40
+   },
+   "set": 0
+  },
+  {
+   "id": 1524592,
+   "name": "Stygian Ferry (1 Day)",
+   "school": "",
+   "level": 0,
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color78_Index_4988.webp",
+   "stats": {
+    "CanonicalAllDamage": 1,
+    "SpeedBuff": 40
+   },
+   "gearStats": {
+    "CanonicalAllDamage": 1,
+    "SpeedBuff": 40
+   },
+   "set": 1530286
+  },
+  {
+   "id": 1524593,
+   "name": "Stygian Ferry (7 Day)",
+   "school": "",
+   "level": 0,
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color78_Index_4988.webp",
+   "stats": {
+    "CanonicalAllDamage": 1,
+    "SpeedBuff": 40
+   },
+   "gearStats": {
+    "CanonicalAllDamage": 1,
+    "SpeedBuff": 40
+   },
+   "set": 1530286
+  },
+  {
+   "id": 1524594,
+   "name": "Stygian Ferry (PERM)",
+   "school": "",
+   "level": 0,
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color78_Index_4988.webp",
+   "stats": {
+    "CanonicalAllDamage": 1,
+    "SpeedBuff": 40
+   },
+   "gearStats": {
+    "CanonicalAllDamage": 1,
+    "SpeedBuff": 40
+   },
+   "set": 1530286
+  },
+  {
+   "id": 1507034,
+   "name": "Sweet Ride! (1 Day)",
+   "school": "",
+   "level": 0,
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color71_Index_4537.webp",
+   "stats": {
+    "SpeedBuff": 40
+   },
+   "gearStats": {
+    "SpeedBuff": 40
+   },
+   "set": 1505295
+  },
+  {
+   "id": 1507033,
+   "name": "Sweet Ride! (7 Day)",
+   "school": "",
+   "level": 0,
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color71_Index_4537.webp",
+   "stats": {
+    "SpeedBuff": 40
+   },
+   "gearStats": {
+    "SpeedBuff": 40
+   },
+   "set": 1505295
+  },
+  {
+   "id": 1507000,
+   "name": "Sweet Ride! (PERM)",
+   "school": "",
+   "level": 0,
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color71_Index_4537.webp",
+   "stats": {
+    "SpeedBuff": 40
+   },
+   "gearStats": {
+    "SpeedBuff": 40
+   },
+   "set": 1505295
+  },
+  {
+   "id": 1507601,
+   "name": "Tartarus Ferry (1 Day)",
+   "school": "",
+   "level": 0,
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color77_Index_4910.webp",
+   "stats": {
+    "CanonicalAllDamage": 1,
+    "SpeedBuff": 40
+   },
+   "gearStats": {
+    "CanonicalAllDamage": 1,
+    "SpeedBuff": 40
+   },
+   "set": 1530287
+  },
+  {
+   "id": 1507602,
+   "name": "Tartarus Ferry (7 Day)",
+   "school": "",
+   "level": 0,
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color77_Index_4910.webp",
+   "stats": {
+    "CanonicalAllDamage": 1,
+    "SpeedBuff": 40
+   },
+   "gearStats": {
+    "CanonicalAllDamage": 1,
+    "SpeedBuff": 40
+   },
+   "set": 1530287
+  },
+  {
+   "id": 1507603,
+   "name": "Tartarus Ferry (Perm)",
+   "school": "",
+   "level": 0,
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color77_Index_4910.webp",
+   "stats": {
+    "CanonicalAllDamage": 1,
+    "SpeedBuff": 40
+   },
+   "gearStats": {
+    "CanonicalAllDamage": 1,
+    "SpeedBuff": 40
+   },
+   "set": 1530287
+  },
+  {
+   "id": 1507024,
+   "name": "Trompy Bronto (1 Day)",
+   "school": "",
+   "level": 0,
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color70_Index_4420.webp",
+   "stats": {
+    "SpeedBuff": 40
+   },
+   "gearStats": {
+    "SpeedBuff": 40
+   },
+   "set": 1505230
+  },
+  {
+   "id": 1507023,
+   "name": "Trompy Bronto (7 Day)",
+   "school": "",
+   "level": 0,
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color70_Index_4420.webp",
+   "stats": {
+    "SpeedBuff": 40
+   },
+   "gearStats": {
+    "SpeedBuff": 40
+   },
+   "set": 1505230
+  },
+  {
+   "id": 1499223,
+   "name": "Trompy Bronto (PERM)",
+   "school": "",
+   "level": 0,
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color70_Index_4420.webp",
+   "stats": {
+    "SpeedBuff": 40
+   },
+   "gearStats": {
+    "SpeedBuff": 40
+   },
+   "set": 1505230
+  },
+  {
+   "id": 1254201,
+   "name": "Vulpine Avenger (PERM)",
+   "school": "",
+   "level": 0,
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color57_Index_3619.webp",
+   "stats": {
+    "CanonicalAllArmorPiercing": 2,
+    "SpeedBuff": 40
+   },
+   "gearStats": {
+    "CanonicalAllArmorPiercing": 2,
+    "SpeedBuff": 40
+   },
+   "set": 0
+  },
+  {
+   "id": 1359780,
+   "name": "Waddling Witch Hut (PERM)",
+   "school": "",
+   "level": 0,
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color48_Index_3039.webp",
+   "stats": {
+    "CanonicalPowerPip": 2,
+    "SpeedBuff": 40
+   },
+   "gearStats": {
+    "CanonicalPowerPip": 2,
+    "SpeedBuff": 40
+   },
+   "set": 0
+  }
+ ]
+}

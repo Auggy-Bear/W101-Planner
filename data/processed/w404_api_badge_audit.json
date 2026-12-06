@@ -1,0 +1,3591 @@
+{
+ "raid_count": 821,
+ "raid_item_sample": [
+  {
+   "template_id": 1712287,
+   "name": "Ardent Crimefighter's Hat (Level 180+)",
+   "level": 180,
+   "sub_type": 0,
+   "src_mask": 1028
+  },
+  {
+   "template_id": 1693998,
+   "name": "Ardent Crimefighter's Hat (Level 170+)",
+   "level": 170,
+   "sub_type": 0,
+   "src_mask": 1030
+  },
+  {
+   "template_id": 1712308,
+   "name": "Ardent Private Eye's Hat (Level 180+)",
+   "level": 180,
+   "sub_type": 0,
+   "src_mask": 1028
+  },
+  {
+   "template_id": 1696019,
+   "name": "Ardent Private Eye's Hat (Level 170+)",
+   "level": 170,
+   "sub_type": 0,
+   "src_mask": 1028
+  },
+  {
+   "template_id": 1569119,
+   "name": "Balanced Conical of The Void (Level 150+)",
+   "level": 150,
+   "sub_type": 0,
+   "src_mask": 1026
+  },
+  {
+   "template_id": 1588732,
+   "name": "Balanced Conical of The Void (Level 160+)",
+   "level": 160,
+   "sub_type": 0,
+   "src_mask": 1028
+  },
+  {
+   "template_id": 1712290,
+   "name": "Clever Crimefighter's Hat (Level 180+)",
+   "level": 180,
+   "sub_type": 0,
+   "src_mask": 1028
+  },
+  {
+   "template_id": 1696001,
+   "name": "Clever Crimefighter's Hat (Level 170+)",
+   "level": 170,
+   "sub_type": 0,
+   "src_mask": 1030
+  },
+  {
+   "template_id": 1712311,
+   "name": "Clever Private Eye's Hat (Level 180+)",
+   "level": 180,
+   "sub_type": 0,
+   "src_mask": 1028
+  },
+  {
+   "template_id": 1696022,
+   "name": "Clever Private Eye's Hat (Level 170+)",
+   "level": 170,
+   "sub_type": 0,
+   "src_mask": 1028
+  },
+  {
+   "template_id": 1712288,
+   "name": "Crafty Crimefighter's Hat (Level 180+)",
+   "level": 180,
+   "sub_type": 0,
+   "src_mask": 1028
+  },
+  {
+   "template_id": 1693999,
+   "name": "Crafty Crimefighter's Hat (Level 170+)",
+   "level": 170,
+   "sub_type": 0,
+   "src_mask": 1030
+  },
+  {
+   "template_id": 1712309,
+   "name": "Crafty Private Eye's Hat (Level 180+)",
+   "level": 180,
+   "sub_type": 0,
+   "src_mask": 1028
+  },
+  {
+   "template_id": 1696020,
+   "name": "Crafty Private Eye's Hat (Level 170+)",
+   "level": 170,
+   "sub_type": 0,
+   "src_mask": 1028
+  },
+  {
+   "template_id": 1663365,
+   "name": "Daemonic Crown of Freezing (Level 170+)",
+   "level": 170,
+   "sub_type": 0,
+   "src_mask": 1028
+  },
+  {
+   "template_id": 1663366,
+   "name": "Daemonic Crown of Health (Level 170+)",
+   "level": 170,
+   "sub_type": 0,
+   "src_mask": 1028
+  },
+  {
+   "template_id": 1663367,
+   "name": "Daemonic Crown of Infamy (Level 170+)",
+   "level": 170,
+   "sub_type": 0,
+   "src_mask": 1028
+  },
+  {
+   "template_id": 1663364,
+   "name": "Daemonic Crown of Overheating (Level 170+)",
+   "level": 170,
+   "sub_type": 0,
+   "src_mask": 1028
+  },
+  {
+   "template_id": 1663363,
+   "name": "Daemonic Crown of Overwriting (Level 170+)",
+   "level": 170,
+   "sub_type": 0,
+   "src_mask": 1028
+  },
+  {
+   "template_id": 1663368,
+   "name": "Daemonic Crown of Surging (Level 170+)",
+   "level": 170,
+   "sub_type": 0,
+   "src_mask": 1028
+  },
+  {
+   "template_id": 1588733,
+   "name": "Deadly Conical of The Void (Level 160+)",
+   "level": 160,
+   "sub_type": 0,
+   "src_mask": 1028
+  },
+  {
+   "template_id": 1569120,
+   "name": "Deadly Conical of The Void (Level 150+)",
+   "level": 150,
+   "sub_type": 0,
+   "src_mask": 1026
+  },
+  {
+   "template_id": 1712289,
+   "name": "Dynamic Crimefighter's Hat (Level 180+)",
+   "level": 180,
+   "sub_type": 0,
+   "src_mask": 1028
+  },
+  {
+   "template_id": 1696000,
+   "name": "Dynamic Crimefighter's Hat (Level 170+)",
+   "level": 170,
+   "sub_type": 0,
+   "src_mask": 1030
+  },
+  {
+   "template_id": 1712310,
+   "name": "Dynamic Private Eye's Hat (Level 180+)",
+   "level": 180,
+   "sub_type": 0,
+   "src_mask": 1028
+  }
+ ],
+ "badge_count": 76,
+ "badge_items": [
+  {
+   "template_id": 1588684,
+   "name": "Aeon Helm",
+   "level": 0,
+   "school": "All",
+   "sub_type": "hat",
+   "badge_requirements": [
+    {
+     "display": "Foremost Everythingist",
+     "name": "FinishALLNovusQuests",
+     "apply_not": false
+    }
+   ],
+   "purchase_requirements": {
+    "apply_not": false,
+    "operator": "ROP_AND",
+    "requirements": [
+     {
+      "apply_not": false,
+      "badge_display_name": "Foremost Everythingist",
+      "badge_name": "FinishALLNovusQuests",
+      "class": "ReqHasBadge",
+      "operator": "ROP_AND"
+     }
+    ]
+   },
+   "acquisition": {
+    "sold_by": [
+     {
+      "cost": 35000,
+      "currency_icon_path": "GUI/Art/Art_Gold.dds",
+      "currency_label": "Gold",
+      "currency_type": "gold",
+      "npc_display_name": "Imelda Scratcherton",
+      "npc_template_id": 1588677,
+      "shop_order": 0,
+      "shop_title": "Vicorgian Finery",
+      "source": "wiz_shopping"
+     }
+    ]
+   },
+   "local_bg": "Foremost Everythingist"
+  },
+  {
+   "template_id": 1689453,
+   "name": "Aethyr Titan's Countenance",
+   "level": 0,
+   "school": "All",
+   "sub_type": "hat",
+   "badge_requirements": [
+    {
+     "display": "Scion of Challenge Mode",
+     "name": "Challenge-Rematch-Arc3-04",
+     "apply_not": false
+    }
+   ],
+   "purchase_requirements": {
+    "apply_not": false,
+    "operator": "ROP_AND",
+    "requirements": [
+     {
+      "apply_not": false,
+      "badge_display_name": "Scion of Challenge Mode",
+      "badge_name": "Challenge-Rematch-Arc3-04",
+      "class": "ReqHasBadge",
+      "operator": "ROP_AND"
+     }
+    ]
+   },
+   "acquisition": {
+    "sold_by": [
+     {
+      "cost": 25000,
+      "currency_icon_path": "GUI/Art/Art_Gold.dds",
+      "currency_label": "Gold",
+      "currency_type": "gold",
+      "npc_display_name": "Raquel",
+      "npc_template_id": 1562001,
+      "shop_order": 0,
+      "shop_title": "Gear",
+      "source": "wiz_shopping"
+     }
+    ]
+   },
+   "local_bg": "Scion of Challenge Mode"
+  },
+  {
+   "template_id": 1430781,
+   "name": "Blaze's Garnet Cowl",
+   "level": 0,
+   "school": "All",
+   "sub_type": "hat",
+   "badge_requirements": [
+    {
+     "display": "Team Player",
+     "name": "TeamPlayer",
+     "apply_not": false
+    }
+   ],
+   "purchase_requirements": {
+    "apply_not": false,
+    "operator": "ROP_AND",
+    "requirements": [
+     {
+      "apply_not": false,
+      "badge_display_name": "Team Player",
+      "badge_name": "TeamPlayer",
+      "class": "ReqHasBadge",
+      "operator": "ROP_AND"
+     }
+    ]
+   },
+   "acquisition": {
+    "sold_by": [
+     {
+      "cost": 20000,
+      "currency_icon_path": "GUI/Art/Art_Gold.dds",
+      "currency_label": "Gold",
+      "currency_type": "gold",
+      "npc_display_name": "Derrick Blaze",
+      "npc_template_id": 1435077,
+      "shop_order": 2,
+      "shop_title": "Derrick's Team Shop",
+      "source": "wiz_shopping"
+     }
+    ]
+   },
+   "local_bg": "Team Player"
+  },
+  {
+   "template_id": 1405803,
+   "name": "Dromel Turban",
+   "level": 0,
+   "school": "All",
+   "sub_type": "hat",
+   "badge_requirements": [
+    {
+     "display": "Ghultures' Bane",
+     "name": "Mirage-Dromel-Kill-Ghultures-1",
+     "apply_not": false
+    }
+   ],
+   "purchase_requirements": {
+    "apply_not": false,
+    "operator": "ROP_AND",
+    "requirements": [
+     {
+      "apply_not": false,
+      "badge_display_name": "Ghultures' Bane",
+      "badge_name": "Mirage-Dromel-Kill-Ghultures-1",
+      "class": "ReqHasBadge",
+      "operator": "ROP_AND"
+     }
+    ]
+   },
+   "acquisition": {
+    "sold_by": [
+     {
+      "cost": 8000,
+      "currency_icon_path": "GUI/Art/Art_Gold.dds",
+      "currency_label": "Gold",
+      "currency_type": "gold",
+      "npc_display_name": "Dromel Merchant",
+      "npc_template_id": 1521087,
+      "shop_order": 37,
+      "shop_title": "Guillermel's Equipment Shop",
+      "source": "wiz_shopping"
+     },
+     {
+      "cost": 8000,
+      "currency_icon_path": "GUI/Art/Art_Gold.dds",
+      "currency_label": "Gold",
+      "currency_type": "gold",
+      "npc_display_name": "Guillermel",
+      "npc_template_id": 1381118,
+      "shop_order": 37,
+      "shop_title": "Guillermel's Equipment Shop",
+      "source": "wiz_shopping"
+     }
+    ]
+   },
+   "local_bg": "Ghultures' Bane"
+  },
+  {
+   "template_id": 1515771,
+   "name": "Dyeable Candymancer Cap",
+   "level": 0,
+   "school": "All",
+   "sub_type": "hat",
+   "badge_requirements": [
+    {
+     "display": "Clean Plate Club",
+     "name": "FinishKMQuests",
+     "apply_not": false
+    }
+   ],
+   "purchase_requirements": {
+    "apply_not": false,
+    "operator": "ROP_AND",
+    "requirements": [
+     {
+      "apply_not": false,
+      "badge_display_name": "Clean Plate Club",
+      "badge_name": "FinishKMQuests",
+      "class": "ReqHasBadge",
+      "operator": "ROP_AND"
+     }
+    ]
+   },
+   "acquisition": {
+    "crafted_by": [
+     {
+      "category_name": "Themed Gear Set",
+      "cooldown_display": "Instant",
+      "recipe_display_name": "Dyeable Candymancer Cap",
+      "recipe_object_name": "Recipe-RMS-KM-Blank-Hat-003",
+      "recipe_template_id": 4611686018690331414
+     }
+    ],
+    "sold_by": [
+     {
+      "cost": 8000,
+      "currency_icon_path": "GUI/Art/Art_Gold.dds",
+      "currency_label": "Gold",
+      "currency_type": "gold",
+      "npc_display_name": "Johann",
+      "npc_template_id": 1513279,
+      "shop_order": 1,
+      "shop_title": "Karamelle Rewards Program",
+      "source": "wiz_shopping"
+     }
+    ]
+   },
+   "local_bg": "Clean Plate Club"
+  },
+  {
+   "template_id": 1537816,
+   "name": "Dyeable Demiurge's Helm",
+   "level": 0,
+   "school": "All",
+   "sub_type": "hat",
+   "badge_requirements": [
+    {
+     "display": "Cosmic Completionist",
+     "name": "FinishALLLemuriaQuests",
+     "apply_not": false
+    }
+   ],
+   "purchase_requirements": {
+    "apply_not": false,
+    "operator": "ROP_AND",
+    "requirements": [
+     {
+      "apply_not": false,
+      "badge_display_name": "Cosmic Completionist",
+      "badge_name": "FinishALLLemuriaQuests",
+      "class": "ReqHasBadge",
+      "operator": "ROP_AND"
+     }
+    ]
+   },
+   "acquisition": {
+    "sold_by": [
+     {
+      "cost": 10000,
+      "currency_icon_path": "GUI/Art/Art_Gold.dds",
+      "currency_label": "Gold",
+      "currency_type": "gold",
+      "npc_display_name": "Avahi",
+      "npc_template_id": 1528176,
+      "shop_order": 2,
+      "shop_title": "Hue Plaza",
+      "source": "wiz_shopping"
+     }
+    ]
+   },
+   "local_bg": "Cosmic Completionist"
+  },
+  {
+   "template_id": 1673671,
+   "name": "Heretical Hood",
+   "level": 170,
+   "school": "All",
+   "sub_type": "hat",
+   "badge_requirements": [
+    {
+     "display": "Earn all badges for Challenge Mode in Selenopolis",
+     "name": "Challenge-KT-SE-All-02",
+     "apply_not": false
+    }
+   ],
+   "purchase_requirements": {
+    "apply_not": false,
+    "operator": "ROP_AND",
+    "requirements": [
+     {
+      "apply_not": false,
+      "badge_display_name": "Earn all badges for Challenge Mode in Selenopolis",
+      "badge_name": "Challenge-KT-SE-All-02",
+      "class": "ReqHasBadge",
+      "operator": "ROP_AND"
+     }
+    ]
+   },
+   "acquisition": {
+    "sold_by": [
+     {
+      "cost": 25000,
+      "currency_icon_path": "GUI/Art/Art_Gold.dds",
+      "currency_label": "Gold",
+      "currency_type": "gold",
+      "npc_display_name": "Abel",
+      "npc_template_id": 1677312,
+      "shop_order": 7,
+      "shop_title": "Gear",
+      "source": "wiz_shopping"
+     }
+    ]
+   },
+   "local_bg": "Earn all badges for Challenge Mode in Selenopolis"
+  },
+  {
+   "template_id": 1405806,
+   "name": "Hood Turban",
+   "level": 0,
+   "school": "All",
+   "sub_type": "hat",
+   "badge_requirements": [
+    {
+     "display": "Aggrobah Enforcer",
+     "name": "Mirage-Hood-Kill-GangMembers-1",
+     "apply_not": false
+    }
+   ],
+   "purchase_requirements": {
+    "apply_not": false,
+    "operator": "ROP_AND",
+    "requirements": [
+     {
+      "apply_not": false,
+      "badge_display_name": "Aggrobah Enforcer",
+      "badge_name": "Mirage-Hood-Kill-GangMembers-1",
+      "class": "ReqHasBadge",
+      "operator": "ROP_AND"
+     }
+    ]
+   },
+   "acquisition": {
+    "sold_by": [
+     {
+      "cost": 8000,
+      "currency_icon_path": "GUI/Art/Art_Gold.dds",
+      "currency_label": "Gold",
+      "currency_type": "gold",
+      "npc_display_name": "Robin",
+      "npc_template_id": 1397214,
+      "shop_order": 1,
+      "shop_title": "Robin's Equipment Shop",
+      "source": "wiz_shopping"
+     }
+    ]
+   },
+   "local_bg": "Aggrobah Enforcer"
+  },
+  {
+   "template_id": 1405800,
+   "name": "House Calixco Turban",
+   "level": 0,
+   "school": "All",
+   "sub_type": "hat",
+   "badge_requirements": [
+    {
+     "display": "Boa Bruiser",
+     "name": "Mirage-Calixco-Kill-Boas-1",
+     "apply_not": false
+    }
+   ],
+   "purchase_requirements": {
+    "apply_not": false,
+    "operator": "ROP_AND",
+    "requirements": [
+     {
+      "apply_not": false,
+      "badge_display_name": "Boa Bruiser",
+      "badge_name": "Mirage-Calixco-Kill-Boas-1",
+      "class": "ReqHasBadge",
+      "operator": "ROP_AND"
+     }
+    ]
+   },
+   "acquisition": {
+    "sold_by": [
+     {
+      "cost": 8000,
+      "currency_icon_path": "GUI/Art/Art_Gold.dds",
+      "currency_label": "Gold",
+      "currency_type": "gold",
+      "npc_display_name": "Advisor Francy Fries",
+      "npc_template_id": 1391117,
+      "shop_order": 1,
+      "shop_title": "Advisor Francy Fries's Equipment Shop",
+      "source": "wiz_shopping"
+     }
+    ]
+   },
+   "local_bg": "Boa Bruiser"
+  },
+  {
+   "template_id": 1405809,
+   "name": "House Sayameez Turban",
+   "level": 0,
+   "school": "All",
+   "sub_type": "hat",
+   "badge_requirements": [
+    {
+     "display": "Sayameez Sergeant",
+     "name": "Mirage-Sayameez-Kill-Bumbai-1",
+     "apply_not": false
+    }
+   ],
+   "purchase_requirements": {
+    "apply_not": false,
+    "operator": "ROP_AND",
+    "requirements": [
+     {
+      "apply_not": false,
+      "badge_display_name": "Sayameez Sergeant",
+      "badge_name": "Mirage-Sayameez-Kill-Bumbai-1",
+      "class": "ReqHasBadge",
+      "operator": "ROP_AND"
+     }
+    ]
+   },
+   "acquisition": {
+    "sold_by": [
+     {
+      "cost": 8000,
+      "currency_icon_path": "GUI/Art/Art_Gold.dds",
+      "currency_label": "Gold",
+      "currency_type": "gold",
+      "npc_display_name": "Prefect Josapat",
+      "npc_template_id": 1365078,
+      "shop_order": 1,
+      "shop_title": "Prefect Josapat's Equipment Shop",
+      "source": "wiz_shopping"
+     }
+    ]
+   },
+   "local_bg": "Sayameez Sergeant"
+  },
+  {
+   "template_id": 1405815,
+   "name": "House Tabbi Turban",
+   "level": 0,
+   "school": "All",
+   "sub_type": "hat",
+   "badge_requirements": [
+    {
+     "display": "Tabbi Soldier",
+     "name": "Mirage-Tabbi-Kill-Purrzians-1",
+     "apply_not": false
+    }
+   ],
+   "purchase_requirements": {
+    "apply_not": false,
+    "operator": "ROP_AND",
+    "requirements": [
+     {
+      "apply_not": false,
+      "badge_display_name": "Tabbi Soldier",
+      "badge_name": "Mirage-Tabbi-Kill-Purrzians-1",
+      "class": "ReqHasBadge",
+      "operator": "ROP_AND"
+     }
+    ]
+   },
+   "acquisition": {
+    "sold_by": [
+     {
+      "cost": 8000,
+      "currency_icon_path": "GUI/Art/Art_Gold.dds",
+      "currency_label": "Gold",
+      "currency_type": "gold",
+      "npc_display_name": "Captain Kettay",
+      "npc_template_id": 1381308,
+      "shop_order": 1,
+      "shop_title": "Captain Kettay's Equipment Shop",
+      "source": "wiz_shopping"
+     }
+    ]
+   },
+   "local_bg": "Tabbi Soldier"
+  },
+  {
+   "template_id": 1768679,
+   "name": "Luminescent Jellyfish Bonnet",
+   "level": 190,
+   "school": "All",
+   "sub_type": "hat",
+   "badge_requirements": [
+    {
+     "display": "Earn all badges for Ahmarra Challenge Mode",
+     "name": "Challenge-AH-All-02",
+     "apply_not": false
+    }
+   ],
+   "purchase_requirements": {
+    "apply_not": false,
+    "operator": "ROP_AND",
+    "requirements": [
+     {
+      "apply_not": false,
+      "badge_display_name": "Earn all badges for Ahmarra Challenge Mode",
+      "badge_name": "Challenge-AH-All-02",
+      "class": "ReqHasBadge",
+      "operator": "ROP_AND"
+     }
+    ]
+   },
+   "acquisition": {
+    "sold_by": [
+     {
+      "cost": 25000,
+      "currency_icon_path": "GUI/Art/Art_Gold.dds",
+      "currency_label": "Gold",
+      "currency_type": "gold",
+      "npc_display_name": "Reya Fletcher",
+      "npc_template_id": 1768347,
+      "shop_order": 0,
+      "shop_title": "Gear",
+      "source": "wiz_shopping"
+     }
+    ]
+   },
+   "local_bg": "Earn all badges for Ahmarra Challenge Mode"
+  },
+  {
+   "template_id": 1696116,
+   "name": "Mask of the Oracle",
+   "level": 0,
+   "school": "All",
+   "sub_type": "hat",
+   "badge_requirements": [
+    {
+     "display": "Earn all badges for Aquila Challenge Mode",
+     "name": "Challenge-AQ-All-02",
+     "apply_not": false
+    }
+   ],
+   "purchase_requirements": {
+    "apply_not": false,
+    "operator": "ROP_AND",
+    "requirements": [
+     {
+      "apply_not": false,
+      "badge_display_name": "Earn all badges for Aquila Challenge Mode",
+      "badge_name": "Challenge-AQ-All-02",
+      "class": "ReqHasBadge",
+      "operator": "ROP_AND"
+     }
+    ]
+   },
+   "acquisition": {
+    "sold_by": [
+     {
+      "cost": 25000,
+      "currency_icon_path": "GUI/Art/Art_Gold.dds",
+      "currency_label": "Gold",
+      "currency_type": "gold",
+      "npc_display_name": "Khalkos Coppersmith",
+      "npc_template_id": 1206001,
+      "shop_order": 0,
+      "shop_title": "Gear",
+      "source": "wiz_shopping"
+     }
+    ]
+   },
+   "local_bg": "Earn all badges for Aquila Challenge Mode"
+  },
+  {
+   "template_id": 1588681,
+   "name": "Masterpiece Helm",
+   "level": 0,
+   "school": "All",
+   "sub_type": "hat",
+   "badge_requirements": [
+    {
+     "display": "Champion of Art and Espionnage",
+     "name": "FinishAllNovusSideQuests",
+     "apply_not": false
+    }
+   ],
+   "purchase_requirements": {
+    "apply_not": false,
+    "operator": "ROP_AND",
+    "requirements": [
+     {
+      "apply_not": false,
+      "badge_display_name": "Champion of Art and Espionnage",
+      "badge_name": "FinishAllNovusSideQuests",
+      "class": "ReqHasBadge",
+      "operator": "ROP_AND"
+     }
+    ]
+   },
+   "acquisition": {
+    "crafted_by": [
+     {
+      "category_name": "Themed Gear Set",
+      "cooldown_display": "Instant",
+      "recipe_display_name": "Masterpiece Helm",
+      "recipe_object_name": "Recipe-RMS-Vendor-NV-Hat-Goop-L150-01",
+      "recipe_template_id": 4611686018474789594
+     }
+    ],
+    "sold_by": [
+     {
+      "cost": 35000,
+      "currency_icon_path": "GUI/Art/Art_Gold.dds",
+      "currency_label": "Gold",
+      "currency_type": "gold",
+      "npc_display_name": "Imelda Scratcherton",
+      "npc_template_id": 1588677,
+      "shop_order": 6,
+      "shop_title": "Vicorgian Finery",
+      "source": "wiz_shopping"
+     }
+    ]
+   },
+   "local_bg": "Champion of Art and Espionnage"
+  },
+  {
+   "template_id": 1739888,
+   "name": "Potbelly Robot Head",
+   "level": 40,
+   "school": "All",
+   "sub_type": "hat",
+   "badge_requirements": [
+    {
+     "display": "Earn all badges for Barkingham Palace Challenge Mode",
+     "name": "Challenge-G14-BP-All-02",
+     "apply_not": false
+    }
+   ],
+   "purchase_requirements": {
+    "apply_not": false,
+    "operator": "ROP_AND",
+    "requirements": [
+     {
+      "apply_not": false,
+      "badge_display_name": "Earn all badges for Barkingham Palace Challenge Mode",
+      "badge_name": "Challenge-G14-BP-All-02",
+      "class": "ReqHasBadge",
+      "operator": "ROP_AND"
+     }
+    ]
+   },
+   "acquisition": {
+    "sold_by": [
+     {
+      "cost": 25000,
+      "currency_icon_path": "GUI/Art/Art_Gold.dds",
+      "currency_label": "Gold",
+      "currency_type": "gold",
+      "npc_display_name": "Captain Dartmouth",
+      "npc_template_id": 1317695,
+      "shop_order": 1,
+      "shop_title": "Gear",
+      "source": "wiz_shopping"
+     }
+    ]
+   },
+   "local_bg": "Earn all badges for Barkingham Palace Challenge Mode"
+  },
+  {
+   "template_id": 1405812,
+   "name": "Serpentine Turban",
+   "level": 0,
+   "school": "All",
+   "sub_type": "hat",
+   "badge_requirements": [
+    {
+     "display": "Serpentine Scout",
+     "name": "Mirage-Sperpentine-Kill-CalixcoGuards-1",
+     "apply_not": false
+    }
+   ],
+   "purchase_requirements": {
+    "apply_not": false,
+    "operator": "ROP_AND",
+    "requirements": [
+     {
+      "apply_not": false,
+      "badge_display_name": "Serpentine Scout",
+      "badge_name": "Mirage-Sperpentine-Kill-CalixcoGuards-1",
+      "class": "ReqHasBadge",
+      "operator": "ROP_AND"
+     }
+    ]
+   },
+   "acquisition": {
+    "sold_by": [
+     {
+      "cost": 8000,
+      "currency_icon_path": "GUI/Art/Art_Gold.dds",
+      "currency_label": "Gold",
+      "currency_type": "gold",
+      "npc_display_name": "Destro-uctor",
+      "npc_template_id": 1391116,
+      "shop_order": 4,
+      "shop_title": "Destro-uctor's Equipment Shop",
+      "source": "wiz_shopping"
+     }
+    ]
+   },
+   "local_bg": "Serpentine Scout"
+  },
+  {
+   "template_id": 1625709,
+   "name": "Sneaky Wombat Mask",
+   "level": 0,
+   "school": "All",
+   "sub_type": "hat",
+   "badge_requirements": [
+    {
+     "display": "Complete all Wallaru Challenge Modes 50 Times",
+     "name": "Challenge-WL-All-02",
+     "apply_not": false
+    }
+   ],
+   "purchase_requirements": {
+    "apply_not": false,
+    "operator": "ROP_AND",
+    "requirements": [
+     {
+      "apply_not": false,
+      "badge_display_name": "Complete all Wallaru Challenge Modes 50 Times",
+      "badge_name": "Challenge-WL-All-02",
+      "class": "ReqHasBadge",
+      "operator": "ROP_AND"
+     }
+    ]
+   },
+   "acquisition": {
+    "sold_by": [
+     {
+      "cost": 35000,
+      "currency_icon_path": "GUI/Art/Art_Gold.dds",
+      "currency_label": "Gold",
+      "currency_type": "gold",
+      "npc_display_name": "Bluee",
+      "npc_template_id": 1628035,
+      "shop_order": 6,
+      "shop_title": "Bluee Dyes",
+      "source": "wiz_shopping"
+     }
+    ]
+   },
+   "local_bg": "Complete all Wallaru Challenge Modes 50 Times"
+  },
+  {
+   "template_id": 1712278,
+   "name": "Were-Wear Cap",
+   "level": 180,
+   "school": "All",
+   "sub_type": "hat",
+   "badge_requirements": [
+    {
+     "display": "Earn all badges for Darkmoor Challenge Modes",
+     "name": "Challenge-DM-All-02",
+     "apply_not": false
+    }
+   ],
+   "purchase_requirements": {
+    "apply_not": false,
+    "operator": "ROP_AND",
+    "requirements": [
+     {
+      "apply_not": false,
+      "badge_display_name": "Earn all badges for Darkmoor Challenge Modes",
+      "badge_name": "Challenge-DM-All-02",
+      "class": "ReqHasBadge",
+      "operator": "ROP_AND"
+     }
+    ]
+   },
+   "acquisition": {
+    "sold_by": [
+     {
+      "cost": 25000,
+      "currency_icon_path": "GUI/Art/Art_Gold.dds",
+      "currency_label": "Gold",
+      "currency_type": "gold",
+      "npc_display_name": "Lady Penelope",
+      "npc_template_id": 1707948,
+      "shop_order": 0,
+      "shop_title": "Gear",
+      "source": "wiz_shopping"
+     }
+    ]
+   },
+   "local_bg": "Earn all badges for Darkmoor Challenge Modes"
+  },
+  {
+   "template_id": 1588685,
+   "name": "Aeon Cape",
+   "level": 0,
+   "school": "All",
+   "sub_type": "robe",
+   "badge_requirements": [
+    {
+     "display": "Foremost Everythingist",
+     "name": "FinishALLNovusQuests",
+     "apply_not": false
+    }
+   ],
+   "purchase_requirements": {
+    "apply_not": false,
+    "operator": "ROP_AND",
+    "requirements": [
+     {
+      "apply_not": false,
+      "badge_display_name": "Foremost Everythingist",
+      "badge_name": "FinishALLNovusQuests",
+      "class": "ReqHasBadge",
+      "operator": "ROP_AND"
+     }
+    ]
+   },
+   "acquisition": {
+    "sold_by": [
+     {
+      "cost": 35000,
+      "currency_icon_path": "GUI/Art/Art_Gold.dds",
+      "currency_label": "Gold",
+      "currency_type": "gold",
+      "npc_display_name": "Imelda Scratcherton",
+      "npc_template_id": 1588677,
+      "shop_order": 9,
+      "shop_title": "Vicorgian Finery",
+      "source": "wiz_shopping"
+     }
+    ]
+   },
+   "local_bg": "Foremost Everythingist"
+  },
+  {
+   "template_id": 1689454,
+   "name": "Aethyr Titan's Armor",
+   "level": 0,
+   "school": "All",
+   "sub_type": "robe",
+   "badge_requirements": [
+    {
+     "display": "Scion of Challenge Mode",
+     "name": "Challenge-Rematch-Arc3-04",
+     "apply_not": false
+    }
+   ],
+   "purchase_requirements": {
+    "apply_not": false,
+    "operator": "ROP_AND",
+    "requirements": [
+     {
+      "apply_not": false,
+      "badge_display_name": "Scion of Challenge Mode",
+      "badge_name": "Challenge-Rematch-Arc3-04",
+      "class": "ReqHasBadge",
+      "operator": "ROP_AND"
+     }
+    ]
+   },
+   "acquisition": {
+    "sold_by": [
+     {
+      "cost": 25000,
+      "currency_icon_path": "GUI/Art/Art_Gold.dds",
+      "currency_label": "Gold",
+      "currency_type": "gold",
+      "npc_display_name": "Raquel",
+      "npc_template_id": 1562001,
+      "shop_order": 1,
+      "shop_title": "Gear",
+      "source": "wiz_shopping"
+     }
+    ]
+   },
+   "local_bg": "Scion of Challenge Mode"
+  },
+  {
+   "template_id": 1430782,
+   "name": "Blaze's Garnet Robe",
+   "level": 0,
+   "school": "All",
+   "sub_type": "robe",
+   "badge_requirements": [
+    {
+     "display": "Team Player",
+     "name": "TeamPlayer",
+     "apply_not": false
+    }
+   ],
+   "purchase_requirements": {
+    "apply_not": false,
+    "operator": "ROP_AND",
+    "requirements": [
+     {
+      "apply_not": false,
+      "badge_display_name": "Team Player",
+      "badge_name": "TeamPlayer",
+      "class": "ReqHasBadge",
+      "operator": "ROP_AND"
+     }
+    ]
+   },
+   "acquisition": {
+    "sold_by": [
+     {
+      "cost": 24000,
+      "currency_icon_path": "GUI/Art/Art_Gold.dds",
+      "currency_label": "Gold",
+      "currency_type": "gold",
+      "npc_display_name": "Derrick Blaze",
+      "npc_template_id": 1435077,
+      "shop_order": 0,
+      "shop_title": "Derrick's Team Shop",
+      "source": "wiz_shopping"
+     }
+    ]
+   },
+   "local_bg": "Team Player"
+  },
+  {
+   "template_id": 1405804,
+   "name": "Dromel Khlat",
+   "level": 0,
+   "school": "All",
+   "sub_type": "robe",
+   "badge_requirements": [
+    {
+     "display": "Trengil Thrasher",
+     "name": "Mirage-Dromel-Kill-Trengils-1",
+     "apply_not": false
+    }
+   ],
+   "purchase_requirements": {
+    "apply_not": false,
+    "operator": "ROP_AND",
+    "requirements": [
+     {
+      "apply_not": false,
+      "badge_display_name": "Trengil Thrasher",
+      "badge_name": "Mirage-Dromel-Kill-Trengils-1",
+      "class": "ReqHasBadge",
+      "operator": "ROP_AND"
+     }
+    ]
+   },
+   "acquisition": {
+    "sold_by": [
+     {
+      "cost": 12000,
+      "currency_icon_path": "GUI/Art/Art_Gold.dds",
+      "currency_label": "Gold",
+      "currency_type": "gold",
+      "npc_display_name": "Dromel Merchant",
+      "npc_template_id": 1521087,
+      "shop_order": 38,
+      "shop_title": "Guillermel's Equipment Shop",
+      "source": "wiz_shopping"
+     },
+     {
+      "cost": 12000,
+      "currency_icon_path": "GUI/Art/Art_Gold.dds",
+      "currency_label": "Gold",
+      "currency_type": "gold",
+      "npc_display_name": "Guillermel",
+      "npc_template_id": 1381118,
+      "shop_order": 38,
+      "shop_title": "Guillermel's Equipment Shop",
+      "source": "wiz_shopping"
+     }
+    ]
+   },
+   "local_bg": "Trengil Thrasher"
+  },
+  {
+   "template_id": 1515772,
+   "name": "Dyeable Candymancer Smock",
+   "level": 0,
+   "school": "All",
+   "sub_type": "robe",
+   "badge_requirements": [
+    {
+     "display": "Clean Plate Club",
+     "name": "FinishKMQuests",
+     "apply_not": false
+    }
+   ],
+   "purchase_requirements": {
+    "apply_not": false,
+    "operator": "ROP_AND",
+    "requirements": [
+     {
+      "apply_not": false,
+      "badge_display_name": "Clean Plate Club",
+      "badge_name": "FinishKMQuests",
+      "class": "ReqHasBadge",
+      "operator": "ROP_AND"
+     }
+    ]
+   },
+   "acquisition": {
+    "crafted_by": [
+     {
+      "category_name": "Themed Gear Set",
+      "cooldown_display": "Instant",
+      "recipe_display_name": "Dyeable Candymancer Smock",
+      "recipe_object_name": "Recipe-RMS-KM-Blank-Robe-003",
+      "recipe_template_id": 4611686019789698758
+     }
+    ],
+    "sold_by": [
+     {
+      "cost": 12000,
+      "currency_icon_path": "GUI/Art/Art_Gold.dds",
+      "currency_label": "Gold",
+      "currency_type": "gold",
+      "npc_display_name": "Johann",
+      "npc_template_id": 1513279,
+      "shop_order": 4,
+      "shop_title": "Karamelle Rewards Program",
+      "source": "wiz_shopping"
+     }
+    ]
+   },
+   "local_bg": "Clean Plate Club"
+  },
+  {
+   "template_id": 1537817,
+   "name": "Dyeable Demiurge's Armor",
+   "level": 0,
+   "school": "All",
+   "sub_type": "robe",
+   "badge_requirements": [
+    {
+     "display": "Cosmic Completionist",
+     "name": "FinishALLLemuriaQuests",
+     "apply_not": false
+    }
+   ],
+   "purchase_requirements": {
+    "apply_not": false,
+    "operator": "ROP_AND",
+    "requirements": [
+     {
+      "apply_not": false,
+      "badge_display_name": "Cosmic Completionist",
+      "badge_name": "FinishALLLemuriaQuests",
+      "class": "ReqHasBadge",
+      "operator": "ROP_AND"
+     }
+    ]
+   },
+   "acquisition": {
+    "sold_by": [
+     {
+      "cost": 14000,
+      "currency_icon_path": "GUI/Art/Art_Gold.dds",
+      "currency_label": "Gold",
+      "currency_type": "gold",
+      "npc_display_name": "Avahi",
+      "npc_template_id": 1528176,
+      "shop_order": 5,
+      "shop_title": "Hue Plaza",
+      "source": "wiz_shopping"
+     },
+     {
+      "cost": 14000,
+      "currency_icon_path": "GUI/Art/Art_Gold.dds",
+      "currency_label": "Gold",
+      "currency_type": "gold",
+      "npc_display_name": "Eloise Merryweather",
+      "npc_template_id": 1608114,
+      "shop_order": 2,
+      "shop_title": "Gear",
+      "source": "wiz_shopping"
+     },
+     {
+      "cost": 14000,
+      "currency_icon_path": "GUI/Art/Art_Gold.dds",
+      "currency_label": "Gold",
+      "currency_type": "gold",
+      "npc_display_name": "Eloise Merryweather",
+      "npc_template_id": 1687132,
+      "shop_order": 2,
+      "shop_title": "Gear",
+      "source": "wiz_shopping"
+     }
+    ]
+   },
+   "local_bg": "Cosmic Completionist"
+  },
+  {
+   "template_id": 1673672,
+   "name": "Heretical Armor",
+   "level": 170,
+   "school": "All",
+   "sub_type": "robe",
+   "badge_requirements": [
+    {
+     "display": "Earn all badges for Challenge Mode in Selenopolis",
+     "name": "Challenge-KT-SE-All-02",
+     "apply_not": false
+    }
+   ],
+   "purchase_requirements": {
+    "apply_not": false,
+    "operator": "ROP_AND",
+    "requirements": [
+     {
+      "apply_not": false,
+      "badge_display_name": "Earn all badges for Challenge Mode in Selenopolis",
+      "badge_name": "Challenge-KT-SE-All-02",
+      "class": "ReqHasBadge",
+      "operator": "ROP_AND"
+     }
+    ]
+   },
+   "acquisition": {
+    "sold_by": [
+     {
+      "cost": 25000,
+      "currency_icon_path": "GUI/Art/Art_Gold.dds",
+      "currency_label": "Gold",
+      "currency_type": "gold",
+      "npc_display_name": "Abel",
+      "npc_template_id": 1677312,
+      "shop_order": 8,
+      "shop_title": "Gear",
+      "source": "wiz_shopping"
+     }
+    ]
+   },
+   "local_bg": "Earn all badges for Challenge Mode in Selenopolis"
+  },
+  {
+   "template_id": 1405807,
+   "name": "Hood Khalat",
+   "level": 0,
+   "school": "All",
+   "sub_type": "robe",
+   "badge_requirements": [
+    {
+     "display": "Aggrobah Enforcer",
+     "name": "Mirage-Hood-Kill-GangMembers-1",
+     "apply_not": false
+    }
+   ],
+   "purchase_requirements": {
+    "apply_not": false,
+    "operator": "ROP_AND",
+    "requirements": [
+     {
+      "apply_not": false,
+      "badge_display_name": "Aggrobah Enforcer",
+      "badge_name": "Mirage-Hood-Kill-GangMembers-1",
+      "class": "ReqHasBadge",
+      "operator": "ROP_AND"
+     }
+    ]
+   },
+   "acquisition": {
+    "sold_by": [
+     {
+      "cost": 12000,
+      "currency_icon_path": "GUI/Art/Art_Gold.dds",
+      "currency_label": "Gold",
+      "currency_type": "gold",
+      "npc_display_name": "Robin",
+      "npc_template_id": 1397214,
+      "shop_order": 2,
+      "shop_title": "Robin's Equipment Shop",
+      "source": "wiz_shopping"
+     }
+    ]
+   },
+   "local_bg": "Aggrobah Enforcer"
+  },
+  {
+   "template_id": 1405801,
+   "name": "House Calixco Khalat",
+   "level": 0,
+   "school": "All",
+   "sub_type": "robe",
+   "badge_requirements": [
+    {
+     "display": "Calixco Commando",
+     "name": "Mirage-Calixco-Kill-Vipers-1",
+     "apply_not": false
+    }
+   ],
+   "purchase_requirements": {
+    "apply_not": false,
+    "operator": "ROP_AND",
+    "requirements": [
+     {
+      "apply_not": false,
+      "badge_display_name": "Calixco Commando",
+      "badge_name": "Mirage-Calixco-Kill-Vipers-1",
+      "class": "ReqHasBadge",
+      "operator": "ROP_AND"
+     }
+    ]
+   },
+   "acquisition": {
+    "sold_by": [
+     {
+      "cost": 12000,
+      "currency_icon_path": "GUI/Art/Art_Gold.dds",
+      "currency_label": "Gold",
+      "currency_type": "gold",
+      "npc_display_name": "Advisor Francy Fries",
+      "npc_template_id": 1391117,
+      "shop_order": 2,
+      "shop_title": "Advisor Francy Fries's Equipment Shop",
+      "source": "wiz_shopping"
+     }
+    ]
+   },
+   "local_bg": "Calixco Commando"
+  },
+  {
+   "template_id": 1405810,
+   "name": "House Sayameez Khalat",
+   "level": 0,
+   "school": "All",
+   "sub_type": "robe",
+   "badge_requirements": [
+    {
+     "display": "Dunes Marshal",
+     "name": "Mirage-Sayameez-Kill-Sandwitches-1",
+     "apply_not": false
+    }
+   ],
+   "purchase_requirements": {
+    "apply_not": false,
+    "operator": "ROP_AND",
+    "requirements": [
+     {
+      "apply_not": false,
+      "badge_display_name": "Dunes Marshal",
+      "badge_name": "Mirage-Sayameez-Kill-Sandwitches-1",
+      "class": "ReqHasBadge",
+      "operator": "ROP_AND"
+     }
+    ]
+   },
+   "acquisition": {
+    "sold_by": [
+     {
+      "cost": 12000,
+      "currency_icon_path": "GUI/Art/Art_Gold.dds",
+      "currency_label": "Gold",
+      "currency_type": "gold",
+      "npc_display_name": "Prefect Josapat",
+      "npc_template_id": 1365078,
+      "shop_order": 2,
+      "shop_title": "Prefect Josapat's Equipment Shop",
+      "source": "wiz_shopping"
+     }
+    ]
+   },
+   "local_bg": "Dunes Marshal"
+  },
+  {
+   "template_id": 1405816,
+   "name": "House Tabbi Khalat",
+   "level": 0,
+   "school": "All",
+   "sub_type": "robe",
+   "badge_requirements": [
+    {
+     "display": "Caterwaul Conscript",
+     "name": "Mirage-Tabbi-Kill-SandWyrms-1",
+     "apply_not": false
+    }
+   ],
+   "purchase_requirements": {
+    "apply_not": false,
+    "operator": "ROP_AND",
+    "requirements": [
+     {
+      "apply_not": false,
+      "badge_display_name": "Caterwaul Conscript",
+      "badge_name": "Mirage-Tabbi-Kill-SandWyrms-1",
+      "class": "ReqHasBadge",
+      "operator": "ROP_AND"
+     }
+    ]
+   },
+   "acquisition": {
+    "sold_by": [
+     {
+      "cost": 12000,
+      "currency_icon_path": "GUI/Art/Art_Gold.dds",
+      "currency_label": "Gold",
+      "currency_type": "gold",
+      "npc_display_name": "Captain Kettay",
+      "npc_template_id": 1381308,
+      "shop_order": 2,
+      "shop_title": "Captain Kettay's Equipment Shop",
+      "source": "wiz_shopping"
+     }
+    ]
+   },
+   "local_bg": "Caterwaul Conscript"
+  },
+  {
+   "template_id": 1768680,
+   "name": "Luminescent Jelly-fit",
+   "level": 190,
+   "school": "All",
+   "sub_type": "robe",
+   "badge_requirements": [
+    {
+     "display": "Earn all badges for Ahmarra Challenge Mode",
+     "name": "Challenge-AH-All-02",
+     "apply_not": false
+    }
+   ],
+   "purchase_requirements": {
+    "apply_not": false,
+    "operator": "ROP_AND",
+    "requirements": [
+     {
+      "apply_not": false,
+      "badge_display_name": "Earn all badges for Ahmarra Challenge Mode",
+      "badge_name": "Challenge-AH-All-02",
+      "class": "ReqHasBadge",
+      "operator": "ROP_AND"
+     }
+    ]
+   },
+   "acquisition": {
+    "sold_by": [
+     {
+      "cost": 25000,
+      "currency_icon_path": "GUI/Art/Art_Gold.dds",
+      "currency_label": "Gold",
+      "currency_type": "gold",
+      "npc_display_name": "Reya Fletcher",
+      "npc_template_id": 1768347,
+      "shop_order": 1,
+      "shop_title": "Gear",
+      "source": "wiz_shopping"
+     }
+    ]
+   },
+   "local_bg": "Earn all badges for Ahmarra Challenge Mode"
+  },
+  {
+   "template_id": 1588682,
+   "name": "Masterpiece Cape",
+   "level": 0,
+   "school": "All",
+   "sub_type": "robe",
+   "badge_requirements": [
+    {
+     "display": "Champion of Art and Espionnage",
+     "name": "FinishAllNovusSideQuests",
+     "apply_not": false
+    }
+   ],
+   "purchase_requirements": {
+    "apply_not": false,
+    "operator": "ROP_AND",
+    "requirements": [
+     {
+      "apply_not": false,
+      "badge_display_name": "Champion of Art and Espionnage",
+      "badge_name": "FinishAllNovusSideQuests",
+      "class": "ReqHasBadge",
+      "operator": "ROP_AND"
+     }
+    ]
+   },
+   "acquisition": {
+    "crafted_by": [
+     {
+      "category_name": "Themed Gear Set",
+      "cooldown_display": "Instant",
+      "recipe_display_name": "Masterpiece Cape",
+      "recipe_object_name": "Recipe-RMS-Vendor-NV-Robe-Goop-L150-01",
+      "recipe_template_id": 4611686020393133969
+     }
+    ],
+    "sold_by": [
+     {
+      "cost": 35000,
+      "currency_icon_path": "GUI/Art/Art_Gold.dds",
+      "currency_label": "Gold",
+      "currency_type": "gold",
+      "npc_display_name": "Imelda Scratcherton",
+      "npc_template_id": 1588677,
+      "shop_order": 8,
+      "shop_title": "Vicorgian Finery",
+      "source": "wiz_shopping"
+     }
+    ]
+   },
+   "local_bg": "Champion of Art and Espionnage"
+  },
+  {
+   "template_id": 1464001,
+   "name": "Port Aero Flyboys Jersey",
+   "level": 0,
+   "school": "All",
+   "sub_type": "robe",
+   "badge_requirements": [
+    {
+     "display": "Position Coach",
+     "name": "WBGamesWon01",
+     "apply_not": false
+    }
+   ],
+   "purchase_requirements": {
+    "apply_not": false,
+    "operator": "ROP_AND",
+    "requirements": [
+     {
+      "apply_not": false,
+      "badge_display_name": "Position Coach",
+      "badge_name": "WBGamesWon01",
+      "class": "ReqHasBadge",
+      "operator": "ROP_AND"
+     }
+    ]
+   },
+   "acquisition": {
+    "sold_by": [
+     {
+      "cost": 20000,
+      "currency_icon_path": "GUI/Art/Art_Gold.dds",
+      "currency_label": "Gold",
+      "currency_type": "gold",
+      "npc_display_name": "Coach Landri",
+      "npc_template_id": 1447333,
+      "shop_order": 2,
+      "shop_title": "Whirly Burly Fan Shop",
+      "source": "wiz_shopping"
+     }
+    ]
+   },
+   "local_bg": "Position Coach"
+  },
+  {
+   "template_id": 1739889,
+   "name": "Potbelly Robot Chassis",
+   "level": 40,
+   "school": "All",
+   "sub_type": "robe",
+   "badge_requirements": [
+    {
+     "display": "Earn all badges for Barkingham Palace Challenge Mode",
+     "name": "Challenge-G14-BP-All-02",
+     "apply_not": false
+    }
+   ],
+   "purchase_requirements": {
+    "apply_not": false,
+    "operator": "ROP_AND",
+    "requirements": [
+     {
+      "apply_not": false,
+      "badge_display_name": "Earn all badges for Barkingham Palace Challenge Mode",
+      "badge_name": "Challenge-G14-BP-All-02",
+      "class": "ReqHasBadge",
+      "operator": "ROP_AND"
+     }
+    ]
+   },
+   "acquisition": {
+    "sold_by": [
+     {
+      "cost": 25000,
+      "currency_icon_path": "GUI/Art/Art_Gold.dds",
+      "currency_label": "Gold",
+      "currency_type": "gold",
+      "npc_display_name": "Captain Dartmouth",
+      "npc_template_id": 1317695,
+      "shop_order": 2,
+      "shop_title": "Gear",
+      "source": "wiz_shopping"
+     }
+    ]
+   },
+   "local_bg": "Earn all badges for Barkingham Palace Challenge Mode"
+  },
+  {
+   "template_id": 1405813,
+   "name": "Serpentine Khalat",
+   "level": 0,
+   "school": "All",
+   "sub_type": "robe",
+   "badge_requirements": [
+    {
+     "display": "Dunes Warrior",
+     "name": "Mirage-Sperpentine-Kill-MiniDjin-1",
+     "apply_not": false
+    }
+   ],
+   "purchase_requirements": {
+    "apply_not": false,
+    "operator": "ROP_AND",
+    "requirements": [
+     {
+      "apply_not": false,
+      "badge_display_name": "Dunes Warrior",
+      "badge_name": "Mirage-Sperpentine-Kill-MiniDjin-1",
+      "class": "ReqHasBadge",
+      "operator": "ROP_AND"
+     }
+    ]
+   },
+   "acquisition": {
+    "sold_by": [
+     {
+      "cost": 12000,
+      "currency_icon_path": "GUI/Art/Art_Gold.dds",
+      "currency_label": "Gold",
+      "currency_type": "gold",
+      "npc_display_name": "Destro-uctor",
+      "npc_template_id": 1391116,
+      "shop_order": 2,
+      "shop_title": "Destro-uctor's Equipment Shop",
+      "source": "wiz_shopping"
+     }
+    ]
+   },
+   "local_bg": "Dunes Warrior"
+  },
+  {
+   "template_id": 1625710,
+   "name": "Sneaky Wombat Costume",
+   "level": 0,
+   "school": "All",
+   "sub_type": "robe",
+   "badge_requirements": [
+    {
+     "display": "Complete all Wallaru Challenge Modes 50 Times",
+     "name": "Challenge-WL-All-02",
+     "apply_not": false
+    }
+   ],
+   "purchase_requirements": {
+    "apply_not": false,
+    "operator": "ROP_AND",
+    "requirements": [
+     {
+      "apply_not": false,
+      "badge_display_name": "Complete all Wallaru Challenge Modes 50 Times",
+      "badge_name": "Challenge-WL-All-02",
+      "class": "ReqHasBadge",
+      "operator": "ROP_AND"
+     }
+    ]
+   },
+   "acquisition": {
+    "sold_by": [
+     {
+      "cost": 35000,
+      "currency_icon_path": "GUI/Art/Art_Gold.dds",
+      "currency_label": "Gold",
+      "currency_type": "gold",
+      "npc_display_name": "Bluee",
+      "npc_template_id": 1628035,
+      "shop_order": 7,
+      "shop_title": "Bluee Dyes",
+      "source": "wiz_shopping"
+     }
+    ]
+   },
+   "local_bg": "Complete all Wallaru Challenge Modes 50 Times"
+  },
+  {
+   "template_id": 1464002,
+   "name": "Velo City Legends Jersey",
+   "level": 0,
+   "school": "All",
+   "sub_type": "robe",
+   "badge_requirements": [
+    {
+     "display": "Position Coach",
+     "name": "WBGamesWon01",
+     "apply_not": false
+    }
+   ],
+   "purchase_requirements": {
+    "apply_not": false,
+    "operator": "ROP_AND",
+    "requirements": [
+     {
+      "apply_not": false,
+      "badge_display_name": "Position Coach",
+      "badge_name": "WBGamesWon01",
+      "class": "ReqHasBadge",
+      "operator": "ROP_AND"
+     }
+    ]
+   },
+   "acquisition": {
+    "sold_by": [
+     {
+      "cost": 20000,
+      "currency_icon_path": "GUI/Art/Art_Gold.dds",
+      "currency_label": "Gold",
+      "currency_type": "gold",
+      "npc_display_name": "Coach Landri",
+      "npc_template_id": 1447333,
+      "shop_order": 1,
+      "shop_title": "Whirly Burly Fan Shop",
+      "source": "wiz_shopping"
+     }
+    ]
+   },
+   "local_bg": "Position Coach"
+  },
+  {
+   "template_id": 1696117,
+   "name": "Vestment of The Oracle",
+   "level": 0,
+   "school": "All",
+   "sub_type": "robe",
+   "badge_requirements": [
+    {
+     "display": "Earn all badges for Aquila Challenge Mode",
+     "name": "Challenge-AQ-All-02",
+     "apply_not": false
+    }
+   ],
+   "purchase_requirements": {
+    "apply_not": false,
+    "operator": "ROP_AND",
+    "requirements": [
+     {
+      "apply_not": false,
+      "badge_display_name": "Earn all badges for Aquila Challenge Mode",
+      "badge_name": "Challenge-AQ-All-02",
+      "class": "ReqHasBadge",
+      "operator": "ROP_AND"
+     }
+    ]
+   },
+   "acquisition": {
+    "sold_by": [
+     {
+      "cost": 25000,
+      "currency_icon_path": "GUI/Art/Art_Gold.dds",
+      "currency_label": "Gold",
+      "currency_type": "gold",
+      "npc_display_name": "Khalkos Coppersmith",
+      "npc_template_id": 1206001,
+      "shop_order": 1,
+      "shop_title": "Gear",
+      "source": "wiz_shopping"
+     }
+    ]
+   },
+   "local_bg": "Earn all badges for Aquila Challenge Mode"
+  },
+  {
+   "template_id": 1712279,
+   "name": "Were-Wear Suit",
+   "level": 180,
+   "school": "All",
+   "sub_type": "robe",
+   "badge_requirements": [
+    {
+     "display": "Earn all badges for Darkmoor Challenge Modes",
+     "name": "Challenge-DM-All-02",
+     "apply_not": false
+    }
+   ],
+   "purchase_requirements": {
+    "apply_not": false,
+    "operator": "ROP_AND",
+    "requirements": [
+     {
+      "apply_not": false,
+      "badge_display_name": "Earn all badges for Darkmoor Challenge Modes",
+      "badge_name": "Challenge-DM-All-02",
+      "class": "ReqHasBadge",
+      "operator": "ROP_AND"
+     }
+    ]
+   },
+   "acquisition": {
+    "sold_by": [
+     {
+      "cost": 25000,
+      "currency_icon_path": "GUI/Art/Art_Gold.dds",
+      "currency_label": "Gold",
+      "currency_type": "gold",
+      "npc_display_name": "Lady Penelope",
+      "npc_template_id": 1707948,
+      "shop_order": 1,
+      "shop_title": "Gear",
+      "source": "wiz_shopping"
+     }
+    ]
+   },
+   "local_bg": "Earn all badges for Darkmoor Challenge Modes"
+  },
+  {
+   "template_id": 1464003,
+   "name": "Wheatsville Threshers Jersey",
+   "level": 0,
+   "school": "All",
+   "sub_type": "robe",
+   "badge_requirements": [
+    {
+     "display": "Position Coach",
+     "name": "WBGamesWon01",
+     "apply_not": false
+    }
+   ],
+   "purchase_requirements": {
+    "apply_not": false,
+    "operator": "ROP_AND",
+    "requirements": [
+     {
+      "apply_not": false,
+      "badge_display_name": "Position Coach",
+      "badge_name": "WBGamesWon01",
+      "class": "ReqHasBadge",
+      "operator": "ROP_AND"
+     }
+    ]
+   },
+   "acquisition": {
+    "sold_by": [
+     {
+      "cost": 20000,
+      "currency_icon_path": "GUI/Art/Art_Gold.dds",
+      "currency_label": "Gold",
+      "currency_type": "gold",
+      "npc_display_name": "Coach Landri",
+      "npc_template_id": 1447333,
+      "shop_order": 0,
+      "shop_title": "Whirly Burly Fan Shop",
+      "source": "wiz_shopping"
+     }
+    ]
+   },
+   "local_bg": "Position Coach"
+  },
+  {
+   "template_id": 1588686,
+   "name": "Aeon Boots",
+   "level": 0,
+   "school": "All",
+   "sub_type": "shoes",
+   "badge_requirements": [
+    {
+     "display": "Foremost Everythingist",
+     "name": "FinishALLNovusQuests",
+     "apply_not": false
+    }
+   ],
+   "purchase_requirements": {
+    "apply_not": false,
+    "operator": "ROP_AND",
+    "requirements": [
+     {
+      "apply_not": false,
+      "badge_display_name": "Foremost Everythingist",
+      "badge_name": "FinishALLNovusQuests",
+      "class": "ReqHasBadge",
+      "operator": "ROP_AND"
+     }
+    ]
+   },
+   "acquisition": {
+    "sold_by": [
+     {
+      "cost": 35000,
+      "currency_icon_path": "GUI/Art/Art_Gold.dds",
+      "currency_label": "Gold",
+      "currency_type": "gold",
+      "npc_display_name": "Imelda Scratcherton",
+      "npc_template_id": 1588677,
+      "shop_order": 11,
+      "shop_title": "Vicorgian Finery",
+      "source": "wiz_shopping"
+     }
+    ]
+   },
+   "local_bg": "Foremost Everythingist"
+  },
+  {
+   "template_id": 1689455,
+   "name": "Aethyr Titan's Paws",
+   "level": 0,
+   "school": "All",
+   "sub_type": "shoes",
+   "badge_requirements": [
+    {
+     "display": "Scion of Challenge Mode",
+     "name": "Challenge-Rematch-Arc3-04",
+     "apply_not": false
+    }
+   ],
+   "purchase_requirements": {
+    "apply_not": false,
+    "operator": "ROP_AND",
+    "requirements": [
+     {
+      "apply_not": false,
+      "badge_display_name": "Scion of Challenge Mode",
+      "badge_name": "Challenge-Rematch-Arc3-04",
+      "class": "ReqHasBadge",
+      "operator": "ROP_AND"
+     }
+    ]
+   },
+   "acquisition": {
+    "sold_by": [
+     {
+      "cost": 25000,
+      "currency_icon_path": "GUI/Art/Art_Gold.dds",
+      "currency_label": "Gold",
+      "currency_type": "gold",
+      "npc_display_name": "Raquel",
+      "npc_template_id": 1562001,
+      "shop_order": 2,
+      "shop_title": "Gear",
+      "source": "wiz_shopping"
+     }
+    ]
+   },
+   "local_bg": "Scion of Challenge Mode"
+  },
+  {
+   "template_id": 1430783,
+   "name": "Blaze's Garnet Boots",
+   "level": 0,
+   "school": "All",
+   "sub_type": "shoes",
+   "badge_requirements": [
+    {
+     "display": "Team Player",
+     "name": "TeamPlayer",
+     "apply_not": false
+    }
+   ],
+   "purchase_requirements": {
+    "apply_not": false,
+    "operator": "ROP_AND",
+    "requirements": [
+     {
+      "apply_not": false,
+      "badge_display_name": "Team Player",
+      "badge_name": "TeamPlayer",
+      "class": "ReqHasBadge",
+      "operator": "ROP_AND"
+     }
+    ]
+   },
+   "acquisition": {
+    "sold_by": [
+     {
+      "cost": 20000,
+      "currency_icon_path": "GUI/Art/Art_Gold.dds",
+      "currency_label": "Gold",
+      "currency_type": "gold",
+      "npc_display_name": "Derrick Blaze",
+      "npc_template_id": 1435077,
+      "shop_order": 4,
+      "shop_title": "Derrick's Team Shop",
+      "source": "wiz_shopping"
+     }
+    ]
+   },
+   "local_bg": "Team Player"
+  },
+  {
+   "template_id": 1696118,
+   "name": "Boots of the Oracle",
+   "level": 0,
+   "school": "All",
+   "sub_type": "shoes",
+   "badge_requirements": [
+    {
+     "display": "Earn all badges for Aquila Challenge Mode",
+     "name": "Challenge-AQ-All-02",
+     "apply_not": false
+    }
+   ],
+   "purchase_requirements": {
+    "apply_not": false,
+    "operator": "ROP_AND",
+    "requirements": [
+     {
+      "apply_not": false,
+      "badge_display_name": "Earn all badges for Aquila Challenge Mode",
+      "badge_name": "Challenge-AQ-All-02",
+      "class": "ReqHasBadge",
+      "operator": "ROP_AND"
+     }
+    ]
+   },
+   "acquisition": {
+    "sold_by": [
+     {
+      "cost": 25000,
+      "currency_icon_path": "GUI/Art/Art_Gold.dds",
+      "currency_label": "Gold",
+      "currency_type": "gold",
+      "npc_display_name": "Khalkos Coppersmith",
+      "npc_template_id": 1206001,
+      "shop_order": 2,
+      "shop_title": "Gear",
+      "source": "wiz_shopping"
+     }
+    ]
+   },
+   "local_bg": "Earn all badges for Aquila Challenge Mode"
+  },
+  {
+   "template_id": 1405805,
+   "name": "Dromel Galesh",
+   "level": 0,
+   "school": "All",
+   "sub_type": "shoes",
+   "badge_requirements": [
+    {
+     "display": "Ghultures' Bane",
+     "name": "Mirage-Dromel-Kill-Ghultures-1",
+     "apply_not": false
+    }
+   ],
+   "purchase_requirements": {
+    "apply_not": false,
+    "operator": "ROP_AND",
+    "requirements": [
+     {
+      "apply_not": false,
+      "badge_display_name": "Ghultures' Bane",
+      "badge_name": "Mirage-Dromel-Kill-Ghultures-1",
+      "class": "ReqHasBadge",
+      "operator": "ROP_AND"
+     }
+    ]
+   },
+   "acquisition": {
+    "sold_by": [
+     {
+      "cost": 8000,
+      "currency_icon_path": "GUI/Art/Art_Gold.dds",
+      "currency_label": "Gold",
+      "currency_type": "gold",
+      "npc_display_name": "Dromel Merchant",
+      "npc_template_id": 1521087,
+      "shop_order": 39,
+      "shop_title": "Guillermel's Equipment Shop",
+      "source": "wiz_shopping"
+     },
+     {
+      "cost": 8000,
+      "currency_icon_path": "GUI/Art/Art_Gold.dds",
+      "currency_label": "Gold",
+      "currency_type": "gold",
+      "npc_display_name": "Guillermel",
+      "npc_template_id": 1381118,
+      "shop_order": 39,
+      "shop_title": "Guillermel's Equipment Shop",
+      "source": "wiz_shopping"
+     }
+    ]
+   },
+   "local_bg": "Ghultures' Bane"
+  },
+  {
+   "template_id": 1515773,
+   "name": "Dyeable Candymancer Boots",
+   "level": 0,
+   "school": "All",
+   "sub_type": "shoes",
+   "badge_requirements": [
+    {
+     "display": "Clean Plate Club",
+     "name": "FinishKMQuests",
+     "apply_not": false
+    }
+   ],
+   "purchase_requirements": {
+    "apply_not": false,
+    "operator": "ROP_AND",
+    "requirements": [
+     {
+      "apply_not": false,
+      "badge_display_name": "Clean Plate Club",
+      "badge_name": "FinishKMQuests",
+      "class": "ReqHasBadge",
+      "operator": "ROP_AND"
+     }
+    ]
+   },
+   "acquisition": {
+    "crafted_by": [
+     {
+      "category_name": "Themed Gear Set",
+      "cooldown_display": "Instant",
+      "recipe_display_name": "Dyeable Candymancer Boots",
+      "recipe_object_name": "Recipe-RMS-KM-Blank-Shoes-003",
+      "recipe_template_id": 4611686019808573737
+     }
+    ],
+    "sold_by": [
+     {
+      "cost": 8000,
+      "currency_icon_path": "GUI/Art/Art_Gold.dds",
+      "currency_label": "Gold",
+      "currency_type": "gold",
+      "npc_display_name": "Johann",
+      "npc_template_id": 1513279,
+      "shop_order": 7,
+      "shop_title": "Karamelle Rewards Program",
+      "source": "wiz_shopping"
+     }
+    ]
+   },
+   "local_bg": "Clean Plate Club"
+  },
+  {
+   "template_id": 1537818,
+   "name": "Dyeable Demiurge's Greaves",
+   "level": 0,
+   "school": "All",
+   "sub_type": "shoes",
+   "badge_requirements": [
+    {
+     "display": "Cosmic Completionist",
+     "name": "FinishALLLemuriaQuests",
+     "apply_not": false
+    }
+   ],
+   "purchase_requirements": {
+    "apply_not": false,
+    "operator": "ROP_AND",
+    "requirements": [
+     {
+      "apply_not": false,
+      "badge_display_name": "Cosmic Completionist",
+      "badge_name": "FinishALLLemuriaQuests",
+      "class": "ReqHasBadge",
+      "operator": "ROP_AND"
+     }
+    ]
+   },
+   "acquisition": {
+    "sold_by": [
+     {
+      "cost": 10000,
+      "currency_icon_path": "GUI/Art/Art_Gold.dds",
+      "currency_label": "Gold",
+      "currency_type": "gold",
+      "npc_display_name": "Avahi",
+      "npc_template_id": 1528176,
+      "shop_order": 8,
+      "shop_title": "Hue Plaza",
+      "source": "wiz_shopping"
+     }
+    ]
+   },
+   "local_bg": "Cosmic Completionist"
+  },
+  {
+   "template_id": 1673673,
+   "name": "Heretical Paws",
+   "level": 170,
+   "school": "All",
+   "sub_type": "shoes",
+   "badge_requirements": [
+    {
+     "display": "Earn all badges for Challenge Mode in Selenopolis",
+     "name": "Challenge-KT-SE-All-02",
+     "apply_not": false
+    }
+   ],
+   "purchase_requirements": {
+    "apply_not": false,
+    "operator": "ROP_AND",
+    "requirements": [
+     {
+      "apply_not": false,
+      "badge_display_name": "Earn all badges for Challenge Mode in Selenopolis",
+      "badge_name": "Challenge-KT-SE-All-02",
+      "class": "ReqHasBadge",
+      "operator": "ROP_AND"
+     }
+    ]
+   },
+   "acquisition": {
+    "sold_by": [
+     {
+      "cost": 25000,
+      "currency_icon_path": "GUI/Art/Art_Gold.dds",
+      "currency_label": "Gold",
+      "currency_type": "gold",
+      "npc_display_name": "Abel",
+      "npc_template_id": 1677312,
+      "shop_order": 9,
+      "shop_title": "Gear",
+      "source": "wiz_shopping"
+     }
+    ]
+   },
+   "local_bg": "Earn all badges for Challenge Mode in Selenopolis"
+  },
+  {
+   "template_id": 1405808,
+   "name": "Hood Galesh",
+   "level": 0,
+   "school": "All",
+   "sub_type": "shoes",
+   "badge_requirements": [
+    {
+     "display": "Aggrobah Enforcer",
+     "name": "Mirage-Hood-Kill-GangMembers-1",
+     "apply_not": false
+    }
+   ],
+   "purchase_requirements": {
+    "apply_not": false,
+    "operator": "ROP_AND",
+    "requirements": [
+     {
+      "apply_not": false,
+      "badge_display_name": "Aggrobah Enforcer",
+      "badge_name": "Mirage-Hood-Kill-GangMembers-1",
+      "class": "ReqHasBadge",
+      "operator": "ROP_AND"
+     }
+    ]
+   },
+   "acquisition": {
+    "sold_by": [
+     {
+      "cost": 8000,
+      "currency_icon_path": "GUI/Art/Art_Gold.dds",
+      "currency_label": "Gold",
+      "currency_type": "gold",
+      "npc_display_name": "Robin",
+      "npc_template_id": 1397214,
+      "shop_order": 3,
+      "shop_title": "Robin's Equipment Shop",
+      "source": "wiz_shopping"
+     }
+    ]
+   },
+   "local_bg": "Aggrobah Enforcer"
+  },
+  {
+   "template_id": 1405802,
+   "name": "House Calixco Galesh",
+   "level": 0,
+   "school": "All",
+   "sub_type": "shoes",
+   "badge_requirements": [
+    {
+     "display": "Boa Bruiser",
+     "name": "Mirage-Calixco-Kill-Boas-1",
+     "apply_not": false
+    }
+   ],
+   "purchase_requirements": {
+    "apply_not": false,
+    "operator": "ROP_AND",
+    "requirements": [
+     {
+      "apply_not": false,
+      "badge_display_name": "Boa Bruiser",
+      "badge_name": "Mirage-Calixco-Kill-Boas-1",
+      "class": "ReqHasBadge",
+      "operator": "ROP_AND"
+     }
+    ]
+   },
+   "acquisition": {
+    "sold_by": [
+     {
+      "cost": 8000,
+      "currency_icon_path": "GUI/Art/Art_Gold.dds",
+      "currency_label": "Gold",
+      "currency_type": "gold",
+      "npc_display_name": "Advisor Francy Fries",
+      "npc_template_id": 1391117,
+      "shop_order": 3,
+      "shop_title": "Advisor Francy Fries's Equipment Shop",
+      "source": "wiz_shopping"
+     }
+    ]
+   },
+   "local_bg": "Boa Bruiser"
+  },
+  {
+   "template_id": 1405811,
+   "name": "House Sayameez Galesh",
+   "level": 0,
+   "school": "All",
+   "sub_type": "shoes",
+   "badge_requirements": [
+    {
+     "display": "Sayameez Sergeant",
+     "name": "Mirage-Sayameez-Kill-Bumbai-1",
+     "apply_not": false
+    }
+   ],
+   "purchase_requirements": {
+    "apply_not": false,
+    "operator": "ROP_AND",
+    "requirements": [
+     {
+      "apply_not": false,
+      "badge_display_name": "Sayameez Sergeant",
+      "badge_name": "Mirage-Sayameez-Kill-Bumbai-1",
+      "class": "ReqHasBadge",
+      "operator": "ROP_AND"
+     }
+    ]
+   },
+   "acquisition": {
+    "sold_by": [
+     {
+      "cost": 8000,
+      "currency_icon_path": "GUI/Art/Art_Gold.dds",
+      "currency_label": "Gold",
+      "currency_type": "gold",
+      "npc_display_name": "Prefect Josapat",
+      "npc_template_id": 1365078,
+      "shop_order": 3,
+      "shop_title": "Prefect Josapat's Equipment Shop",
+      "source": "wiz_shopping"
+     }
+    ]
+   },
+   "local_bg": "Sayameez Sergeant"
+  },
+  {
+   "template_id": 1405817,
+   "name": "House Tabbi Galesh",
+   "level": 0,
+   "school": "All",
+   "sub_type": "shoes",
+   "badge_requirements": [
+    {
+     "display": "Tabbi Soldier",
+     "name": "Mirage-Tabbi-Kill-Purrzians-1",
+     "apply_not": false
+    }
+   ],
+   "purchase_requirements": {
+    "apply_not": false,
+    "operator": "ROP_AND",
+    "requirements": [
+     {
+      "apply_not": false,
+      "badge_display_name": "Tabbi Soldier",
+      "badge_name": "Mirage-Tabbi-Kill-Purrzians-1",
+      "class": "ReqHasBadge",
+      "operator": "ROP_AND"
+     }
+    ]
+   },
+   "acquisition": {
+    "sold_by": [
+     {
+      "cost": 8000,
+      "currency_icon_path": "GUI/Art/Art_Gold.dds",
+      "currency_label": "Gold",
+      "currency_type": "gold",
+      "npc_display_name": "Captain Kettay",
+      "npc_template_id": 1381308,
+      "shop_order": 3,
+      "shop_title": "Captain Kettay's Equipment Shop",
+      "source": "wiz_shopping"
+     }
+    ]
+   },
+   "local_bg": "Tabbi Soldier"
+  },
+  {
+   "template_id": 1768681,
+   "name": "Luminescent Jellyfish Shoes",
+   "level": 190,
+   "school": "All",
+   "sub_type": "shoes",
+   "badge_requirements": [
+    {
+     "display": "Earn all badges for Ahmarra Challenge Mode",
+     "name": "Challenge-AH-All-02",
+     "apply_not": false
+    }
+   ],
+   "purchase_requirements": {
+    "apply_not": false,
+    "operator": "ROP_AND",
+    "requirements": [
+     {
+      "apply_not": false,
+      "badge_display_name": "Earn all badges for Ahmarra Challenge Mode",
+      "badge_name": "Challenge-AH-All-02",
+      "class": "ReqHasBadge",
+      "operator": "ROP_AND"
+     }
+    ]
+   },
+   "acquisition": {
+    "sold_by": [
+     {
+      "cost": 25000,
+      "currency_icon_path": "GUI/Art/Art_Gold.dds",
+      "currency_label": "Gold",
+      "currency_type": "gold",
+      "npc_display_name": "Reya Fletcher",
+      "npc_template_id": 1768347,
+      "shop_order": 2,
+      "shop_title": "Gear",
+      "source": "wiz_shopping"
+     }
+    ]
+   },
+   "local_bg": "Earn all badges for Ahmarra Challenge Mode"
+  },
+  {
+   "template_id": 1588683,
+   "name": "Masterpiece Boots",
+   "level": 0,
+   "school": "All",
+   "sub_type": "shoes",
+   "badge_requirements": [
+    {
+     "display": "Champion of Art and Espionnage",
+     "name": "FinishAllNovusSideQuests",
+     "apply_not": false
+    }
+   ],
+   "purchase_requirements": {
+    "apply_not": false,
+    "operator": "ROP_AND",
+    "requirements": [
+     {
+      "apply_not": false,
+      "badge_display_name": "Champion of Art and Espionnage",
+      "badge_name": "FinishAllNovusSideQuests",
+      "class": "ReqHasBadge",
+      "operator": "ROP_AND"
+     }
+    ]
+   },
+   "acquisition": {
+    "crafted_by": [
+     {
+      "category_name": "Themed Gear Set",
+      "cooldown_display": "Instant",
+      "recipe_display_name": "Masterpiece Boots",
+      "recipe_object_name": "Recipe-RMS-Vendor-NV-Shoes-Goop-L150-01",
+      "recipe_template_id": 4611686020138009052
+     }
+    ],
+    "sold_by": [
+     {
+      "cost": 35000,
+      "currency_icon_path": "GUI/Art/Art_Gold.dds",
+      "currency_label": "Gold",
+      "currency_type": "gold",
+      "npc_display_name": "Imelda Scratcherton",
+      "npc_template_id": 1588677,
+      "shop_order": 10,
+      "shop_title": "Vicorgian Finery",
+      "source": "wiz_shopping"
+     }
+    ]
+   },
+   "local_bg": "Champion of Art and Espionnage"
+  },
+  {
+   "template_id": 1739890,
+   "name": "Potbelly Robot Feet",
+   "level": 40,
+   "school": "All",
+   "sub_type": "shoes",
+   "badge_requirements": [
+    {
+     "display": "Earn all badges for Barkingham Palace Challenge Mode",
+     "name": "Challenge-G14-BP-All-02",
+     "apply_not": false
+    }
+   ],
+   "purchase_requirements": {
+    "apply_not": false,
+    "operator": "ROP_AND",
+    "requirements": [
+     {
+      "apply_not": false,
+      "badge_display_name": "Earn all badges for Barkingham Palace Challenge Mode",
+      "badge_name": "Challenge-G14-BP-All-02",
+      "class": "ReqHasBadge",
+      "operator": "ROP_AND"
+     }
+    ]
+   },
+   "acquisition": {
+    "sold_by": [
+     {
+      "cost": 25000,
+      "currency_icon_path": "GUI/Art/Art_Gold.dds",
+      "currency_label": "Gold",
+      "currency_type": "gold",
+      "npc_display_name": "Captain Dartmouth",
+      "npc_template_id": 1317695,
+      "shop_order": 3,
+      "shop_title": "Gear",
+      "source": "wiz_shopping"
+     }
+    ]
+   },
+   "local_bg": "Earn all badges for Barkingham Palace Challenge Mode"
+  },
+  {
+   "template_id": 1405814,
+   "name": "Serpentine Galesh",
+   "level": 0,
+   "school": "All",
+   "sub_type": "shoes",
+   "badge_requirements": [
+    {
+     "display": "Serpentine Scout",
+     "name": "Mirage-Sperpentine-Kill-CalixcoGuards-1",
+     "apply_not": false
+    }
+   ],
+   "purchase_requirements": {
+    "apply_not": false,
+    "operator": "ROP_AND",
+    "requirements": [
+     {
+      "apply_not": false,
+      "badge_display_name": "Serpentine Scout",
+      "badge_name": "Mirage-Sperpentine-Kill-CalixcoGuards-1",
+      "class": "ReqHasBadge",
+      "operator": "ROP_AND"
+     }
+    ]
+   },
+   "acquisition": {
+    "sold_by": [
+     {
+      "cost": 8000,
+      "currency_icon_path": "GUI/Art/Art_Gold.dds",
+      "currency_label": "Gold",
+      "currency_type": "gold",
+      "npc_display_name": "Destro-uctor",
+      "npc_template_id": 1391116,
+      "shop_order": 3,
+      "shop_title": "Destro-uctor's Equipment Shop",
+      "source": "wiz_shopping"
+     }
+    ]
+   },
+   "local_bg": "Serpentine Scout"
+  },
+  {
+   "template_id": 1625711,
+   "name": "Sneaky Wombat Paws",
+   "level": 0,
+   "school": "All",
+   "sub_type": "shoes",
+   "badge_requirements": [
+    {
+     "display": "Complete all Wallaru Challenge Modes 50 Times",
+     "name": "Challenge-WL-All-02",
+     "apply_not": false
+    }
+   ],
+   "purchase_requirements": {
+    "apply_not": false,
+    "operator": "ROP_AND",
+    "requirements": [
+     {
+      "apply_not": false,
+      "badge_display_name": "Complete all Wallaru Challenge Modes 50 Times",
+      "badge_name": "Challenge-WL-All-02",
+      "class": "ReqHasBadge",
+      "operator": "ROP_AND"
+     }
+    ]
+   },
+   "acquisition": {
+    "sold_by": [
+     {
+      "cost": 35000,
+      "currency_icon_path": "GUI/Art/Art_Gold.dds",
+      "currency_label": "Gold",
+      "currency_type": "gold",
+      "npc_display_name": "Bluee",
+      "npc_template_id": 1628035,
+      "shop_order": 8,
+      "shop_title": "Bluee Dyes",
+      "source": "wiz_shopping"
+     }
+    ]
+   },
+   "local_bg": "Complete all Wallaru Challenge Modes 50 Times"
+  },
+  {
+   "template_id": 1712280,
+   "name": "Were-Wear Boots",
+   "level": 180,
+   "school": "All",
+   "sub_type": "shoes",
+   "badge_requirements": [
+    {
+     "display": "Earn all badges for Darkmoor Challenge Modes",
+     "name": "Challenge-DM-All-02",
+     "apply_not": false
+    }
+   ],
+   "purchase_requirements": {
+    "apply_not": false,
+    "operator": "ROP_AND",
+    "requirements": [
+     {
+      "apply_not": false,
+      "badge_display_name": "Earn all badges for Darkmoor Challenge Modes",
+      "badge_name": "Challenge-DM-All-02",
+      "class": "ReqHasBadge",
+      "operator": "ROP_AND"
+     }
+    ]
+   },
+   "acquisition": {
+    "sold_by": [
+     {
+      "cost": 25000,
+      "currency_icon_path": "GUI/Art/Art_Gold.dds",
+      "currency_label": "Gold",
+      "currency_type": "gold",
+      "npc_display_name": "Lady Penelope",
+      "npc_template_id": 1707948,
+      "shop_order": 2,
+      "shop_title": "Gear",
+      "source": "wiz_shopping"
+     }
+    ]
+   },
+   "local_bg": "Earn all badges for Darkmoor Challenge Modes"
+  },
+  {
+   "template_id": 1673607,
+   "name": "Heretical Sword",
+   "level": 170,
+   "school": "All",
+   "sub_type": "weapon",
+   "badge_requirements": [
+    {
+     "display": "Earn all badges for Challenge Mode in Selenopolis",
+     "name": "Challenge-KT-SE-All-02",
+     "apply_not": false
+    }
+   ],
+   "purchase_requirements": {
+    "apply_not": false,
+    "operator": "ROP_AND",
+    "requirements": [
+     {
+      "apply_not": false,
+      "badge_display_name": "Earn all badges for Challenge Mode in Selenopolis",
+      "badge_name": "Challenge-KT-SE-All-02",
+      "class": "ReqHasBadge",
+      "operator": "ROP_AND"
+     }
+    ]
+   },
+   "acquisition": {
+    "sold_by": [
+     {
+      "cost": 25000,
+      "currency_icon_path": "GUI/Art/Art_Gold.dds",
+      "currency_label": "Gold",
+      "currency_type": "gold",
+      "npc_display_name": "Abel",
+      "npc_template_id": 1677312,
+      "shop_order": 0,
+      "shop_title": "Gear",
+      "source": "wiz_shopping"
+     }
+    ]
+   },
+   "local_bg": "Earn all badges for Challenge Mode in Selenopolis"
+  },
+  {
+   "template_id": 1673665,
+   "name": "Apostate Sword",
+   "level": 170,
+   "school": "All",
+   "sub_type": "weapon",
+   "badge_requirements": [
+    {
+     "display": "Earn all badges for Challenge Mode in Selenopolis",
+     "name": "Challenge-KT-SE-All-02",
+     "apply_not": false
+    }
+   ],
+   "purchase_requirements": {
+    "apply_not": false,
+    "operator": "ROP_AND",
+    "requirements": [
+     {
+      "apply_not": false,
+      "badge_display_name": "Earn all badges for Challenge Mode in Selenopolis",
+      "badge_name": "Challenge-KT-SE-All-02",
+      "class": "ReqHasBadge",
+      "operator": "ROP_AND"
+     }
+    ]
+   },
+   "acquisition": {
+    "sold_by": [
+     {
+      "cost": 25000,
+      "currency_icon_path": "GUI/Art/Art_Gold.dds",
+      "currency_label": "Gold",
+      "currency_type": "gold",
+      "npc_display_name": "Abel",
+      "npc_template_id": 1677312,
+      "shop_order": 1,
+      "shop_title": "Gear",
+      "source": "wiz_shopping"
+     }
+    ]
+   },
+   "local_bg": "Earn all badges for Challenge Mode in Selenopolis"
+  },
+  {
+   "template_id": 1673666,
+   "name": "Revisionist Sword",
+   "level": 170,
+   "school": "All",
+   "sub_type": "weapon",
+   "badge_requirements": [
+    {
+     "display": "Earn all badges for Challenge Mode in Selenopolis",
+     "name": "Challenge-KT-SE-All-02",
+     "apply_not": false
+    }
+   ],
+   "purchase_requirements": {
+    "apply_not": false,
+    "operator": "ROP_AND",
+    "requirements": [
+     {
+      "apply_not": false,
+      "badge_display_name": "Earn all badges for Challenge Mode in Selenopolis",
+      "badge_name": "Challenge-KT-SE-All-02",
+      "class": "ReqHasBadge",
+      "operator": "ROP_AND"
+     }
+    ]
+   },
+   "acquisition": {
+    "sold_by": [
+     {
+      "cost": 25000,
+      "currency_icon_path": "GUI/Art/Art_Gold.dds",
+      "currency_label": "Gold",
+      "currency_type": "gold",
+      "npc_display_name": "Abel",
+      "npc_template_id": 1677312,
+      "shop_order": 2,
+      "shop_title": "Gear",
+      "source": "wiz_shopping"
+     }
+    ]
+   },
+   "local_bg": "Earn all badges for Challenge Mode in Selenopolis"
+  },
+  {
+   "template_id": 1712277,
+   "name": "Were-Wear Claws",
+   "level": 180,
+   "school": "All",
+   "sub_type": "weapon",
+   "badge_requirements": [
+    {
+     "display": "Earn all badges for Darkmoor Challenge Modes",
+     "name": "Challenge-DM-All-02",
+     "apply_not": false
+    }
+   ],
+   "purchase_requirements": {
+    "apply_not": false,
+    "operator": "ROP_AND",
+    "requirements": [
+     {
+      "apply_not": false,
+      "badge_display_name": "Earn all badges for Darkmoor Challenge Modes",
+      "badge_name": "Challenge-DM-All-02",
+      "class": "ReqHasBadge",
+      "operator": "ROP_AND"
+     }
+    ]
+   },
+   "acquisition": {
+    "sold_by": [
+     {
+      "cost": 25000,
+      "currency_icon_path": "GUI/Art/Art_Gold.dds",
+      "currency_label": "Gold",
+      "currency_type": "gold",
+      "npc_display_name": "Lady Penelope",
+      "npc_template_id": 1707948,
+      "shop_order": 3,
+      "shop_title": "Gear",
+      "source": "wiz_shopping"
+     }
+    ]
+   },
+   "local_bg": "Earn all badges for Darkmoor Challenge Modes"
+  },
+  {
+   "template_id": 1673668,
+   "name": "Dissident Sword",
+   "level": 170,
+   "school": "All",
+   "sub_type": "weapon",
+   "badge_requirements": [
+    {
+     "display": "Earn all badges for Challenge Mode in Selenopolis",
+     "name": "Challenge-KT-SE-All-02",
+     "apply_not": false
+    }
+   ],
+   "purchase_requirements": {
+    "apply_not": false,
+    "operator": "ROP_AND",
+    "requirements": [
+     {
+      "apply_not": false,
+      "badge_display_name": "Earn all badges for Challenge Mode in Selenopolis",
+      "badge_name": "Challenge-KT-SE-All-02",
+      "class": "ReqHasBadge",
+      "operator": "ROP_AND"
+     }
+    ]
+   },
+   "acquisition": {
+    "sold_by": [
+     {
+      "cost": 25000,
+      "currency_icon_path": "GUI/Art/Art_Gold.dds",
+      "currency_label": "Gold",
+      "currency_type": "gold",
+      "npc_display_name": "Abel",
+      "npc_template_id": 1677312,
+      "shop_order": 4,
+      "shop_title": "Gear",
+      "source": "wiz_shopping"
+     }
+    ]
+   },
+   "local_bg": "Earn all badges for Challenge Mode in Selenopolis"
+  },
+  {
+   "template_id": 1405821,
+   "name": "House Sayameez Banner",
+   "level": 0,
+   "school": "All",
+   "sub_type": "weapon",
+   "badge_requirements": [
+    {
+     "display": "Dunes Marshal",
+     "name": "Mirage-Sayameez-Kill-Sandwitches-1",
+     "apply_not": false
+    }
+   ],
+   "purchase_requirements": {
+    "apply_not": false,
+    "operator": "ROP_AND",
+    "requirements": [
+     {
+      "apply_not": false,
+      "badge_display_name": "Dunes Marshal",
+      "badge_name": "Mirage-Sayameez-Kill-Sandwitches-1",
+      "class": "ReqHasBadge",
+      "operator": "ROP_AND"
+     }
+    ]
+   },
+   "acquisition": {
+    "sold_by": [
+     {
+      "cost": 2500,
+      "currency_icon_path": "GUI/Art/Art_Gold.dds",
+      "currency_label": "Gold",
+      "currency_type": "gold",
+      "npc_display_name": "Prefect Josapat",
+      "npc_template_id": 1365078,
+      "shop_order": 4,
+      "shop_title": "Prefect Josapat's Equipment Shop",
+      "source": "wiz_shopping"
+     }
+    ]
+   },
+   "local_bg": "Dunes Marshal"
+  },
+  {
+   "template_id": 1405823,
+   "name": "House Tabbi Banner",
+   "level": 0,
+   "school": "All",
+   "sub_type": "weapon",
+   "badge_requirements": [
+    {
+     "display": "Caterwaul Conscript",
+     "name": "Mirage-Tabbi-Kill-SandWyrms-1",
+     "apply_not": false
+    }
+   ],
+   "purchase_requirements": {
+    "apply_not": false,
+    "operator": "ROP_AND",
+    "requirements": [
+     {
+      "apply_not": false,
+      "badge_display_name": "Caterwaul Conscript",
+      "badge_name": "Mirage-Tabbi-Kill-SandWyrms-1",
+      "class": "ReqHasBadge",
+      "operator": "ROP_AND"
+     }
+    ]
+   },
+   "acquisition": {
+    "sold_by": [
+     {
+      "cost": 2500,
+      "currency_icon_path": "GUI/Art/Art_Gold.dds",
+      "currency_label": "Gold",
+      "currency_type": "gold",
+      "npc_display_name": "Captain Kettay",
+      "npc_template_id": 1381308,
+      "shop_order": 4,
+      "shop_title": "Captain Kettay's Equipment Shop",
+      "source": "wiz_shopping"
+     }
+    ]
+   },
+   "local_bg": "Caterwaul Conscript"
+  },
+  {
+   "template_id": 1673667,
+   "name": "Impious Sword",
+   "level": 170,
+   "school": "All",
+   "sub_type": "weapon",
+   "badge_requirements": [
+    {
+     "display": "Earn all badges for Challenge Mode in Selenopolis",
+     "name": "Challenge-KT-SE-All-02",
+     "apply_not": false
+    }
+   ],
+   "purchase_requirements": {
+    "apply_not": false,
+    "operator": "ROP_AND",
+    "requirements": [
+     {
+      "apply_not": false,
+      "badge_display_name": "Earn all badges for Challenge Mode in Selenopolis",
+      "badge_name": "Challenge-KT-SE-All-02",
+      "class": "ReqHasBadge",
+      "operator": "ROP_AND"
+     }
+    ]
+   },
+   "acquisition": {
+    "sold_by": [
+     {
+      "cost": 25000,
+      "currency_icon_path": "GUI/Art/Art_Gold.dds",
+      "currency_label": "Gold",
+      "currency_type": "gold",
+      "npc_display_name": "Abel",
+      "npc_template_id": 1677312,
+      "shop_order": 3,
+      "shop_title": "Gear",
+      "source": "wiz_shopping"
+     }
+    ]
+   },
+   "local_bg": "Earn all badges for Challenge Mode in Selenopolis"
+  },
+  {
+   "template_id": 1673670,
+   "name": "Iconoclastic Sword",
+   "level": 170,
+   "school": "All",
+   "sub_type": "weapon",
+   "badge_requirements": [
+    {
+     "display": "Earn all badges for Challenge Mode in Selenopolis",
+     "name": "Challenge-KT-SE-All-02",
+     "apply_not": false
+    }
+   ],
+   "purchase_requirements": {
+    "apply_not": false,
+    "operator": "ROP_AND",
+    "requirements": [
+     {
+      "apply_not": false,
+      "badge_display_name": "Earn all badges for Challenge Mode in Selenopolis",
+      "badge_name": "Challenge-KT-SE-All-02",
+      "class": "ReqHasBadge",
+      "operator": "ROP_AND"
+     }
+    ]
+   },
+   "acquisition": {
+    "sold_by": [
+     {
+      "cost": 25000,
+      "currency_icon_path": "GUI/Art/Art_Gold.dds",
+      "currency_label": "Gold",
+      "currency_type": "gold",
+      "npc_display_name": "Abel",
+      "npc_template_id": 1677312,
+      "shop_order": 6,
+      "shop_title": "Gear",
+      "source": "wiz_shopping"
+     }
+    ]
+   },
+   "local_bg": "Earn all badges for Challenge Mode in Selenopolis"
+  },
+  {
+   "template_id": 1405820,
+   "name": "Hood Banner",
+   "level": 0,
+   "school": "All",
+   "sub_type": "weapon",
+   "badge_requirements": [
+    {
+     "display": "Aggrobah Enforcer",
+     "name": "Mirage-Hood-Kill-GangMembers-1",
+     "apply_not": false
+    }
+   ],
+   "purchase_requirements": {
+    "apply_not": false,
+    "operator": "ROP_AND",
+    "requirements": [
+     {
+      "apply_not": false,
+      "badge_display_name": "Aggrobah Enforcer",
+      "badge_name": "Mirage-Hood-Kill-GangMembers-1",
+      "class": "ReqHasBadge",
+      "operator": "ROP_AND"
+     }
+    ]
+   },
+   "acquisition": {
+    "sold_by": [
+     {
+      "cost": 2500,
+      "currency_icon_path": "GUI/Art/Art_Gold.dds",
+      "currency_label": "Gold",
+      "currency_type": "gold",
+      "npc_display_name": "Robin",
+      "npc_template_id": 1397214,
+      "shop_order": 4,
+      "shop_title": "Robin's Equipment Shop",
+      "source": "wiz_shopping"
+     }
+    ]
+   },
+   "local_bg": "Aggrobah Enforcer"
+  },
+  {
+   "template_id": 1405818,
+   "name": "House Calixco Banner",
+   "level": 0,
+   "school": "All",
+   "sub_type": "weapon",
+   "badge_requirements": [
+    {
+     "display": "Calixco Commando",
+     "name": "Mirage-Calixco-Kill-Vipers-1",
+     "apply_not": false
+    }
+   ],
+   "purchase_requirements": {
+    "apply_not": false,
+    "operator": "ROP_AND",
+    "requirements": [
+     {
+      "apply_not": false,
+      "badge_display_name": "Calixco Commando",
+      "badge_name": "Mirage-Calixco-Kill-Vipers-1",
+      "class": "ReqHasBadge",
+      "operator": "ROP_AND"
+     }
+    ]
+   },
+   "acquisition": {
+    "sold_by": [
+     {
+      "cost": 2500,
+      "currency_icon_path": "GUI/Art/Art_Gold.dds",
+      "currency_label": "Gold",
+      "currency_type": "gold",
+      "npc_display_name": "Advisor Francy Fries",
+      "npc_template_id": 1391117,
+      "shop_order": 4,
+      "shop_title": "Advisor Francy Fries's Equipment Shop",
+      "source": "wiz_shopping"
+     }
+    ]
+   },
+   "local_bg": "Calixco Commando"
+  },
+  {
+   "template_id": 1739728,
+   "name": "Potbelly Stove Stick",
+   "level": 40,
+   "school": "All",
+   "sub_type": "weapon",
+   "badge_requirements": [
+    {
+     "display": "Earn all badges for Barkingham Palace Challenge Mode",
+     "name": "Challenge-G14-BP-All-02",
+     "apply_not": false
+    }
+   ],
+   "purchase_requirements": {
+    "apply_not": false,
+    "operator": "ROP_AND",
+    "requirements": [
+     {
+      "apply_not": false,
+      "badge_display_name": "Earn all badges for Barkingham Palace Challenge Mode",
+      "badge_name": "Challenge-G14-BP-All-02",
+      "class": "ReqHasBadge",
+      "operator": "ROP_AND"
+     }
+    ]
+   },
+   "acquisition": {
+    "sold_by": [
+     {
+      "cost": 25000,
+      "currency_icon_path": "GUI/Art/Art_Gold.dds",
+      "currency_label": "Gold",
+      "currency_type": "gold",
+      "npc_display_name": "Captain Dartmouth",
+      "npc_template_id": 1317695,
+      "shop_order": 0,
+      "shop_title": "Gear",
+      "source": "wiz_shopping"
+     }
+    ]
+   },
+   "local_bg": "Earn all badges for Barkingham Palace Challenge Mode"
+  },
+  {
+   "template_id": 1588687,
+   "name": "Masterpiece Sword",
+   "level": 0,
+   "school": "All",
+   "sub_type": "weapon",
+   "badge_requirements": [
+    {
+     "display": "Champion of Art and Espionnage",
+     "name": "FinishAllNovusSideQuests",
+     "apply_not": false
+    }
+   ],
+   "purchase_requirements": {
+    "apply_not": false,
+    "operator": "ROP_AND",
+    "requirements": [
+     {
+      "apply_not": false,
+      "badge_display_name": "Champion of Art and Espionnage",
+      "badge_name": "FinishAllNovusSideQuests",
+      "class": "ReqHasBadge",
+      "operator": "ROP_AND"
+     }
+    ]
+   },
+   "acquisition": {
+    "crafted_by": [
+     {
+      "category_name": "Themed Gear Set",
+      "cooldown_display": "Instant",
+      "recipe_display_name": "Masterpiece Sword",
+      "recipe_object_name": "Recipe-RMS-Vendor-NV-Wand-Goop-L150-01",
+      "recipe_template_id": 4611686019050957965
+     }
+    ],
+    "sold_by": [
+     {
+      "cost": 35000,
+      "currency_icon_path": "GUI/Art/Art_Gold.dds",
+      "currency_label": "Gold",
+      "currency_type": "gold",
+      "npc_display_name": "Imelda Scratcherton",
+      "npc_template_id": 1588677,
+      "shop_order": 12,
+      "shop_title": "Vicorgian Finery",
+      "source": "wiz_shopping"
+     }
+    ]
+   },
+   "local_bg": "Champion of Art and Espionnage"
+  },
+  {
+   "template_id": 1405822,
+   "name": "Serpentine Banner",
+   "level": 0,
+   "school": "All",
+   "sub_type": "weapon",
+   "badge_requirements": [
+    {
+     "display": "Dunes Warrior",
+     "name": "Mirage-Sperpentine-Kill-MiniDjin-1",
+     "apply_not": false
+    }
+   ],
+   "purchase_requirements": {
+    "apply_not": false,
+    "operator": "ROP_AND",
+    "requirements": [
+     {
+      "apply_not": false,
+      "badge_display_name": "Dunes Warrior",
+      "badge_name": "Mirage-Sperpentine-Kill-MiniDjin-1",
+      "class": "ReqHasBadge",
+      "operator": "ROP_AND"
+     }
+    ]
+   },
+   "acquisition": {
+    "sold_by": [
+     {
+      "cost": 2500,
+      "currency_icon_path": "GUI/Art/Art_Gold.dds",
+      "currency_label": "Gold",
+      "currency_type": "gold",
+      "npc_display_name": "Destro-uctor",
+      "npc_template_id": 1391116,
+      "shop_order": 1,
+      "shop_title": "Destro-uctor's Equipment Shop",
+      "source": "wiz_shopping"
+     }
+    ]
+   },
+   "local_bg": "Dunes Warrior"
+  },
+  {
+   "template_id": 1588688,
+   "name": "Aeon Sword",
+   "level": 0,
+   "school": "All",
+   "sub_type": "weapon",
+   "badge_requirements": [
+    {
+     "display": "Foremost Everythingist",
+     "name": "FinishALLNovusQuests",
+     "apply_not": false
+    }
+   ],
+   "purchase_requirements": {
+    "apply_not": false,
+    "operator": "ROP_AND",
+    "requirements": [
+     {
+      "apply_not": false,
+      "badge_display_name": "Foremost Everythingist",
+      "badge_name": "FinishALLNovusQuests",
+      "class": "ReqHasBadge",
+      "operator": "ROP_AND"
+     }
+    ]
+   },
+   "acquisition": {
+    "sold_by": [
+     {
+      "cost": 35000,
+      "currency_icon_path": "GUI/Art/Art_Gold.dds",
+      "currency_label": "Gold",
+      "currency_type": "gold",
+      "npc_display_name": "Imelda Scratcherton",
+      "npc_template_id": 1588677,
+      "shop_order": 13,
+      "shop_title": "Vicorgian Finery",
+      "source": "wiz_shopping"
+     }
+    ]
+   },
+   "local_bg": "Foremost Everythingist"
+  },
+  {
+   "template_id": 1696109,
+   "name": "Chalice of the Oracle",
+   "level": 0,
+   "school": "All",
+   "sub_type": "weapon",
+   "badge_requirements": [
+    {
+     "display": "Earn all badges for Aquila Challenge Mode",
+     "name": "Challenge-AQ-All-02",
+     "apply_not": false
+    }
+   ],
+   "purchase_requirements": {
+    "apply_not": false,
+    "operator": "ROP_AND",
+    "requirements": [
+     {
+      "apply_not": false,
+      "badge_display_name": "Earn all badges for Aquila Challenge Mode",
+      "badge_name": "Challenge-AQ-All-02",
+      "class": "ReqHasBadge",
+      "operator": "ROP_AND"
+     }
+    ]
+   },
+   "acquisition": {
+    "sold_by": [
+     {
+      "cost": 25000,
+      "currency_icon_path": "GUI/Art/Art_Gold.dds",
+      "currency_label": "Gold",
+      "currency_type": "gold",
+      "npc_display_name": "Khalkos Coppersmith",
+      "npc_template_id": 1206001,
+      "shop_order": 3,
+      "shop_title": "Gear",
+      "source": "wiz_shopping"
+     }
+    ]
+   },
+   "local_bg": "Earn all badges for Aquila Challenge Mode"
+  },
+  {
+   "template_id": 1673669,
+   "name": "Schismatic Sword",
+   "level": 170,
+   "school": "All",
+   "sub_type": "weapon",
+   "badge_requirements": [
+    {
+     "display": "Earn all badges for Challenge Mode in Selenopolis",
+     "name": "Challenge-KT-SE-All-02",
+     "apply_not": false
+    }
+   ],
+   "purchase_requirements": {
+    "apply_not": false,
+    "operator": "ROP_AND",
+    "requirements": [
+     {
+      "apply_not": false,
+      "badge_display_name": "Earn all badges for Challenge Mode in Selenopolis",
+      "badge_name": "Challenge-KT-SE-All-02",
+      "class": "ReqHasBadge",
+      "operator": "ROP_AND"
+     }
+    ]
+   },
+   "acquisition": {
+    "sold_by": [
+     {
+      "cost": 25000,
+      "currency_icon_path": "GUI/Art/Art_Gold.dds",
+      "currency_label": "Gold",
+      "currency_type": "gold",
+      "npc_display_name": "Abel",
+      "npc_template_id": 1677312,
+      "shop_order": 5,
+      "shop_title": "Gear",
+      "source": "wiz_shopping"
+     }
+    ]
+   },
+   "local_bg": "Earn all badges for Challenge Mode in Selenopolis"
+  },
+  {
+   "template_id": 1405819,
+   "name": "Dromel banner",
+   "level": 0,
+   "school": "All",
+   "sub_type": "weapon",
+   "badge_requirements": [
+    {
+     "display": "Conscript Crusher",
+     "name": "Mirage-Dromel-Kill-Conscripts-1",
+     "apply_not": false
+    }
+   ],
+   "purchase_requirements": {
+    "apply_not": false,
+    "operator": "ROP_AND",
+    "requirements": [
+     {
+      "apply_not": false,
+      "badge_display_name": "Conscript Crusher",
+      "badge_name": "Mirage-Dromel-Kill-Conscripts-1",
+      "class": "ReqHasBadge",
+      "operator": "ROP_AND"
+     }
+    ]
+   },
+   "acquisition": {
+    "sold_by": [
+     {
+      "cost": 2500,
+      "currency_icon_path": "GUI/Art/Art_Gold.dds",
+      "currency_label": "Gold",
+      "currency_type": "gold",
+      "npc_display_name": "Dromel Merchant",
+      "npc_template_id": 1521087,
+      "shop_order": 40,
+      "shop_title": "Guillermel's Equipment Shop",
+      "source": "wiz_shopping"
+     },
+     {
+      "cost": 2500,
+      "currency_icon_path": "GUI/Art/Art_Gold.dds",
+      "currency_label": "Gold",
+      "currency_type": "gold",
+      "npc_display_name": "Eloise Merryweather",
+      "npc_template_id": 1608114,
+      "shop_order": 0,
+      "shop_title": "Gear",
+      "source": "wiz_shopping"
+     },
+     {
+      "cost": 2500,
+      "currency_icon_path": "GUI/Art/Art_Gold.dds",
+      "currency_label": "Gold",
+      "currency_type": "gold",
+      "npc_display_name": "Guillermel",
+      "npc_template_id": 1381118,
+      "shop_order": 40,
+      "shop_title": "Guillermel's Equipment Shop",
+      "source": "wiz_shopping"
+     }
+    ]
+   },
+   "local_bg": "Conscript Crusher"
+  },
+  {
+   "template_id": 1768396,
+   "name": "Luminescent Jellyfish Staff",
+   "level": 190,
+   "school": "All",
+   "sub_type": "weapon",
+   "badge_requirements": [
+    {
+     "display": "Earn all badges for Ahmarra Challenge Mode",
+     "name": "Challenge-AH-All-02",
+     "apply_not": false
+    }
+   ],
+   "purchase_requirements": {
+    "apply_not": false,
+    "operator": "ROP_AND",
+    "requirements": [
+     {
+      "apply_not": false,
+      "badge_display_name": "Earn all badges for Ahmarra Challenge Mode",
+      "badge_name": "Challenge-AH-All-02",
+      "class": "ReqHasBadge",
+      "operator": "ROP_AND"
+     }
+    ]
+   },
+   "acquisition": {
+    "sold_by": [
+     {
+      "cost": 25000,
+      "currency_icon_path": "GUI/Art/Art_Gold.dds",
+      "currency_label": "Gold",
+      "currency_type": "gold",
+      "npc_display_name": "Reya Fletcher",
+      "npc_template_id": 1768347,
+      "shop_order": 3,
+      "shop_title": "Gear",
+      "source": "wiz_shopping"
+     }
+    ]
+   },
+   "local_bg": "Earn all badges for Ahmarra Challenge Mode"
+  }
+ ]
+}

@@ -1,0 +1,3768 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wizard101 Build Planner</title>
+<style>
+@font-face{font-family:'Wizard Fancy';src:url('/*__FONT__*/') format('truetype');font-weight:400;font-style:normal;font-display:swap}
+:root{
+  --hh:56px;
+  --bg:#0f1218; --panel:#171c26; --panel2:#1e2431; --line:#2b3446;
+  --text:#e7eaf0; --muted:#8d97aa; --accent:#7dd3a0; --accent2:#8ab4f8;
+  --warn:#f0b46b; --bad:#e07a7a;
+  --fire:#ff6b4a; --ice:#6bc6ff; --myth:#e8c95a; --storm:#b48cff;
+  --life:#6ee7a0; --death:#b9c1cc; --balance:#d9b38c; --shadow:#8b5cf6;
+}
+*{box-sizing:border-box}
+html{height:100%}
+body{margin:0;min-height:100%;max-width:100%;overflow-x:hidden}
+body{background:var(--bg);color:var(--text);font:13.5px/1.45 "Segoe UI",system-ui,-apple-system,sans-serif}
+header{display:flex;gap:8px;align-items:flex-end;flex-wrap:wrap;padding:8px 12px;background:var(--panel);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:50}
+#srcbtn{white-space:nowrap}
+header h1{font-size:15px;margin:0 6px 1px 0;white-space:nowrap;letter-spacing:.4px;font-weight:600}
+label.f{display:flex;flex-direction:column;gap:2px;font-size:10.5px;letter-spacing:.7px;color:var(--muted);text-transform:uppercase}
+@media(min-width:1200px){.actions{margin-left:auto}}
+select,input[type=range],input[type=number],button{font:inherit;color:var(--text);background:var(--panel2);border:1px solid var(--line);border-radius:6px;padding:5px 8px}
+input[type=number]{width:88px}
+button{cursor:pointer}
+button:hover{border-color:#3f4c66}
+button.primary{background:#1d3a2c;border-color:#2f6b4f;color:#bdf0d0}
+button.ghost{background:transparent}
+.actions{display:flex;gap:6px;flex-wrap:nowrap}
+.page[hidden]{display:none!important}
+.page{display:flex;flex-direction:column;gap:14px;padding:14px}
+.wrap{display:block}
+@media(max-width:1150px){.wrap{grid-template-columns:1fr}.wrap>section:nth-child(2){order:-1}}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.card h2{font-size:11px;letter-spacing:.9px;text-transform:uppercase;color:var(--muted);margin:0;padding:10px 12px;border-bottom:1px solid var(--line);font-weight:600}
+.tabs{display:flex;flex-wrap:wrap;gap:6px;padding:10px 12px;border-bottom:1px solid var(--line)}
+.tabs button{padding:4px 10px;font-size:12px;border-radius:999px;background:transparent;border:1px solid var(--line)}
+.tabs button.on{background:#22304a;border-color:#3d5a8a;color:#cfe0ff}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+th,td{padding:5px 8px;text-align:right;border-bottom:1px solid #202838;white-space:nowrap}
+th{font-size:10.5px;letter-spacing:.8px;text-transform:uppercase;color:var(--muted);position:sticky;top:0;background:var(--panel);z-index:2}
+td.l,th.l{text-align:left}
+tbody tr:hover{background:#1b2230}
+.scroll{max-height:calc(100vh - 220px);overflow:auto}
+.tier{font-weight:700;font-size:11px}
+.S{color:#7dd3a0}.A{color:#8ab4f8}.B{color:#c9b47a}.C{color:#a08fb8}.D{color:#7d8597}
+.name{white-space:normal;max-width:320px}
+.muted{color:var(--muted)}
+.ret{color:var(--warn);font-size:10.5px;margin-left:5px}
+.eq{border:1px solid #2f6b4f;background:#1d3a2c;color:#bdf0d0;border-radius:5px;padding:2px 7px;font-size:11px}
+.pop{display:none;position:fixed;top:calc(var(--hh) + 4px);right:250px;z-index:60;background:var(--panel);
+  border:1px solid var(--line);border-radius:10px;padding:10px 12px;min-width:250px;
+  box-shadow:0 12px 34px #0009}
+.pop.on{display:block}
+.pophead{display:flex;justify-content:space-between;align-items:center;gap:14px;
+  margin-bottom:6px;font-size:10.5px;letter-spacing:.7px;text-transform:uppercase;color:var(--muted)}
+.pophead button{padding:0 6px;font-size:10px}
+.srow{display:flex;align-items:center;gap:7px;font-size:12px;padding:2px 0}
+.srow .muted{margin-left:auto;font-size:10.5px}
+.srcchip{display:flex;align-items:center;gap:5px;width:100%;text-align:left;background:transparent;border:1px solid #2b3445;border-radius:5px;padding:4px 6px;color:var(--text);font:inherit;font-size:11.5px;cursor:pointer}
+.srcchip .muted{margin-left:auto;font-size:10px}
+.srcchip .srcmark{width:12px;font-weight:700;text-align:center}
+.srcchip.inc{border-color:#3fa66a;background:rgba(63,166,106,.14)}
+.srcchip.exc{border-color:#d05a5a;background:rgba(208,90,90,.14);color:#ffb0b0}
+.srcchip.ign{opacity:.55}
+.srcchip:hover{filter:brightness(1.15)}
+.src{color:var(--muted);font-size:10.5px}
+.drawer{display:none;padding:12px 16px;background:var(--panel);border-bottom:1px solid var(--line);
+  position:sticky;top:var(--hh);z-index:40;max-height:calc(100vh - var(--hh) - 8px);overflow:auto}
+.drawer.on{display:block}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.sec h3{font-size:10.5px;letter-spacing:.8px;text-transform:uppercase;color:var(--muted);margin:0 0 8px;font-weight:600}
+.wrow{display:grid;grid-template-columns:92px 1fr 42px;gap:8px;align-items:center;font-size:12px;margin-bottom:4px}
+.prow{display:grid;grid-template-columns:14px 20px 1fr 20px 20px;gap:6px;align-items:center;font-size:12px;padding:3px 0;border-bottom:1px solid #202838;cursor:grab}
+.prow.dragging{opacity:.35}
+.prow.drop{outline:1px dashed var(--accent);outline-offset:-1px}
+.pghandle{color:var(--muted);font-size:12px;letter-spacing:-2px;cursor:grab}
+.pghandle:active{cursor:grabbing}
+.prow.off{opacity:.4}
+.prank{color:var(--muted);font-size:10px;text-align:right}
+.pname{display:flex;align-items:center;gap:5px}
+.pbtn{padding:0 3px;line-height:1.1;font-size:10px;background:transparent}
+.lock{display:flex;align-items:center;gap:3px;font-size:10px;color:var(--muted);white-space:nowrap}
+.ex{background:transparent;border:1px solid #5a3a3a;color:#c98a8a;border-radius:4px;padding:0 5px;font-size:10px}
+.wrow input[type=range]{width:100%;padding:0}
+.wval{text-align:right;color:var(--accent)}
+.frow{display:grid;grid-template-columns:1fr 92px;gap:8px;align-items:center;font-size:12px;margin-bottom:5px}
+.frow input{width:92px}
+.limhead,.limrow{display:grid;grid-template-columns:minmax(0,1fr) 92px 92px;gap:8px;align-items:center}
+.limhead{font-size:9px;letter-spacing:.7px;text-transform:uppercase;color:var(--muted);padding-bottom:2px}
+.limrow{font-size:12px;margin-bottom:5px}
+.limrow input{width:92px;min-width:0}
+.hint{color:var(--muted);font-size:11px;margin-top:6px;line-height:1.4}
+.socketbar{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:7px 10px;margin:0 0 4px;border:1px solid var(--line);border-radius:7px;background:var(--panel2);font-size:11.5px;color:var(--muted)}
+.socketbar b{color:var(--text)}
+.slot{display:block;padding:8px 10px;border-bottom:1px solid var(--line)}
+.slothead{display:flex;align-items:center;gap:8px}
+.slotmain{min-width:0}
+.slotval{white-space:normal;overflow:visible;text-overflow:clip}
+.gemrows{margin-top:4px}
+.pinrows{margin-top:3px;padding-top:3px;border-top:1px dashed var(--line)}
+.frow.caprow{grid-template-columns:1fr 92px;gap:8px;margin-bottom:5px}
+.caprow input{width:92px;max-width:92px}
+.caprow .capdel{padding:2px 7px;line-height:1;color:var(--bad)}
+.capadd{display:flex;gap:6px;align-items:center;margin-top:6px}
+.capadd select{flex:1;min-width:0}
+.sockctl{display:flex;gap:6px;align-items:center;margin-top:4px;font-size:11px;color:var(--muted);flex-wrap:wrap}
+.mini{font-size:10px;padding:1px 6px;border:1px solid var(--line);background:transparent;color:var(--accent);border-radius:5px;cursor:pointer}
+.pinrow .shapetag{color:var(--accent)}
+.gemrow-slot{display:grid;grid-template-columns:76px 150px 128px minmax(180px,1fr) 24px;gap:8px;align-items:end;margin:5px 0}
+.gemrow-slot select{width:100%;min-width:0;font-size:11px}
+.socketfield{display:flex;flex-direction:column;gap:2px;min-width:0}
+.socketfield>span{font-size:9px;line-height:1.1;letter-spacing:.7px;text-transform:uppercase;color:var(--muted)}
+.gemrow-slot .ex{align-self:end;margin-bottom:1px}
+.socketicon{width:14px;height:14px;vertical-align:middle;margin-right:3px;object-fit:contain}
+.shapetag{font-size:10px;color:var(--muted);border:1px solid var(--line);border-radius:4px;padding:0 4px;min-width:48px;text-align:center}
+.old-slot{display:grid;grid-template-columns:62px minmax(0,1fr) auto auto;gap:8px;align-items:center;padding:5px 12px;border-bottom:1px solid #202838}
+.slotval{white-space:normal;overflow:visible;text-overflow:clip;min-width:0}
+.itemlink{color:var(--accent2);text-decoration:none}
+.itemlink:hover{text-decoration:underline}
+.dupbadge{color:#f0c674;font-size:11px;margin-left:4px;cursor:help}
+.badgebadge{color:#e8a0ff;border:1px solid rgba(232,160,255,.5);border-radius:4px;font-size:9px;padding:0 3px;margin-left:4px;cursor:help}
+.pvptag{color:#ffb28a;border:1px solid rgba(255,178,138,.5);border-radius:4px;font-size:9px;padding:0 3px;margin-left:4px;cursor:help}
+.fchk{display:flex;align-items:center;gap:7px;font-size:12px;padding:3px 0}
+.sock{display:inline-flex;align-items:center;gap:3px;margin-left:8px;font-size:11px}
+.sock i{font-style:normal;color:var(--muted);border:1px solid var(--line);border-radius:4px;padding:0 4px}
+.sock select{background:var(--panel);color:var(--text);border:1px solid var(--line);border-radius:4px;font-size:11px;max-width:200px}
+.gemform{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:6px;margin-top:6px}
+.gemform input,.gemform select,.gemform button{font-size:12px;min-width:0;width:100%}
+.sec{min-width:0}
+.sec.full{grid-column:1/-1}
+details.sec>summary{cursor:pointer;font-size:11px;letter-spacing:.7px;text-transform:uppercase;color:var(--muted);padding:2px 0}
+details.sec[open]>summary{color:var(--text);margin-bottom:6px}
+.gemrow{display:flex;gap:8px;align-items:center;font-size:12px;padding:2px 0}
+.flatrow{display:flex;gap:8px;align-items:center;margin-top:5px;font-size:11px;color:var(--muted)}
+.flatrow b{color:var(--text);font-size:12px}
+#gemSearch{width:100%;margin:4px 0;font-size:12px;min-width:0}
+.sev{color:#c9a0e0;font-size:10px;margin-left:5px;text-transform:uppercase;letter-spacing:.4px}
+.cardhead{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}
+.headbtns{display:flex;gap:6px;margin-right:12px;flex-wrap:wrap}
+.cardhead h2{border-bottom:none;padding:10px 12px}
+.cardhead button{margin-right:12px}
+.deep{border-top:1px solid var(--line)}
+.deep summary{cursor:pointer;padding:8px 12px;font-size:11px;letter-spacing:.7px;text-transform:uppercase;color:var(--muted)}
+.deep[open] summary{color:var(--text)}
+#deepbody{padding:0 12px 10px;font-size:11.5px}
+#deepbody table{width:100%}
+#deepbody td,#deepbody th{padding:3px 5px}
+.searchbar{padding:8px 12px;border-bottom:1px solid var(--line)}
+.searchbar input{width:100%;background:#0e1117;border:1px solid var(--line);border-radius:6px;padding:6px 9px;color:var(--text);font:inherit}
+.row-off{opacity:.4}
+.row-off:hover{background:transparent}
+tr.sep td{background:#151a24;color:var(--muted);font-size:11px;text-align:left;letter-spacing:.5px;padding:6px 10px}
+.slot b{font-size:10.5px;letter-spacing:.6px;text-transform:uppercase;color:var(--muted);font-weight:600}
+.slot select{width:100%;font-size:12px;padding:3px 6px}
+
+/* ---- character sheet ---- */
+.sheet{padding:10px 12px}
+.hero{display:grid;grid-template-columns:repeat(auto-fit,minmax(132px,1fr));gap:8px;margin-bottom:12px}
+.blocks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px 16px}
+@media(max-width:1200px){.hero{grid-template-columns:repeat(4,minmax(0,1fr))}.blocks{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){
+  html,body{overflow-x:hidden}.hero{grid-template-columns:repeat(2,minmax(0,1fr))}.blocks{grid-template-columns:1fr}}
+.h{background:var(--panel2);border:1px solid var(--line);border-radius:8px;padding:8px 10px;min-width:0}
+.h span{display:block;font-size:10px;letter-spacing:.7px;text-transform:uppercase;color:var(--muted)}
+.h b{font-size:19px;color:var(--accent);font-variant-numeric:tabular-nums}
+.h small{display:block;font-size:10.5px;color:var(--muted)}
+.bar{height:5px;background:#0d1118;border-radius:3px;margin:4px 0 3px;overflow:hidden}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,#3f8f6a,#7dd3a0)}
+.bar.over i{background:linear-gradient(90deg,#a06060,#e07a7a)}
+.block{margin-bottom:8px}
+.block h3{font-size:10px;letter-spacing:.8px;text-transform:uppercase;color:var(--muted);margin:0 0 4px;font-weight:600}
+.block h3 em{font-style:normal;color:#5f6b80}
+.chips{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px}
+.chip{background:var(--panel2);border:1px solid var(--line);border-radius:6px;padding:4px 8px;display:flex;align-items:center;gap:6px;font-size:11.5px;min-width:0}
+.chip .cname{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.chip .v{margin-left:auto;font-variant-numeric:tabular-nums;font-weight:600}
+.chip.over{border-color:#7a3a3a}
+.chip.over .v{color:var(--bad)}
+.chip.sch-Fire{background:rgba(255,107,74,.16);border-color:rgba(255,107,74,.5)}
+.chip.sch-Ice{background:rgba(107,198,255,.16);border-color:rgba(107,198,255,.5)}
+.chip.sch-Myth{background:rgba(232,201,90,.16);border-color:rgba(232,201,90,.5)}
+.chip.sch-Storm{background:rgba(180,140,255,.16);border-color:rgba(180,140,255,.5)}
+.chip.sch-Life{background:rgba(110,231,160,.16);border-color:rgba(110,231,160,.5)}
+.chip.sch-Death{background:rgba(185,193,204,.16);border-color:rgba(185,193,204,.5)}
+.chip.sch-Balance{background:rgba(217,179,140,.16);border-color:rgba(217,179,140,.5)}
+.chip.sch-Shadow{background:rgba(139,92,246,.16);border-color:rgba(139,92,246,.5)}
+.reqs{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:6px;margin-bottom:10px}
+.req{display:flex;align-items:center;gap:6px;font-size:11.5px;background:var(--panel2);border:1px solid var(--line);border-radius:6px;padding:4px 7px}
+.req span{color:var(--muted);text-transform:uppercase;font-size:10px;letter-spacing:.5px}
+.req b{margin-left:auto;font-variant-numeric:tabular-nums}
+.req small{color:var(--muted)}
+.req.ok{border-color:#2f6b4f}.req.ok b{color:var(--accent)}
+.req.bad{border-color:#7a3a3a}.req.bad b{color:var(--bad)}
+.empty{padding:24px;text-align:center;color:var(--muted)}
+.foot{padding:8px 12px;color:var(--muted);font-size:11px;border-top:1px solid var(--line)}
+
+.viewbar{display:flex;gap:6px;padding:8px 14px 0;background:var(--panel);border-bottom:1px solid var(--line)}
+.viewtab{background:transparent;border:1px solid transparent;border-bottom:0;border-radius:7px 7px 0 0;color:var(--muted);padding:7px 14px}
+.viewtab.on{background:var(--panel2);border-color:var(--line);color:var(--text)}
+.petcard{margin-top:0}
+.petbody{padding:10px 12px}
+.petrow{display:flex;gap:10px;align-items:end;flex-wrap:wrap;margin-bottom:8px}
+.petrow label{display:flex;flex-direction:column;gap:2px;font-size:10.5px;letter-spacing:.6px;text-transform:uppercase;color:var(--muted)}
+.petrow input[type=text]{min-width:220px}
+.talentrow{display:grid;grid-template-columns:minmax(120px,1.4fr) minmax(120px,1.1fr) minmax(90px,.8fr) 80px 28px;gap:6px;margin:5px 0}
+.talentrow input,.talentrow select{width:100%}
+.petadd{margin-top:8px}
+.charhead{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 12px;border-bottom:1px solid var(--line)}
+.charhead h2{margin:0;padding:0;border:0}
+.charpager{display:flex;align-items:center;gap:8px}
+.charbody{padding:14px;background-size:cover;background-position:center;border-radius:0 0 10px 10px}
+.charhero{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-bottom:14px}
+.charstat{border:1px solid rgba(255,255,255,.13);border-radius:8px;padding:9px 11px;background:rgba(15,18,24,.78);backdrop-filter:blur(3px)}
+.charstat b{display:block;color:var(--muted);font-size:10px;letter-spacing:.7px;text-transform:uppercase}
+.charstat span{font-size:20px;font-weight:700}
+.chartable{border:1px solid rgba(255,255,255,.13);border-radius:8px;overflow:hidden;margin:10px 0 16px;background:rgba(15,18,24,.78);backdrop-filter:blur(3px)}
+.chartable table{width:100%;border-collapse:collapse}
+.chartable th,.chartable td{padding:6px 8px;border-bottom:1px solid var(--line);text-align:center;font-size:12px}
+.chartable th:first-child,.chartable td:first-child{text-align:left;width:180px}
+.schoolicon{width:18px;height:18px;vertical-align:middle;margin-right:4px;object-fit:contain}
+.statIcon{width:20px;height:20px;vertical-align:middle;margin-right:6px;object-fit:contain}
+.iconsprite{display:inline-block;width:30px;height:30px;vertical-align:middle;margin-right:6px;background-size:512px 512px;background-repeat:no-repeat}
+.chartable thead th{color:var(--muted);font-size:10px;letter-spacing:.5px;text-transform:uppercase;background:var(--panel2)}
+.charhint{color:var(--muted);font-size:11px}
+
+#charview{width:100%;max-width:100%;box-sizing:border-box}
+#charview .card{background:transparent;border:0;width:100%;min-width:0}
+#charview .charhead{background:transparent;border:0;padding:4px 0 10px;display:flex;justify-content:center;position:relative;min-height:32px}
+#charview .charhead h2{display:none}
+#charview .charhead .charhint{display:none}
+#charview .charpager{display:none!important}
+#charview .charbody{padding:0;background:none;border-radius:0;display:block;width:100%;min-width:0;overflow:hidden}
+.stat-sheet{width:100%;max-width:720px;min-width:0;margin:0 auto}
+.stat-sheet svg{display:block;width:100%;height:auto;filter:drop-shadow(0 8px 18px rgba(0,0,0,.45))}
+
+@media(max-width:700px){
+  header{gap:6px;padding:6px 8px;width:100%;box-sizing:border-box;min-width:0}
+  header h1{flex:1 0 100%;font-size:14px;margin:0 0 2px}
+  header label.f{flex:1 1 0;min-width:0}
+  header label.f select{width:100%;max-width:100%;min-width:0}
+  header button{padding:5px 7px}
+  .actions{width:auto;margin-left:0;justify-content:flex-end;flex-wrap:wrap}
+  .viewbar{padding:6px 8px 0}
+  .page{padding:8px;min-width:0}
+  .stat-sheet{max-width:100%}
+  .charpager{right:0}
+}
+
+@media(max-width:700px){
+  html,body{overflow-x:hidden}
+  header{display:grid!important;max-width:100vw!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:6px!important;padding:6px 8px!important;width:100%!important;box-sizing:border-box;min-width:0}
+  header h1{grid-column:1/-1!important;font-size:14px!important;margin:0 0 2px!important}
+  header label.f{width:100%!important;min-width:0!important}
+  header label.f select{width:100%!important;max-width:100%!important;min-width:0!important}
+  header button{padding:5px 7px!important}
+  #srcbtn,#wbtn{justify-self:start!important}
+  .actions{grid-column:1/-1!important;width:100%!important;margin-left:0!important;justify-content:flex-end!important;flex-wrap:wrap!important}
+  .viewbar{padding:6px 8px 0!important}
+  .page{padding:8px!important;min-width:0!important;width:100%!important;max-width:100%!important}
+  .card{min-width:0!important;width:100%!important}
+  #charview{width:100vw!important;max-width:100vw!important;box-sizing:border-box!important;overflow:hidden!important}
+  #charview .stat-sheet{width:calc(100vw - 16px)!important;max-width:calc(100vw - 16px)!important;min-width:0!important;margin:0 auto!important}
+  .charpager{right:0!important}
+}
+#gemsPanel{display:none!important}
+.savedline{margin-top:8px;margin-bottom:2px}
+.savedline button{padding:5px 9px;border:1px solid #5a3a3a;background:transparent;color:#c98a8a;border-radius:6px}
+.srclegend{display:flex;flex-direction:column;gap:5px;margin-top:8px;padding-top:8px;border-top:1px solid var(--line);font-size:11px;line-height:1.4;color:var(--muted)}
+.srclegend b{color:var(--text)}
+.lgmark{display:inline-block;width:18px;font-weight:700;text-align:center}
+.incmark{color:var(--accent)}
+.excmark{color:var(--bad)}
+.ignmark:before{content:"–";color:var(--muted)}
+.petbuilder h4{margin:12px 0 5px;font-size:11px;letter-spacing:.7px;text-transform:uppercase;color:var(--muted)}
+.petattrs{display:grid;grid-template-columns:repeat(5,minmax(110px,1fr));gap:9px}
+.petattrs label{display:flex;flex-direction:column;gap:5px;background:#0b141f;border:1px solid #26364b;border-radius:8px;padding:8px;font-size:9px;color:#b9a26d;text-transform:uppercase;letter-spacing:.8px}
+.petattrs input[type=number]{width:100%}
+.petattrs .attrname{font-size:10px;color:#dce5f1;letter-spacing:.5px}
+.petattrs .attrControls{display:grid;gap:5px}
+.petattrs label small{font-size:9px;color:#718199;text-transform:none;letter-spacing:.2px}
+.petattrs input[type=range]{width:100%;accent-color:#d9b866;height:14px}
+.petbuilder .talentrow{grid-template-columns:64px minmax(0,1fr);align-items:start;gap:10px;padding:7px 0;border-bottom:1px solid #243145}
+.petbuilder .ptslot{font-size:10px;color:#b9a26d;letter-spacing:.5px;padding-top:7px}
+.petbuilder .ptfield{display:flex;flex-direction:column;gap:3px;min-width:0}
+.petbuilder .talentinfo{font-size:10.5px;color:var(--muted);line-height:1.35}
+.petbuilder .talentinfo b{color:var(--text)}
+.petfallback{margin-top:10px;border-top:1px dashed var(--line);padding-top:8px}
+.petfallback summary{cursor:pointer;color:var(--muted);font-size:11px}
+.petcollapse{background:transparent;border:1px solid var(--line);color:var(--text);border-radius:5px;padding:1px 7px;font-size:14px;line-height:1.2}
+.petbody[hidden]{display:none!important}
+
+/* ---- visual pass: arcane dark ---- */
+:root{
+  --bg:#080b11; --panel:#111925; --panel2:#0d1520; --line:#2c3a50;
+  --text:#e9eef6; --muted:#8d9aad; --accent:#d9b866; --accent2:#8ab4f8;
+  --gold:#d9b866; --gold-soft:rgba(217,184,102,.13);
+}
+html{background:#080b11}
+body{
+  background:
+    radial-gradient(1100px 620px at 12% -12%, rgba(91,70,151,.26), transparent 65%),
+    radial-gradient(900px 500px at 92% 0%, rgba(170,126,45,.12), transparent 62%),
+    linear-gradient(160deg,#080b11 0%,#0d1420 48%,#080b11 100%);
+}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;opacity:.25;
+  background-image:radial-gradient(rgba(255,255,255,.45) .6px, transparent .7px);
+  background-size:26px 26px}
+header{
+  background:linear-gradient(180deg,rgba(20,28,41,.98),rgba(11,17,26,.97));
+  border-bottom:1px solid #35445e; padding:10px 18px; gap:12px;
+  box-shadow:0 10px 30px rgba(0,0,0,.35), inset 0 -1px 0 rgba(255,255,255,.03);
+}
+.brand{display:flex;align-items:center;gap:10px;margin-right:auto;min-width:210px}
+.brandsigil{display:grid;place-items:center;width:38px;height:38px;border-radius:10px;
+  color:#12100b;font:700 22px/1 "Wizard Fancy",Georgia,serif;
+  background:linear-gradient(145deg,#f0d38b,#b98a36);border:1px solid #f4dfa8;
+  box-shadow:0 0 18px rgba(217,184,102,.25), inset 0 1px 0 rgba(255,255,255,.45)}
+header h1{font:400 20px/1.1 "Wizard Fancy",Georgia,serif;color:#f1d58c;letter-spacing:.4px;
+  text-shadow:0 1px 0 #000,0 0 18px rgba(217,184,102,.16);white-space:nowrap}
+.brandsub{display:block;margin-top:3px;font:9px/1 "Segoe UI",sans-serif;letter-spacing:2px;color:#718199}
+header label.f{font-size:9px;letter-spacing:.9px;color:#8392a8}
+header select,header input{background:#0a111b;border:1px solid #34445d;color:#e9eef6;
+  border-radius:8px;padding:7px 9px;box-shadow:inset 0 1px 3px rgba(0,0,0,.35)}
+header select:focus,header input:focus,input:focus,select:focus{outline:none;border-color:#a98742;
+  box-shadow:0 0 0 2px rgba(217,184,102,.14)}
+header button,.eq,.ghost,.primary{border-radius:8px;transition:.15s ease;font-weight:600}
+.primary{background:linear-gradient(145deg,#e5c477,#b48635);border:1px solid #edd898;color:#171208;
+  box-shadow:0 3px 12px rgba(0,0,0,.25)}
+.primary:hover{filter:brightness(1.08)}
+.ghost,.eq{background:#111b29;border:1px solid #35455e;color:#cfdbeb}
+.ghost:hover,.eq:hover{border-color:#a98742;background:#172233;color:#f3dfad}
+.viewbar{background:rgba(10,16,24,.75);border-bottom:1px solid #2c3a50;padding:8px 18px 0}
+.viewtab{background:transparent;border:1px solid transparent;color:#8997ab;border-radius:8px 8px 0 0;padding:8px 16px;font-weight:600}
+.viewtab.on{background:linear-gradient(180deg,#1d2a3d,#141e2c);border-color:#3b4d68;border-bottom-color:#141e2c;color:#f1d58c}
+.page{max-width:1540px;margin:0 auto;padding:18px 20px 40px;gap:16px}
+.card{background:linear-gradient(160deg,rgba(20,29,43,.97),rgba(12,19,29,.98));
+  border:1px solid #2e3d54;border-radius:14px;box-shadow:0 14px 34px rgba(0,0,0,.27),inset 0 1px 0 rgba(255,255,255,.03)}
+.card>h2,.cardhead h2{font-family:"Wizard Fancy",Georgia,serif;font-weight:400;color:#e7c982;
+  letter-spacing:.4px;text-shadow:0 1px 0 #000}
+.card>h2{padding:14px 16px;border-bottom:1px solid #29374b;font-size:15px}
+.cardhead{border-bottom:1px solid #29374b;background:linear-gradient(180deg,rgba(255,255,255,.025),transparent)}
+.tabs{border-bottom:1px solid #29374b;padding:11px 13px}
+.tabs button{border-radius:999px;border:1px solid #314158;background:#0e1722;color:#9aa8ba;padding:5px 12px}
+.tabs button.on{background:linear-gradient(145deg,#273b55,#1a2940);border-color:#7894ba;color:#e3edff;box-shadow:0 0 16px rgba(120,148,186,.12)}
+.searchbar{padding:10px 12px;border-bottom:1px solid #263348}
+.searchbar input{width:100%;background:#09111a;border:1px solid #304159;border-radius:9px;padding:9px 12px;color:#e7edf6}
+.foot{color:#7d8a9d;border-top:1px solid #263348}
+.scroll{max-height:calc(100vh - 255px)}
+table{font-size:12.5px}
+th,td{border-bottom:1px solid #202c3c;padding:7px 9px}
+th{background:#0c1520;color:#8190a5;letter-spacing:.7px}
+tbody tr:hover{background:rgba(95,124,161,.12)}
+.slot{border-bottom:1px solid #243145;padding:10px 13px;transition:.15s}
+.slot:hover{background:rgba(255,255,255,.025)}
+.slothead b{color:#e2c27c;font-family:"Wizard Fancy",Georgia,serif;font-size:12px;letter-spacing:.8px}
+.slotval{color:#cfd9e6}
+.petcard .cardhead{padding:4px 12px 4px 8px;justify-content:flex-start}
+.petcard .cardhead .fchk{margin-left:auto;display:flex;flex-direction:row-reverse;align-items:center;gap:6px}
+.petcollapse{width:26px;height:26px;border:1px solid #3c4c64;background:#0b141f;color:#e2c27c;border-radius:7px;font-size:13px}
+.petcollapse:hover{border-color:#a98742}
+.petbuilder h4{color:#b9a26d;font-size:9.5px;letter-spacing:1.3px;margin-top:14px}
+.petattrs input{background:#0a121c;border:1px solid #304159;border-radius:7px;color:#e8eef7;padding:6px 7px}
+.petrow label{color:#8d9aad}
+.petfallback{border-top-color:#2c3a50}
+.pop,.drawer{background:linear-gradient(180deg,#141e2c,#0c1420);border-color:#3b4c65;box-shadow:0 20px 50px rgba(0,0,0,.5)}
+.pophead{border-bottom:1px solid #304057;color:#e2c27c;font-family:"Wizard Fancy",Georgia,serif}
+.srcchip{background:#0e1824;border-color:#31435b}
+.srcchip.inc{border-color:#4d9c75;background:rgba(55,130,92,.15)}
+.srcchip.exc{border-color:#9c5555;background:rgba(130,55,55,.15)}
+.gemrow-slot{border-radius:7px;padding:2px 3px}
+.gemrow-slot:hover{background:rgba(255,255,255,.025)}
+input,select,button{font:inherit}
+::-webkit-scrollbar{width:10px;height:10px}
+::-webkit-scrollbar-track{background:#0a1119}
+::-webkit-scrollbar-thumb{background:#2d3e55;border-radius:8px;border:2px solid #0a1119}
+::-webkit-scrollbar-thumb:hover{background:#48607e}
+@media(max-width:700px){
+  .brand{min-width:0;margin-right:0;width:100%}
+  .page{padding:10px}
+  .brandsigil{width:32px;height:32px;font-size:19px}
+  header h1{font-size:17px}
+}
+#bis{background:linear-gradient(145deg,#e5c477,#b48635)!important;border:1px solid #edd898!important;color:#171208!important;box-shadow:0 3px 12px rgba(0,0,0,.25)!important}
+#bis:hover{filter:brightness(1.08)}
+.chip .chipicon{width:15px;height:15px;vertical-align:middle;margin-right:5px;object-fit:contain;filter:drop-shadow(0 1px 1px rgba(0,0,0,.5))}
+.mountcard{padding:0}
+.mountrow{display:flex;align-items:center;gap:10px;padding:8px 12px;flex-wrap:wrap}
+.mountrow select{flex:1;min-width:260px;background:#0a121c;border:1px solid #304159;border-radius:7px;color:#e8eef7;padding:7px 9px}
+.mountrow .hint{min-width:200px}
+.mountrow .fchk{white-space:nowrap}
+.mountrow .mountcheck{margin-left:auto;display:flex;flex-direction:row-reverse;align-items:center;gap:6px;padding-right:0}
+.mounticon{width:28px;height:28px;object-fit:contain;border-radius:5px;background:#0a121c;border:1px solid #304159;padding:2px;flex:none}
+.starTag{color:#f1d58c;font-size:9px;border:1px solid #5c4a2a;border-radius:999px;padding:1px 6px;margin-left:4px;letter-spacing:.5px}
+.petjewelrow{display:grid;grid-template-columns:minmax(120px,1fr) minmax(120px,1fr) minmax(220px,1.8fr);gap:8px;align-items:end}
+.petjewelrow .socketfield select{width:100%}
+@media(max-width:700px){.petjewelrow{grid-template-columns:1fr}}
+.petbuilder .petTalentSearch{background:#0a121c;border:1px solid #304159;border-radius:7px;color:#e8eef7;padding:7px 9px;width:100%;font:inherit}
+.petbuilder .petTalentSearch:focus{outline:none;border-color:#a98742;box-shadow:0 0 0 2px rgba(217,184,102,.14)}
+.petbuilder .petTalentSearch::placeholder{color:#6f7e92}
+.petcard input:not([type=range]):not([type=checkbox]), .petcard select{background:#0a121c;border:1px solid #304159;border-radius:7px;color:#e8eef7;font:inherit}
+.petcard input:not([type=range]):not([type=checkbox])::placeholder{color:#6f7e92}
+.petcard input:not([type=range]):not([type=checkbox]):focus, .petcard select:focus{outline:none;border-color:#a98742;box-shadow:0 0 0 2px rgba(217,184,102,.14)}
+
+.petcard{font-size:13px}
+.petrow label{font-size:10.5px}
+.petrow input{font-size:13px;padding:8px 10px}
+#petsummary{font-size:11.5px}
+.petbuilder h4{font-size:10.5px}
+.petattrs label{font-size:10px}
+.petattrs .attrname{font-size:12px}
+.petattrs input[type=number]{font-size:14px;padding:8px}
+.petattrs label small{font-size:10px}
+.petbuilder .ptslot{font-size:11px}
+.petbuilder .petTalentSearch{font-size:13.5px;padding:8px 10px}
+.petbuilder .talentinfo{font-size:11.5px}
+.petjewelrow .socketfield>span{font-size:10px}
+.petjewelrow select{font-size:12.5px;padding:7px 8px}
+.petfallback summary{font-size:11.5px}
+.petcard .hint{font-size:11px}
+
+/* pet card type scale: match the main planner */
+.petcard{font-size:15px}
+.petrow label{font-size:12.5px;letter-spacing:.8px}
+.petrow input{font-size:15px;min-height:36px}
+#petsummary{font-size:13px}
+.petbuilder h4{font-size:12px;letter-spacing:1px}
+.petattrs{gap:12px}
+.petattrs label{font-size:12px;padding:10px}
+.petattrs .attrname{font-size:14px;letter-spacing:.4px}
+.petattrs input[type=number]{font-size:16px;padding:9px}
+.petattrs label small{font-size:12px}
+.petbuilder .talentrow{padding:10px 0;grid-template-columns:78px minmax(0,1fr)}
+.petbuilder .ptslot{font-size:12.5px;padding-top:9px}
+.petbuilder .petTalentSearch{font-size:15px;padding:9px 11px}
+.petbuilder .talentinfo{font-size:13px;line-height:1.45}
+.petjewelrow .socketfield>span{font-size:12px}
+.petjewelrow select{font-size:14px;padding:8px 9px;min-height:36px}
+.petfallback summary{font-size:13px}
+.petcard .hint{font-size:12.5px;line-height:1.45}
+.petbuilder .petadd{font-size:13px}
+
+/* One control-text scale everywhere */
+input:not([type=checkbox]):not([type=range]):not([type=radio]),
+select,
+textarea{font-size:13px!important}
+input:not([type=checkbox]):not([type=range]):not([type=radio])::placeholder{font-size:13px}
+header input,
+header select{font-size:13px!important}
+.searchbar input,
+#q,
+#gemSearch{font-size:13px!important}
+.petbuilder .petTalentSearch,
+.petrow input,
+.petattrs input[type=number],
+.petjewelrow select{font-size:13px!important}
+.gemrow-slot select,
+.socketfield select,
+.pinrow select{font-size:13px!important}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">
+    <span class="brandsigil">W</span>
+    <div><h1>Wizard101 Build Planner</h1><span class="brandsub">WIZARD404 · BUILD LAB</span></div>
+  </div>
+  <label class="f">School<select id="school"></select></label>
+  <label class="f">Level<input type="number" id="lvl" min="1" value="170"></label>
+  <label class="f">Goal<select id="goal">
+    <option value="score">Balanced (weights)</option>
+    <option value="damage">Max damage</option>
+    <option value="resist">Max resist (one school)</option>
+    <option value="resistglobal">Max total resist (all schools)</option>
+    <option value="critical">Max critical</option>
+    <option value="block">Max block</option>
+    <option value="pierce">Max pierce</option>
+    <option value="accuracy">Max accuracy</option>
+    <option value="health">Max health</option>
+    <option value="healout">Max healing out</option>
+    <option value="healin">Max healing in</option>
+    <option value="powerpips">Max power pips</option>
+    <option value="shadowpip">Max shadow pip</option>
+  </select></label>
+  <label class="f">Picks<select id="keep">
+    <option value="0">Replace all</option>
+    <option value="1">Keep my picks</option>
+  </select></label>
+  <button id="srcbtn">Sources</button>
+  <button id="wbtn">Setup</button>
+  <div class="actions">
+    <button class="primary" id="bis">Best in slot</button>
+    <button class="ghost" id="clear">Clear build</button>
+  </div>
+</header>
+
+<div class="pop" id="srcpop">
+  <div class="pophead"><span>Include sources</span>
+    <span><button id="srcAll">all +</button> <button id="srcNone">clear</button></span></div>
+  <div id="srcgrid"></div>
+</div>
+
+<div class="drawer" id="drawer">
+  <div class="cols">
+    <div class="sec">
+      <h3>Priority order - top matters most</h3>
+      <div id="wgrid"></div>
+      <div class="hint">Drag a row anywhere in the list, or use the arrows for fine tuning.
+        Top stat outweighs everything below it; untick to ignore it entirely.</div>
+    </div>
+    <div class="sec">
+      <h3>Minimums &amp; caps</h3>
+      <div id="limitsgrid"></div>
+      <div class="hint">Minimum = required total. Cap = stop valuing that stat after this point. Blank cap means no limit.</div>
+    </div>
+    <div class="sec">
+      <h3>Filters</h3>
+      <label class="fchk"><input type="checkbox" id="filterHideRetired"> Hide retired</label>
+      <div id="socketToggles">
+        <label class="fchk"><input type="checkbox" id="autoGems"> Auto-pick gems for empty sockets</label>
+        <label class="fchk"><input type="checkbox" id="useGems"> Use gems in totals and Best in Slot</label>
+        <label class="fchk"><input type="checkbox" id="useMounts"> Use mount stats and set bonuses in totals and analysis</label>
+        <label class="fchk"><input type="checkbox" id="usePins"> Use pins in totals and Best in Slot</label>
+        <label class="fchk"><input type="checkbox" id="autoPins"> Auto-pick pins for empty sockets</label>
+      </div>
+      <div id="fgrid"></div>
+      <div class="hint">Seasonal detection is name-based (Deckathlete, Yuletide,
+        Hallowe'en, Spooky Carnival, holidays, birthdays, festivals, Midsummer,
+        Autumn) - a heuristic, not a wiki category.</div>
+    </div>
+    <details class="sec full" id="gemsPanel">
+      <summary>Gem library and socket rules</summary>
+      <div class="hint">Pins are off by default. Enabling them adds Power/Sword/Shield pins from gear - mainly useful for dual-school builds.</div>
+      <input id="gemSearch" placeholder="Search gems...">
+      <div id="gemsList"></div>
+      <div class="gemform">
+        <input id="gemName" placeholder="Gem name">
+        <select id="gemShape"></select>
+        <select id="gemSchool"></select>
+        <select id="gemStat"></select>
+        <input id="gemValue" type="number" placeholder="Value">
+        <button id="gemAdd">Add gem</button>
+      </div>
+      <div class="hint">Add the gems you actually own. Circle/Square/Triangle/Tear
+        must match the socket; school "Any" applies everywhere, otherwise the gem
+        only counts for that school's damage, crit, pierce, accuracy or conversion.</div>
+    </details>
+  </div>
+</div>
+
+<div class="viewbar">
+  <button class="viewtab on" data-view="build">Build</button>
+  <button class="viewtab" data-view="character">Character</button>
+</div>
+<div class="page" id="buildview">
+  <section class="card">
+    <h2>Build - total stats</h2>
+    <div class="sheet" id="totals"></div>
+  </section>
+
+    <section class="card">
+      <div class="cardhead"><h2>Equipped</h2>
+        <div class="headbtns">
+          <button id="copySetup" class="eq">Copy setup</button>
+          <button id="pasteSetup" class="eq">Paste setup</button>
+          <button id="copyBuild" class="eq">Copy build</button>
+        </div></div>
+      <div id="slots"></div>
+      <details class="deep" id="deep">
+        <summary>Replacement levels (deep dive)</summary>
+        <div id="deepbody"></div>
+      </details>
+    </section>
+
+  <section class="card petcard">
+    <div class="cardhead"><button id="petToggle" class="petcollapse" type="button" aria-expanded="true" title="Expand or minimize pet">▾</button><h2><img id="petheadicon" class="statIcon" alt="">Pet</h2>
+      <label class="fchk"><input type="checkbox" id="petEnabled"> Include pet in displayed totals</label>
+    </div>
+    <div class="petbody" id="petbody">
+      <div class="petrow">
+        <label>Pet species<input type="text" id="petSpecies" list="petNameList" placeholder="Type or choose a pet"></label>
+        <span class="hint" id="petsummary"></span>
+      </div>
+      <datalist id="petNameList"></datalist>
+      <div class="petbuilder">
+        <h4>Base attributes</h4>
+        <div id="petattrs" class="petattrs"></div>
+        <div id="petattrsummary" class="hint"></div>
+        <h4>W404 talents</h4>
+        <datalist id="petTalentList"></datalist>
+        <div id="pettalentsW404"></div>
+        <h4>Pet jewel socket <span class="starTag">★ Star</span></h4>
+        <div id="petjewelrow" class="petjewelrow"></div>
+        <div id="pettalentnotes" class="hint"></div>
+      </div>
+      <details class="petfallback">
+        <summary>Final stat bonuses (manual fallback)</summary>
+        <div id="pettalents"></div>
+        <button class="eq petadd" id="petAddTalent">+ Add final bonus</button>
+        <div class="hint">Used for the stat sheet until the W404 attribute-to-stat formula is captured.</div>
+      </details>
+      <div class="hint">Pet bonuses are added to the stat sheet and Copy build. They do not change which gear Best in Slot selects.</div>
+    </div>
+  </section>
+
+  <section class="card mountcard">
+    <div class="mountrow">
+      <img id="mountIcon" class="mounticon" alt="">
+      <select id="mountPick" aria-label="Choose a mount"></select>
+      <span id="mountinfo" class="hint"></span>
+      <label class="fchk mountcheck"><input type="checkbox" id="mountEnabled"> Include mount in totals</label>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <section class="card">
+      <div class="tabs" id="tabs"></div>
+      <div class="searchbar"><input id="q" type="search" placeholder="Search all items by name..."></div>
+      <div class="scroll" id="list"></div>
+      <div class="foot" id="listfoot"></div>
+    </section>
+
+  </div>
+  </div>
+
+
+<div class="page" id="charview" hidden>
+  <section class="card">
+    <div class="charhead">
+      <div><h2 id="chartitle">Traits</h2><span class="charhint" id="charsub"></span></div>
+      <div class="charpager">
+        <button id="charPrev" title="Previous page">‹</button>
+        <span id="charpage">1 / 4</span>
+        <button id="charNext" title="Next page">›</button>
+      </div>
+    </div>
+    <div class="charbody" id="charstats"></div>
+  </section>
+</div>
+
+<script>
+const DATA = /*__DATA__*/;
+const SCHOOLS = DATA.schools, TYPES = DATA.types, ITEMS = DATA.items;
+const ITEMS_BY_LEVEL = [];
+ITEMS.forEach((it, i) => { (ITEMS_BY_LEVEL[it.l] = ITEMS_BY_LEVEL[it.l] || []).push(i); });
+const MAX_ITEM_LEVEL = ITEMS.reduce((m, it) => Math.max(m, it.l || 0), 0);
+const MAX_LEVEL = DATA.maxLevel || MAX_ITEM_LEVEL;
+const ZERO = [0,0,0,0,0,0,0,0];
+const $ = id => document.getElementById(id);
+const lvlInput = $('lvl');
+if (lvlInput) lvlInput.max = MAX_LEVEL;
+const BASE_CFG = DATA.base || {};
+const SOURCES = DATA.sources || [];
+const RAID_BIT = SOURCES.indexOf('Raid') >= 0 ? 1 << SOURCES.indexOf('Raid') : 0;
+function sourceAllowedBits(src){
+  if (!SOURCES.length) return true;
+  if (state.srcEx && (src & state.srcEx)) return false;
+  if (state.srcMask && !(src & state.srcMask)) return false;
+  return true;
+}
+function sourceAllowed(it){ return sourceAllowedBits(it.src); }
+const SRC_SHORT = ['CP','Drop','Craft','Vendor','Quest','Fish','Gift','Chest','Promo','?','Raid'];
+const SRC_COUNTS = SOURCES.map((_, b) => ITEMS.reduce((n, it) => n + ((it.src >> b) & 1 ? 1 : 0), 0));
+const SAVE_KEY = 'w101planner.v2';
+const OLD_SCHOOLS = ['Fire','Ice','Myth','Storm','Life','Death','Balance','Shadow'];
+const OLD_TYPES = ['Hat','Robe','Boots','Wand','Athame','Ring','Amulet','Deck'];
+const NAME_INDEX = new Map(ITEMS.map((it, i) => [it.n, i]));
+
+const GEM_SHAPES = ['Circle', 'Square', 'Triangle', 'Tear'];
+const GEM_STATS = [
+  ['f', 'Flat damage', true], ['c', 'Critical', true], ['p', 'Pierce %', true],
+  ['a', 'Accuracy %', true], ['pc', 'Pip conversion', true], ['fr', 'Flat resist', true],
+  ['d', 'Damage %', true], ['r', 'Resist %', false], ['b', 'Block', false],
+  ['hp', 'Health', false], ['mn', 'Mana', false], ['en', 'Energy', false],
+  ['pp', 'Power pip %', false], ['sp', 'Shadow pip', false], ['am', 'Archmastery', false],
+  ['st', 'Stun resist %', false], ['ho', 'Healing out %', false], ['hi', 'Healing in %', false],
+];
+const GEM_LABEL = Object.fromEntries(GEM_STATS.map(x => [x[0], x[1]]));
+const GEM_PER = Object.fromEntries(GEM_STATS.map(x => [x[0], x[2]]));
+const GEM_PCT_DISPLAY = new Set(['d','r','p','a','st','ho','hi','pp']);
+function gemValueText(g){ return `+${g.value}${GEM_PCT_DISPLAY.has(g.stat) && g.pct ? '%' : ''}`; }
+function pinValueText(e){ return `+${e.value}${GEM_PCT_DISPLAY.has(e.stat) && e.pct ? '%' : ''}`; }
+const DEFAULT_GEMS = (DATA.gems || []).map((g, i) => ({ ...g, id: 'g' + (i + 1) }));
+const DEFAULT_PINS = (DATA.pins || []).map((p, i) => ({ ...p, id: 'p' + (i + 1) }));
+
+const PRIORITY_DEFS = [
+  ['d','Damage %'],['r','Resist %'],['c','Critical'],['b','Block'],
+  ['p','Pierce %'],['hp','Health'],['a','Accuracy %'],['deck','Deck size'],
+  ['f','Flat damage'],['sp','Shadow pip'],['st','Stun resist'],
+  ['ho','Healing out %'],['hi','Healing in %'],
+  ['pp','Power pips'],['pc','Pip conversion'],['fr','Flat resist']
+];
+const CAPDEFS = [['pp','Power pips %'],['a','Accuracy %'],['r','Resist %'],['st','Stun resist %']];
+const MINDEFS = [
+  ['d','Damage %'],['r','Resist %'],['a','Accuracy %'],['c','Critical'],
+  ['b','Block'],['p','Pierce %'],['hp','Health'],['pp','Power pips %'],
+  ['sp','Shadow pip rating'],['st','Stun resist %'],['ho','Healing out %'],
+  ['hi','Healing in %'],['pc','Pip conversion']
+];
+
+const state = {
+  schoolIndex: SCHOOLS.indexOf('Life'),
+  typeIndex: 0,
+  level: MAX_LEVEL,
+  weights: {},
+  order: PRIORITY_DEFS.map(x => x[0]),
+  enabled: {},
+  locked: {},
+  excluded: new Set(),
+  query: '',
+  filters: {hideRetired:false, tradeable:false, auctionable:false, seasonalOff:false, hideBadges:false, hidePvp:true, world:'', minItemLevel:0},
+  slotRanges: null,
+  listLimit: 250,
+  listKey: '',
+  srcState: (DATA.sources || []).map(() => 0),
+  srcOn: (DATA.sources || []).map(() => true),
+  srcMask: 0,
+  srcEx: 0,
+  caps: {pp:100, a:100, r:100, st:100},
+  mins: {d:0, r:0, a:0, c:0, b:0, p:0, hp:0, pp:0, sp:0, st:0, ho:0, hi:0, pc:0},
+  base: {hp:0, mn:0, pp:0, en:0, sp:0, am:0},
+  build: {},
+  gems: DEFAULT_GEMS.slice(),
+  gemAssign: {},
+  gemType: {},
+  gemSchool: {},
+  autoGems: true,
+  useGems: true,
+  showGems: true,
+  gemSeq: DEFAULT_GEMS.length + 1,
+  pins: DEFAULT_PINS.slice(),
+  pinAssign: {},
+  pinType: {},
+  pinSchool: {},
+  autoPins: true,
+  usePins: false,
+  showPins: false,
+  pinSeq: DEFAULT_PINS.length + 1,
+  goal: 'score',
+  keepPicks: false,
+  mount: null, mountEnabled: false, useMounts: true,
+  pet: {
+    enabled: false, collapsed: true, species: '', name: '',
+    attributes: { str:250, int:250, agi:250, wil:250, pow:250 },
+    talentIds: [0,0,0,0,0], bonuses: [],
+    jewelType: '', jewelSchool: 'Any', jewelId: 'auto'
+  }
+};
+
+function refreshWeights(){
+  const w = {};
+  let rank = 0;
+  for (const k of state.order){
+    if (state.enabled[k] === false){ w[k] = 0; continue; }
+    w[k] = Math.pow(0.8, rank++);
+  }
+  state.weights = w;
+}
+refreshWeights();
+
+const BY_TYPE = TYPES.map(() => []);
+ITEMS.forEach((it, i) => { if (it.t >= 0 && BY_TYPE[it.t]) BY_TYPE[it.t].push(i); });
+function usable(it, s){ return it.s < 0 || it.s === s; }
+function dsum(a, b, c){
+  let total = 0;
+  if (a) total += a;
+  if (b && b !== a) total += b;
+  if (c && c !== a && c !== b) total += c;
+  return total;
+}
+function eff(it, s){
+  const a = it.sch[SCHOOLS[s]] || ZERO;
+  return {d:dsum(a[0], it.gd), f:a[1], c:dsum(a[2], it.gc),
+          b:dsum(a[3], it.gcb, it.acb), p:dsum(a[4], it.gpa, it.pa),
+          r:dsum(a[5], it.gr), acc:dsum(a[6], it.ga),
+          pc:s === SCHOOLS.indexOf('Shadow') ? 0 : dsum(a[7], it.gpc, it.pc)};
+}
+function comps(it, s){
+  const e = eff(it, s);
+  let rsum = 0;
+  for (const sc of SCHOOLS){
+    const a = it.sch[sc] || ZERO;
+    rsum += dsum(a[5], it.gr);
+  }
+  return {d:e.d, f:e.f, r:e.r, c:e.c, b:e.b, p:e.p, a:e.acc, fr:0,
+          hp:it.hp, sp:it.sp, deck:it.ds + 3*it.mc + it.sb,
+          st:it.st, ho:it.ho, hi:it.hi, pp:it.pp, pc:e.pc, rsum};
+}
+function setStatComp(stats, si){
+  const c = {d:0,f:0,r:0,a:0,c:0,b:0,p:0,pc:0,fr:0,hp:0,pp:0,sp:0,st:0,
+             ho:0,hi:0,en:0,mn:0,am:0};
+  const school = SCHOOLS[si];
+  const all = {
+    CanonicalAllDamage:'d', CanonicalAllReduceDamage:'r', CanonicalAllCriticalHit:'c',
+    CanonicalAllBlock:'b', CanonicalAllArmorPiercing:'p', CanonicalAllAccuracy:'a',
+    CanonicalAllPipConversion:'pc', CanonicalMaxHealth:'hp', CanonicalPowerPip:'pp',
+    CanonicalMaxMana:'mn', CanonicalMaxEnergy:'en', CanonicalShadowPipRating:'sp',
+    CanonicalAllArchmastery:'am', CanonicalStunResistance:'st',
+    CanonicalIncHealing:'hi', CanonicalOutHealing:'ho'
+  };
+  const per = {Damage:'d', ReduceDamage:'r', CriticalHit:'c', Block:'b',
+               ArmorPiercing:'p', Accuracy:'a', FlatDamage:'f',
+               FlatReduceDamage:'fr', PipConversion:'pc'};
+  for (const key in (stats || {})){
+    const value = +stats[key] || 0;
+    if (!value) continue;
+    if (all[key]){ c[all[key]] += value; continue; }
+    const m = key.match(/^Canonical(Fire|Ice|Storm|Myth|Life|Death|Balance)(.+)$/);
+    if (m && m[1] === school && per[m[2]]) c[per[m[2]]] += value;
+  }
+  return c;
+}
+function setBonusComp(build){
+  const counts = {};
+  for (const t in build){
+    const it = ITEMS[build[t]];
+    if (it && it.sid) counts[it.sid] = (counts[it.sid] || 0) + 1;
+  }
+  const mount = activeMount();
+  if (mount && mount.set) counts[mount.set] = (counts[mount.set] || 0) + 1;
+  const out = {};
+  for (const sid in counts){
+    const set = (DATA.sets || {})[sid];
+    if (!set) continue;
+    for (const tier of (set.tiers || [])){
+      if (counts[sid] < (tier.n || 0)) continue;
+      const c = setStatComp(tier.stats, state.schoolIndex);
+      for (const k in c) out[k] = (out[k] || 0) + c[k];
+    }
+  }
+  return out;
+}
+function gemById(id){ return state.gems.find(g => g.id === id) || null; }
+function gemMatches(g, shape, si){
+  if (g.shape !== shape) return false;
+  if (g.school !== 'Any' && g.school !== SCHOOLS[si]) return false;
+  if (state.filters.auctionable && g.na) return false;
+  if (!g.level || g.level <= state.level) {
+    return g.src == null || sourceAllowedBits(g.src);
+  }
+  return false;
+}
+let gemIndex = null;
+const gemBestCache = new Map();
+function resetGemCache(){ gemIndex = null; gemBestCache.clear(); gemRefCache = null; resetPinCache(); }
+const GEM_GOAL_STATS = {
+  damage: ['d', 'f'], resist: ['r', 'fr'], crit: ['c'], critical: ['c'],
+  block: ['b'], pierce: ['p'], accuracy: ['a'], health: ['hp'],
+  powerpips: ['pp'], shadowpip: ['sp'], healout: ['ho'], healin: ['hi'],
+};
+let gemRefCache = null;
+function fallbackRef(kind){
+  const stat = kind === 'pin' ? 'effects' : 'stat';
+  const out = {};
+  const list = kind === 'pin' ? state.pins : state.gems;
+  for (const x of list){
+    const items = kind === 'pin' ? (x.effects || []) : [x];
+    for (const e of items){
+      const k = e.stat || x.stat;
+      const v = Number(e.value || x.value) || 0;
+      if (k && v > (out[k] || 0)) out[k] = v;
+    }
+  }
+  return out;
+}
+function refValue(kind, k){
+  const ref = state.searchRef || {};
+  if (ref[k]) return ref[k];
+  if (!gemRefCache) gemRefCache = {gem: fallbackRef('gem'), pin: fallbackRef('pin')};
+  return gemRefCache[kind][k] || 0;
+}
+function gemScore(g){
+  const ref = refValue('gem', g.stat);
+  const base = ref ? (state.weights[g.stat] || 0) * (g.value / ref) : 0;
+  const need = state.mins[g.stat] || 0;
+  if (need > 0) return 1e8 + need * 1e5 + base;
+  if (state.goal !== 'score'){
+    const gs = GEM_GOAL_STATS[state.goal] || [state.goal];
+    if (gs.includes(g.stat)) return 1e6 + (Number(g.value) || 0) * 1000 + base;
+    return base;
+  }
+  return base;
+}
+function gemRelevant(g){
+  if (!g) return false;
+  if ((state.mins[g.stat] || 0) > 0) return true;
+  if ((state.weights[g.stat] || 0) > 0) return true;
+  if (state.goal !== 'score'){
+    const gs = GEM_GOAL_STATS[state.goal] || [state.goal];
+    return gs.includes(g.stat);
+  }
+  return false;
+}
+function bestGem(shape, si){
+  if (!gemIndex){
+    gemIndex = {};
+    for (const g of state.gems){
+      (gemIndex[g.shape] = gemIndex[g.shape] || []).push(g);
+    }
+  }
+  const key = shape + '|' + si + '|' + state.level;
+  if (gemBestCache.has(key)) return gemBestCache.get(key);
+  let best = null, bs = -1;
+  for (const g of (gemIndex[shape] || [])){
+    if (!gemMatches(g, shape, si) || !gemRelevant(g)) continue;
+    const sc = gemScore(g);
+    if (sc > bs){ bs = sc; best = g; }
+  }
+  gemBestCache.set(key, best);
+  return bs > 0 ? best : null;
+}
+function gemComp(g, si){
+  if (!g) return {};
+  if (GEM_PER[g.stat] && g.school !== 'Any' && g.school !== SCHOOLS[si]) return {};
+  return { [g.stat]: g.value };
+}
+function addGemComp(dst, src){
+  for (const k in src) dst[k] = (dst[k] || 0) + src[k];
+  return dst;
+}
+function chosenGemSlots(it, si, assigned){
+  const out = [];
+  if (!state.useGems || !state.showGems) return out;
+  const socks = it.so || [];
+  for (let k = 0; k < socks.length; k++){
+    const slot = assigned && assigned[k];
+    if (slot === 'none'){ out.push(null); continue; }
+    let g = slot && slot !== 'auto' ? gemById(slot) : null;
+    if (g && g.shape !== socks[k]) g = null;
+    if (!g && state.autoGems) g = bestGem(socks[k], si);
+    out.push(g || null);
+  }
+  return out;
+}
+function chosenGems(it, si, assigned){
+  return chosenGemSlots(it, si, assigned).filter(Boolean);
+}
+function applyGem(g, selected, rows, scal){
+  const PER = {d:1, c:1, p:1, a:1, pc:1, f:1, fr:1};
+  if (PER[g.stat]){
+    const si = g.school === 'Any' ? selected : SCHOOLS.indexOf(g.school);
+    if (si >= 0) (rows[g.stat === 'a' ? 'acc' : g.stat])[si] += g.value;
+  } else if (g.stat === 'r' || g.stat === 'b'){
+    for (let s = 0; s < rows[g.stat].length; s++) rows[g.stat][s] += g.value;
+  } else {
+    scal[g.stat] = (scal[g.stat] || 0) + g.value;
+  }
+}
+function gemsForItem(it, si, assigned){
+  const out = {};
+  for (const g of chosenGems(it, si, assigned)) addGemComp(out, gemComp(g, si));
+  return out;
+}
+
+let pinIndex = null;
+const pinBestCache = new Map();
+function resetPinCache(){ pinIndex = null; pinBestCache.clear(); gemRefCache = null; }
+function pinById(id){ return state.pins.find(p => p.id === id) || null; }
+function pinMatches(p, shape, si){
+  if (p.shape !== shape) return false;
+  if (p.req_mode === 'only' && p.req_school !== SCHOOLS[si]) return false;
+  if (p.req_mode === 'exclude' && p.req_school === SCHOOLS[si]) return false;
+  if (p.level && p.level > state.level) return false;
+  if (state.filters.auctionable && p.no_auction) return false;
+  if (p.src != null && !sourceAllowedBits(p.src)) return false;
+  return true;
+}
+function pinEffects(p, si){
+  return (p.effects || []).filter(e => e.school === 'Any' || e.school === SCHOOLS[si]);
+}
+function pinScore(p, si){
+  let score = 0;
+  for (const e of pinEffects(p, si)){
+    const ref = refValue('pin', e.stat);
+    const base = ref ? (state.weights[e.stat] || 0) * (e.value / ref) : 0;
+    const need = state.mins[e.stat] || 0;
+    if (need > 0) score += 1e8 + need * 1e5 + base;
+    else if (state.goal !== 'score'){
+      const gs = GEM_GOAL_STATS[state.goal] || [state.goal];
+      score += gs.includes(e.stat) ? 1e6 + base : base;
+    } else {
+      score += base;
+    }
+  }
+  return score;
+}
+function bestPin(shape, si){
+  if (!pinIndex){
+    pinIndex = {};
+    for (const p of state.pins) (pinIndex[p.shape] = pinIndex[p.shape] || []).push(p);
+  }
+  const key = shape + '|' + si + '|' + state.level;
+  if (pinBestCache.has(key)) return pinBestCache.get(key);
+  let best = null, bs = 0;
+  for (const p of (pinIndex[shape] || [])){
+    if (!pinMatches(p, shape, si)) continue;
+    const sc = pinScore(p, si);
+    if (sc > bs){ bs = sc; best = p; }
+  }
+  pinBestCache.set(key, best);
+  return best;
+}
+function pinComp(p, si){
+  const out = {};
+  if (!p) return out;
+  for (const e of pinEffects(p, si)) out[e.stat] = (out[e.stat] || 0) + e.value;
+  return out;
+}
+function chosenPins(it, si, assigned){
+  const out = [];
+  if (!state.usePins || !state.showPins) return out;
+  const socks = it.pi || [];
+  for (let k = 0; k < socks.length; k++){
+    let p = assigned && assigned[k] ? pinById(assigned[k]) : null;
+    if (p && !pinMatches(p, socks[k], si)) p = null;
+    if (!p && state.autoPins) p = bestPin(socks[k], si);
+    if (p) out.push(p);
+  }
+  return out;
+}
+function pinsForItem(it, si, assigned){
+  const out = {};
+  for (const p of chosenPins(it, si, assigned)) addGemComp(out, pinComp(p, si));
+  return out;
+}
+function applyPin(p, selected, rows, scal){
+  for (const e of (p.effects || [])){
+    const target = e.school === 'Any' ? selected : SCHOOLS.indexOf(e.school);
+    if (target < 0) continue;
+    if (GEM_PER[e.stat]){
+      if (e.stat === 'r' || e.stat === 'b'){
+        if (e.school === 'Any') for (let s = 0; s < rows[e.stat].length; s++) rows[e.stat][s] += e.value;
+        else rows[e.stat][target] += e.value;
+      } else {
+        const key = e.stat === 'a' ? 'acc' : e.stat;
+        rows[key][target] += e.value;
+      }
+    } else {
+      scal[e.stat] = (scal[e.stat] || 0) + e.value;
+    }
+  }
+}
+
+function percentile(vals){
+  const n = vals.length;
+  const order = vals.map((v,i)=>i).sort((x,y)=>vals[x]-vals[y]);
+  const out = new Array(n);
+  let i = 0;
+  while (i < n){
+    let j = i+1;
+    while (j < n && vals[order[j]] === vals[order[i]]) j++;
+    const p = 100*j/n;
+    for (let k=i;k<j;k++) out[order[k]] = p;
+    i = j;
+  }
+  return out;
+}
+function rankRows(ids, sIdx, W){
+  const w = W || state.weights;
+  const rows = ids.map(i => ({i, c: comps(ITEMS[i], sIdx)}));
+  const keys = Object.keys(w).filter(k => w[k] > 0);
+  const active = [], pct = {};
+  for (const k of keys){
+    const vals = rows.map(r => r.c[k] || 0);
+    let mn = Infinity, mx = -Infinity;
+    for (const v of vals){ if (v < mn) mn = v; if (v > mx) mx = v; }
+    if (rows.length < 3 || mx - mn <= 1e-9) continue;
+    active.push(k); pct[k] = percentile(vals);
+  }
+  const wsum = active.reduce((s,k)=>s+w[k],0) || 1;
+  rows.forEach((r,idx)=>{
+    if (!active.length){ r.score = null; return; }
+    let s = 0;
+    for (const k of active) s += w[k] * pct[k][idx];
+    r.score = s / wsum;
+  });
+  const gk = goalKey();
+  const gv = c => {
+    if (!gk) return 0;
+    const cap = capFor(gk);
+    const v = c[gk] || 0;
+    return cap != null ? Math.min(v, cap) : v;
+  };
+  const ranked = rows.filter(r => r.score !== null)
+    .sort((a,b)=>{
+      if (gk){
+        const d = gv(b.c) - gv(a.c);
+        if (Math.abs(d) > 1e-9) return d;
+      }
+      return b.score - a.score || ITEMS[b.i].l - ITEMS[a.i].l ||
+             ITEMS[a.i].n.localeCompare(ITEMS[b.i].n);
+    });
+  const n = ranked.length;
+  ranked.forEach((r,idx)=>{
+    r.rank = idx+1;
+    const frac = 1 - idx/Math.max(n,1);
+    r.tier = frac>=.9?'S':frac>=.7?'A':frac>=.4?'B':frac>=.15?'C':'D';
+  });
+  return ranked;
+}
+function passesFilters(it){
+  const f = state.filters;
+  if (f.hideRetired && it.r) return false;
+  if (f.tradeable && !it.tr) return false;
+  if (f.auctionable && !it.au) return false;
+  if (f.seasonalOff && it.seas) return false;
+  if (f.hideBadges && it.bd) return false;
+  if (f.hidePvp && it.pvp) return false;
+  if (f.minItemLevel && it.l < f.minItemLevel) return false;
+  if (f.world && !(it.w || []).includes(f.world)) return false;
+  return true;
+}
+function typeIds(t, sIdx){
+  const lvl = state.level;
+  return BY_TYPE[t].filter(i =>
+    ITEMS[i].l <= lvl &&
+    usable(ITEMS[i], sIdx) && !state.excluded.has(i) &&
+    sourceAllowed(ITEMS[i]) && passesFilters(ITEMS[i]));
+}
+
+function renderFiltersUI(){
+  const f = state.filters;
+  const worlds = DATA.worlds || [];
+  if (!worlds.length) state.filters.world = '';
+  $('fgrid').innerHTML =
+    `<label class="fchk"><input type="checkbox" data-f="tradeable"${f.tradeable?' checked':''}> Tradeable only</label>
+     <label class="fchk"><input type="checkbox" data-f="auctionable"${f.auctionable?' checked':''}> Auctionable only</label>
+     <label class="fchk"><input type="checkbox" data-f="seasonalOff"${f.seasonalOff?' checked':''}> Exclude seasonal / event gear</label>
+     <label class="fchk"><input type="checkbox" data-f="hideBadges"${f.hideBadges?' checked':''}> Hide badge-locked purchases</label>
+     <label class="fchk"><input type="checkbox" data-f="hidePvp"${f.hidePvp?' checked':''}> Hide PvP-only gear</label>
+     <div class="frow"><span>Minimum item level</span><input id="f_minlvl" type="number" min="0" max="${MAX_LEVEL}" value="${f.minItemLevel || 0}"></div>
+     ${worlds.length ? `<div class="frow"><span>World</span><select id="f_world"><option value="">Any world</option>` +
+       worlds.map(w => `<option${f.world === w ? ' selected' : ''}>${w}</option>`).join('') + `</select></div>` : ''}
+     <div class="savedline"><button id="resetSaved" type="button">Clear saved settings</button></div>
+     <div class="hint">Settings save automatically. This clears school, level, priorities, caps, minimums, sources, locks and the equipped build.</div>`;
+  const hr = $('filterHideRetired');
+  if (hr){
+    hr.checked = !!f.hideRetired;
+    hr.onchange = () => { state.filters.hideRetired = hr.checked; applyFilters(); };
+  }
+  $('fgrid').querySelectorAll('input[type=checkbox]').forEach(cb=>{
+    cb.onchange = ()=>{ state.filters[cb.dataset.f] = cb.checked; applyFilters(); };
+  });
+  const worldEl = $('f_world');
+  if (worldEl) worldEl.onchange = e => { state.filters.world = e.target.value; applyFilters(); };
+  $('f_minlvl').onchange = e => {
+    state.filters.minItemLevel = +e.target.value || 0;
+    applyFilters();
+  };
+}
+function applyFilters(){
+  bumpRank();
+  state.setScore = null;
+  state.buildRange = null;
+  state.slotRanges = null;
+  renderList(); renderSlots(); renderTotals();
+}
+
+let rankRev = 0;
+const rankMemo = new Map();
+function bumpRank(){ rankRev++; rankMemo.clear(); resetGemCache(); }
+function getRanked(t){
+  const key = t + '|' + state.schoolIndex + '|' + rankRev;
+  if (!rankMemo.has(key)) rankMemo.set(key, rankRows(typeIds(t, state.schoolIndex), state.schoolIndex));
+  return rankMemo.get(key);
+}
+
+function setLevel(v){
+  state.level = Math.max(1, Math.min(MAX_LEVEL, Math.round(v) || 1));
+  const lv = $('lvl'); if (lv) lv.value = state.level;
+  syncBase();
+  bumpRank();
+  state.setScore = null;
+  renderList(); renderSlots(); renderTotals();
+}
+
+function interp(table, level){
+  const levels = Object.keys(table || {}).map(Number).sort((a,b)=>a-b);
+  if (!levels.length) return 0;
+  if (level <= levels[0]) return table[levels[0]];
+  const last = levels[levels.length-1];
+  if (level >= last){
+    if (levels.length < 2) return table[last];
+    const a = levels[levels.length-2], b = last;
+    const slope = (table[b] - table[a]) / (b - a);
+    return Math.round(table[b] + slope * (level - b));
+  }
+  for (let i=0;i<levels.length-1;i++){
+    const a = levels[i], b = levels[i+1];
+    if (level >= a && level <= b){
+      const t = (level - a) / (b - a);
+      return Math.round(table[a] + t * (table[b] - table[a]));
+    }
+  }
+  return 0;
+}
+function baseHealth(school, level){
+  return interp((BASE_CFG.health || {})[school] || {}, level);
+}
+function baseGlobal(kind, level){
+  return interp(BASE_CFG[kind] || {}, level);
+}
+function syncBase(){
+  const s = SCHOOLS[state.schoolIndex];
+  state.base.hp = baseHealth(s, state.level);
+  state.base.mn = baseGlobal('mana', state.level);
+  state.base.pp = baseGlobal('power_pips', state.level);
+  state.base.en = baseGlobal('energy', state.level);
+  state.base.sp = baseGlobal('shadow_pip', state.level);
+  state.base.am = baseGlobal('archmastery', state.level);
+}
+
+let saveTimer = null;
+function scheduleSave(){
+  if (saveTimer) clearTimeout(saveTimer);
+  saveTimer = setTimeout(saveState, 250);
+}
+function saveState(){
+  try {
+    if (typeof localStorage === 'undefined') return;
+    const build = {};
+    for (const t in state.build){
+      const it = ITEMS[state.build[t]];
+      if (it) build[t] = it.n;
+    }
+    const excluded = [...state.excluded].map(i => ITEMS[i] && ITEMS[i].n).filter(Boolean);
+    localStorage.setItem(SAVE_KEY, JSON.stringify({
+      school: SCHOOLS[state.schoolIndex], type: TYPES[state.typeIndex],
+      schoolIndex: state.schoolIndex, typeIndex: state.typeIndex,
+      level: state.level, order: state.order, enabled: state.enabled,
+      locked: Object.fromEntries(Object.entries(state.locked)
+        .filter(([k, v]) => v).map(([k]) => [TYPES[+k], true])),
+      caps: state.caps, mins: state.mins, base: state.base,
+      goal: state.goal, keepPicks: state.keepPicks,
+      build, excluded, srcOn: state.srcOn, srcState: state.srcState, query: state.query, filters: state.filters,
+      catalogStamp: DATA.catalogStamp,
+      gems: state.gems, gemAssign: state.gemAssign, gemType: state.gemType, gemSchool: state.gemSchool, autoGems: state.autoGems,
+      useGems: state.useGems, gemSeq: state.gemSeq,
+      pinAssign: state.pinAssign, pinType: state.pinType, pinSchool: state.pinSchool, autoPins: state.autoPins, usePins: state.usePins,
+      showGems: state.showGems, showPins: state.showPins,
+      pet: state.pet, petCollapsed: state.petCollapsed, mount: state.mount, mountEnabled: state.mountEnabled, useMounts: state.useMounts
+    }));
+  } catch (e) { /* storage unavailable: run without persistence */ }
+}
+function normalizeSourceArray(a){
+  if (!Array.isArray(a)) return null;
+  if (a.length === 12) return a.filter((_, i) => i !== 10); // drop old Gardened slot
+  return a;
+}
+function normalizePet(p){
+  const src = (p && typeof p === 'object') ? p : {};
+  const attrs = src.attributes && typeof src.attributes === 'object' ? src.attributes : {};
+  const oldTalents = Array.isArray(src.talents) ? src.talents : [];
+  const bonuses = Array.isArray(src.bonuses) ? src.bonuses : oldTalents;
+  return {
+    enabled: !!src.enabled,
+    collapsed: typeof src.collapsed === 'boolean' ? src.collapsed : true,
+    species: typeof src.species === 'string' ? src.species : '',
+    name: typeof src.name === 'string' ? src.name : '',
+    attributes: {
+      str: Number(attrs.str) || 250, int: Number(attrs.int) || 250,
+      agi: Number(attrs.agi) || 250, wil: Number(attrs.wil) || 250,
+      pow: Number(attrs.pow) || 250,
+    },
+    talentIds: (() => {
+      const ids = Array.isArray(src.talentIds) ? src.talentIds.map(Number) : [];
+      while (ids.length < 5) ids.push(0);
+      return ids.slice(0, 5);
+    })(),
+    jewelType: typeof src.jewelType === 'string' ? src.jewelType : '',
+    jewelSchool: typeof src.jewelSchool === 'string' ? src.jewelSchool : 'Any',
+    jewelId: typeof src.jewelId === 'string' ? src.jewelId : 'auto',
+    bonuses: bonuses.map(t => ({
+      name: typeof t?.name === 'string' ? t.name : '',
+      stat: typeof t?.stat === 'string' ? t.stat : 'hp',
+      school: typeof t?.school === 'string' ? t.school : 'Any',
+      value: Number(t?.value) || 0,
+    })),
+  };
+}
+function restoreState(){
+  let d = null;
+  try {
+    if (typeof localStorage === 'undefined') return;
+    d = JSON.parse(localStorage.getItem(SAVE_KEY) || 'null');
+  } catch (e) { return; }
+  if (!d || typeof d !== 'object') return;
+
+  if (typeof d.school === 'string' && SCHOOLS.includes(d.school)){
+    state.schoolIndex = SCHOOLS.indexOf(d.school);
+  } else if (typeof d.schoolIndex === 'number' && d.schoolIndex >= 0 && d.schoolIndex < SCHOOLS.length){
+    const oldName = OLD_SCHOOLS[d.schoolIndex];
+    state.schoolIndex = SCHOOLS.includes(oldName) ? SCHOOLS.indexOf(oldName) : d.schoolIndex;
+  }
+  if (typeof d.type === 'string' && TYPES.includes(d.type)){
+    state.typeIndex = TYPES.indexOf(d.type);
+  } else if (typeof d.typeIndex === 'number' && d.typeIndex >= 0 && d.typeIndex < TYPES.length){
+    const oldType = OLD_TYPES[d.typeIndex];
+    state.typeIndex = TYPES.includes(oldType) ? TYPES.indexOf(oldType) : d.typeIndex;
+  }
+  if (typeof d.level === 'number') state.level = Math.max(1, Math.min(MAX_LEVEL, d.level));
+
+  if (Array.isArray(d.order)){
+    const known = PRIORITY_DEFS.map(x => x[0]);
+    const arr = d.order.filter(k => known.includes(k));
+    for (const k of known) if (!arr.includes(k)) arr.push(k);
+    state.order = arr;
+  }
+  if (d.enabled && typeof d.enabled === 'object') state.enabled = d.enabled;
+  if (d.locked && typeof d.locked === 'object'){
+    const nl = {};
+    for (const k in d.locked){
+      let ni = TYPES.indexOf(k);
+      if (ni < 0) ni = TYPES.indexOf(OLD_TYPES[+k]);
+      if (ni >= 0) nl[ni] = d.locked[k];
+    }
+    state.locked = nl;
+  }
+  if (d.caps && typeof d.caps === 'object') Object.assign(state.caps, d.caps);
+  if (d.mins && typeof d.mins === 'object') Object.assign(state.mins, d.mins);
+  if (typeof d.goal === 'string') state.goal = d.goal;
+  if (typeof d.keepPicks === 'boolean') state.keepPicks = d.keepPicks;
+  if (d.pet) state.pet = normalizePet(d.pet);
+
+  const savedState = normalizeSourceArray(d.srcState);
+  const savedOn = normalizeSourceArray(d.srcOn);
+  if (Array.isArray(savedState) && savedState.length === SOURCES.length){
+    state.srcState = savedState.map(v => v === 1 ? 1 : (v === -1 ? -1 : 0));
+  } else if (Array.isArray(savedOn) && savedOn.length === SOURCES.length){
+    state.srcState = savedOn.map(v => v ? 1 : -1);
+  }
+
+  state.build = {};
+  if (d.build && typeof d.build === 'object'){
+    for (const t in d.build){
+      const i = NAME_INDEX.get(d.build[t]);
+      if (i != null) state.build[ITEMS[i].t] = i;
+    }
+  }
+  if (typeof d.query === 'string') state.query = d.query;
+  if (d.filters && typeof d.filters === 'object') Object.assign(state.filters, d.filters);
+  const catalogChanged = d.catalogStamp !== DATA.catalogStamp;
+  if (catalogChanged){
+    state.gems = DEFAULT_GEMS.slice();
+    state.pins = DEFAULT_PINS.slice();
+    state.gemAssign = {};
+    state.pinAssign = {};
+    state.gemSeq = DEFAULT_GEMS.length + 1;
+  } else {
+
+    if (d.gemAssign && typeof d.gemAssign === 'object') state.gemAssign = d.gemAssign;
+    if (d.gemType && typeof d.gemType === 'object') state.gemType = d.gemType;
+    if (d.gemSchool && typeof d.gemSchool === 'object') state.gemSchool = d.gemSchool;
+    if (typeof d.gemSeq === 'number') state.gemSeq = d.gemSeq;
+    else state.gemSeq = state.gems.length + 1;
+    if (d.pinAssign && typeof d.pinAssign === 'object') state.pinAssign = d.pinAssign;
+    if (d.pinType && typeof d.pinType === 'object') state.pinType = d.pinType;
+    if (d.pinSchool && typeof d.pinSchool === 'object') state.pinSchool = d.pinSchool;
+  }
+  if (typeof d.autoGems === 'boolean') state.autoGems = d.autoGems;
+  if (typeof d.useGems === 'boolean') state.useGems = d.useGems;
+  if (d.mount != null) state.mount = Number(d.mount) || d.mount;
+  if (typeof d.mountEnabled === 'boolean') state.mountEnabled = d.mountEnabled;
+  if (typeof d.useMounts === 'boolean') state.useMounts = d.useMounts;
+  if (typeof d.autoPins === 'boolean') state.autoPins = d.autoPins;
+  if (typeof d.usePins === 'boolean') state.usePins = d.usePins;
+  if (typeof d.showGems === 'boolean') state.showGems = d.showGems;
+  if (typeof d.showPins === 'boolean') state.showPins = d.showPins;
+  state.excluded = new Set();
+  if (Array.isArray(d.excluded)){
+    for (const n of d.excluded){
+      const i = NAME_INDEX.get(n);
+      if (i != null) state.excluded.add(i);
+    }
+  }
+  refreshWeights();
+  bumpRank();
+  rebuildSourceMasks();
+}
+
+function buildHeader(){
+  $('school').innerHTML = SCHOOLS.map((s,i)=>`<option value="${i}">${s}</option>`).join('');
+  $('school').value = state.schoolIndex;
+  $('lvl').value = state.level;
+
+  $('tabs').innerHTML = TYPES.map((t,i)=>
+    `<button data-t="${i}" class="${i===state.typeIndex?'on':''}">${t}</button>`).join('');
+  $('tabs').querySelectorAll('button').forEach(b=>{
+    b.onclick = ()=>{ state.typeIndex = +b.dataset.t; syncTabs(); renderList(); };
+  });
+
+  $('q').value = state.query || '';
+  let searchTimer = null;
+  $('q').oninput = e => {
+    state.query = e.target.value;
+    if (searchTimer) clearTimeout(searchTimer);
+    searchTimer = setTimeout(renderList, 120);
+  };
+
+  renderPriorityUI();
+  renderSrcUI();
+  renderFiltersUI();
+  renderGemsUI();
+
+  renderLimitsUI();
+
+  syncBase();
+}
+const CAP_LABELS = Object.fromEntries(MINDEFS);
+function renderLimitsUI(){
+  const el = $('limitsgrid');
+  if (!el) return;
+  for (const k of Object.keys(state.caps || {})) if (!MINDEFS.some(([mk]) => mk === k)) delete state.caps[k];
+  el.innerHTML = `<div class="limhead"><span>Stat</span><span>Min</span><span>Cap</span></div>` +
+    MINDEFS.map(([k, label]) => `
+      <div class="limrow"><span>${label}</span>
+        <input type="number" id="min_${k}" min="0" value="${state.mins[k] || 0}">
+        <input type="number" id="cap_${k}" min="0" max="500" value="${state.caps[k] ?? ''}" placeholder="-">
+      </div>`).join('');
+  el.querySelectorAll('input[id^="min_"]').forEach(inp => {
+    inp.oninput = () => {
+      const k = inp.id.slice(4);
+      state.mins[k] = +inp.value || 0;
+      state.setScore = null;
+      renderTotals(); scheduleSave();
+    };
+  });
+  el.querySelectorAll('input[id^="cap_"]').forEach(inp => {
+    inp.oninput = () => {
+      const k = inp.id.slice(4);
+      state.caps[k] = inp.value === '' ? null : +inp.value;
+      renderSlots(); renderTotals(); scheduleSave();
+    };
+  });
+}
+
+function syncTabs(){
+  $('tabs').querySelectorAll('button').forEach(b=>
+    b.classList.toggle('on', +b.dataset.t === state.typeIndex));
+}
+
+function srcTags(it){
+  const out = [], full = [];
+  for (let b = 0; b < SOURCES.length; b++){
+    if (it.src & (1 << b)){
+      out.push(SRC_SHORT[b] || '?');
+      full.push(SOURCES[b]);
+    }
+  }
+  const badge = it.bd
+    ? ` <span class="badgebadge" title="Requires badge: ${escAttr(it.bg || 'badge')}">Badge</span>`
+    : '';
+  const pvp = it.pvp
+    ? ` <span class="pvptag" title="PvP-only item">PvP</span>`
+    : '';
+  const tip = [full.join(', ') || 'No source', it.acq || ''].filter(Boolean).join('\n');
+  return `<span title="${escAttr(tip)}">${out.join(' ')}</span>${badge}${pvp}`;
+}
+function renderGemList(){
+  const q = ($('gemSearch').value || '').toLowerCase();
+  const list = state.gems.filter(g => !q || g.name.toLowerCase().includes(q));
+  const shown = list.slice(0, 80);
+  $('gemsList').innerHTML = shown.length
+    ? shown.map(g => `<div class="gemrow"><b>${g.name}</b>
+        <span class="muted">${g.shape} - ${g.school} - ${gemValueText(g)} ${GEM_LABEL[g.stat]}${g.sources ? ' - ' + g.sources.join('/') : ''}</span>
+        <button class="ex" data-gemdel="${g.id}">x</button></div>`).join('') +
+      (list.length > 80 ? `<div class="hint">Showing 80 of ${list.length} - search to narrow.</div>` : '')
+    : '<div class="hint">No gems match.</div>';
+  $('gemsList').querySelectorAll('button[data-gemdel]').forEach(b => {
+    b.onclick = () => {
+      state.gems = state.gems.filter(g => g.id !== b.dataset.gemdel);
+      resetGemCache();
+      for (const t in state.gemAssign){
+        state.gemAssign[t] = state.gemAssign[t].map(id => id === b.dataset.gemdel ? null : id);
+      }
+      renderGemList(); renderSlots(); renderTotals();
+    };
+  });
+}
+
+function renderGemsUI(){
+  $('gemShape').innerHTML = GEM_SHAPES.map(x => `<option>${x}</option>`).join('');
+  $('gemSchool').innerHTML = ['Any', ...SCHOOLS].map(x => `<option>${x}</option>`).join('');
+  $('gemStat').innerHTML = GEM_STATS.map(([k, l]) => `<option value="${k}">${l}</option>`).join('');
+  $('autoGems').checked = state.autoGems;
+  $('autoGems').onchange = e => {
+    state.autoGems = e.target.checked;
+    renderSlots(); renderTotals();
+  };
+  $('useGems').checked = state.useGems;
+  $('useGems').onchange = e => {
+    state.useGems = e.target.checked;
+    state.showGems = e.target.checked;
+    resetGemCache();
+    renderSlots(); renderTotals();
+  };
+  if ($('useMounts')){
+    $('useMounts').checked = state.useMounts;
+    $('useMounts').onchange = e => {
+      state.useMounts = e.target.checked;
+      renderMountUI(); renderTotals(); scheduleSave();
+    };
+  }
+  $('usePins').checked = state.usePins;
+  $('usePins').onchange = e => {
+    state.usePins = e.target.checked;
+    state.showPins = e.target.checked;
+    resetGemCache();
+    renderSlots(); renderTotals();
+  };
+  $('autoPins').checked = state.autoPins;
+  $('autoPins').onchange = e => {
+    state.autoPins = e.target.checked;
+    if (state.autoPins){
+      state.usePins = true;
+      state.showPins = true;
+      $('usePins').checked = true;
+    }
+    resetGemCache();
+    renderSlots(); renderTotals();
+  };
+
+  $('gemSearch').oninput = renderGemList;
+  renderGemList();
+
+  $('gemAdd').onclick = () => {
+    const name = $('gemName').value.trim();
+    if (!name) return;
+    const gem = {
+      id: 'g' + (state.gemSeq++),
+      name,
+      shape: $('gemShape').value,
+      school: $('gemSchool').value,
+      stat: $('gemStat').value,
+      value: +$('gemValue').value || 0,
+    };
+    state.gems.push(gem);
+    resetGemCache();
+    $('gemName').value = '';
+    $('gemValue').value = '';
+    renderGemsUI(); renderSlots(); renderTotals();
+  };
+}
+
+function visibleSourceIndices(){
+  return SOURCES.map((_, i) => i).filter(i => (SRC_COUNTS[i] || 0) > 0);
+}
+function renderSrcUI(){
+  const visible = visibleSourceIndices();
+  $('srcgrid').innerHTML = visible.map(i => {
+    const name = SOURCES[i];
+    const v = state.srcState[i] || 0;
+    const cls = v === 1 ? 'inc' : (v === -1 ? 'exc' : 'ign');
+    const mark = v === 1 ? '+' : (v === -1 ? '×' : '');
+    const label = v === 1 ? 'Included' : (v === -1 ? 'Excluded' : 'No filter');
+    return `<button type="button" class="srcchip ${cls}" data-s="${i}" title="${name}: ${label}">
+      <span class="srcmark">${mark}</span><span>${name}</span>
+      <span class="muted">${SRC_COUNTS[i].toLocaleString()}</span></button>`;
+  }).join('')
+    + `<div class="srclegend" style="grid-column:1/-1">
+        <div><span class="lgmark incmark">+</span><b>Include</b> — keep items that have this source. Multiple + sources are combined (OR).</div>
+        <div><span class="lgmark excmark">−</span><b>Exclude</b> — remove items that have this source, even if they also match an included source.</div>
+        <div><span class="lgmark ignmark"></span><b>No filter</b> — no opinion. It never removes anything; if any + source exists, an item still needs to match one of those + sources.</div>
+      </div>`;
+  $('srcgrid').querySelectorAll('button').forEach(btn => {
+    btn.onclick = () => {
+      const i = +btn.dataset.s;
+      const v = state.srcState[i] || 0;
+      state.srcState[i] = v === 1 ? -1 : (v === -1 ? 0 : 1);
+      applySources();
+    };
+  });
+  const inc = visible.filter(i => state.srcState[i] === 1).length;
+  const exc = visible.filter(i => state.srcState[i] === -1).length;
+  $('srcbtn').textContent = `Sources (${inc}/${visible.length})`;
+}
+function rebuildSourceMasks(){
+  let m = 0, x = 0;
+  state.srcState.forEach((v, i) => {
+    if (v === 1) m |= 1 << i;
+    if (v === -1) x |= 1 << i;
+  });
+  state.srcMask = m;
+  state.srcEx = x;
+  state.srcOn = state.srcState.map(v => v === 1);
+}
+function applySources(){
+  rebuildSourceMasks();
+  bumpRank();
+  state.setScore = null;
+  renderSrcUI();
+  renderList();
+  renderSlots();
+}
+
+function renderPriorityUI(){
+  $('wgrid').innerHTML = state.order.map((k, idx) => {
+    const def = PRIORITY_DEFS.find(d => d[0] === k) || [k, k];
+    const on = state.enabled[k] !== false;
+    return `<div class="prow${on ? '' : ' off'}" draggable="true" data-idx="${idx}">
+      <span class="pghandle" title="drag to reorder">&#8942;&#8942;</span>
+      <span class="prank">${idx + 1}</span>
+      <label class="pname"><input type="checkbox" data-k="${k}"${on ? ' checked' : ''}> ${def[1]}</label>
+      <button class="pbtn" data-move="${k}" data-dir="-1">&#9650;</button>
+      <button class="pbtn" data-move="${k}" data-dir="1">&#9660;</button>
+    </div>`;
+  }).join('');
+  $('wgrid').querySelectorAll('input[type=checkbox]').forEach(cb => {
+    cb.onchange = () => {
+      state.enabled[cb.dataset.k] = cb.checked;
+      refreshWeights(); bumpRank(); state.setScore = null;
+      renderPriorityUI(); renderList(); renderSlots();
+    };
+  });
+  $('wgrid').querySelectorAll('button.pbtn').forEach(b => {
+    b.onclick = () => {
+      const k = b.dataset.move, dir = +b.dataset.dir;
+      const i = state.order.indexOf(k), j = i + dir;
+      if (i < 0 || j < 0 || j >= state.order.length) return;
+      const tmp = state.order[i];
+      state.order[i] = state.order[j];
+      state.order[j] = tmp;
+      refreshWeights(); bumpRank(); state.setScore = null;
+      renderPriorityUI(); renderList(); renderSlots();
+    };
+  });
+
+  const rows = [...$('wgrid').querySelectorAll('.prow')];
+  let dragIdx = null;
+  const clearDrop = () => rows.forEach(r => r.classList.remove('drop'));
+  rows.forEach(row => {
+    row.addEventListener('dragstart', e => {
+      dragIdx = +row.dataset.idx;
+      row.classList.add('dragging');
+      e.dataTransfer.effectAllowed = 'move';
+      try { e.dataTransfer.setData('text/plain', String(dragIdx)); } catch (err) {}
+    });
+    row.addEventListener('dragend', () => {
+      dragIdx = null;
+      row.classList.remove('dragging');
+      clearDrop();
+    });
+    row.addEventListener('dragover', e => {
+      e.preventDefault();
+      e.dataTransfer.dropEffect = 'move';
+      row.classList.add('drop');
+    });
+    row.addEventListener('dragleave', () => row.classList.remove('drop'));
+    row.addEventListener('drop', e => {
+      e.preventDefault();
+      const to = +row.dataset.idx;
+      clearDrop();
+      movePriority(dragIdx, to);
+    });
+  });
+}
+
+function movePriority(from, to){
+  if (from == null || to == null || from === to) return;
+  if (from < 0 || to < 0 || from >= state.order.length || to >= state.order.length) return;
+  const k = state.order.splice(from, 1)[0];
+  state.order.splice(to, 0, k);
+  refreshWeights();
+  bumpRank();
+  state.setScore = null;
+  renderPriorityUI();
+  renderList();
+  renderSlots();
+}
+
+function renderList(){
+  scheduleSave();
+  const t = state.typeIndex;
+  const sIdx = state.schoolIndex;
+  const q = (state.query || '').trim().toLowerCase();
+  const hit = name => !q || String(name).toLowerCase().includes(q);
+
+  const PAGE = 250;
+  const listKey = [t, sIdx, state.level, q, state.srcMask, state.srcEx,
+                   [...state.excluded].sort((a, b) => a - b).join('.'),
+                   rankRev, JSON.stringify(state.filters)].join('|');
+  const keyChanged = listKey !== state.listKey;
+  if (keyChanged){
+    state.listKey = listKey;
+    state.listLimit = PAGE;
+  }
+
+  const allRanked = getRanked(t).filter(r => hit(ITEMS[r.i].n));
+  const allAbove = BY_TYPE[t]
+    .filter(i => ITEMS[i].l > state.level && usable(ITEMS[i], sIdx)
+      && !state.excluded.has(i) && sourceAllowed(ITEMS[i])
+      && passesFilters(ITEMS[i]) && hit(ITEMS[i].n))
+    .sort((a, b) => ITEMS[a].l - ITEMS[b].l || ITEMS[a].n.localeCompare(ITEMS[b].n));
+  const ranked = allRanked.slice(0, state.listLimit);
+  const above = allAbove.slice(0, state.listLimit);
+
+  const dupMap = new Map();
+  {
+    const groups = new Map();
+    for (const r of allRanked){
+      const i = r.i, c = r.c;
+      const key = ITEMS[i].t + '|' + ITEMS[i].l + '|' + STAT_KEYS.map(k => c[k] || 0).join(',');
+      if (!groups.has(key)) groups.set(key, []);
+      groups.get(key).push(i);
+    }
+    for (const g of groups.values()){
+      if (g.length < 2) continue;
+      const names = g.map(i => ITEMS[i].n);
+      for (const i of g) dupMap.set(i, names);
+    }
+  }
+  const dupBadge = i => {
+    const names = dupMap.get(i);
+    if (!names) return '';
+    const title = 'Identical stats: ' + names.slice(0, 8).join('; ') +
+      (names.length > 8 ? `; +${names.length - 8} more` : '');
+    return ` <span class="dupbadge" title="${escAttr(title)}">⚠</span>`;
+  };
+
+  if (!allRanked.length && !allAbove.length){
+    $('list').innerHTML = '<div class="empty">No items match this search.</div>';
+    $('listfoot').textContent = '';
+    return;
+  }
+
+  const cell = c => `<td>${c || ''}</td>`;
+  const pctCell = c => `<td>${c ? c + '%' : ''}</td>`;
+  let html = `<table><thead><tr>
+    <th>#</th><th>Tier</th><th>Score</th><th class="l">Item</th><th>Src</th><th>Lvl</th>
+    <th>Dmg %</th><th>Res %</th><th>Crit</th><th>Block</th><th>Pierce %</th>
+    <th>Acc %</th><th>HP</th><th>Shadow</th><th></th></tr></thead><tbody>`;
+  for (const r of ranked){
+    const it = ITEMS[r.i], c = r.c;
+    const ret = (it.r ? '<span class="ret">retired</span>' : '') + (it.seas ? '<span class="sev">event</span>' : '');
+    html += `<tr>
+      <td>${r.rank}</td><td class="tier ${r.tier}">${r.tier}</td>
+      <td>${r.score.toFixed(1)}</td>
+      <td class="l name">${it.n}${ret}${dupBadge(r.i)}</td><td class="src">${srcTags(it)}</td><td>${it.l}</td>
+      ${pctCell(c.d)}${pctCell(c.r)}${cell(c.c)}${cell(c.b)}${pctCell(c.p)}${pctCell(c.a)}${cell(c.hp)}${cell(c.sp)}
+      <td><button class="eq" data-i="${r.i}">equip</button>
+          <button class="ex" data-x="${r.i}" title="remove from search">x</button></td></tr>`;
+  }
+  if (above.length){
+    html += `<tr class="sep"><td colspan="15">Above your level (${above.length}) - not equippable at level ${state.level}</td></tr>`;
+    for (const i of above){
+      const it = ITEMS[i], c = comps(it, sIdx);
+      const ret = (it.r ? '<span class="ret">retired</span>' : '') + (it.seas ? '<span class="sev">event</span>' : '');
+      html += `<tr class="row-off">
+        <td>-</td><td class="tier">-</td><td>-</td>
+        <td class="l name">${it.n}${ret}${dupBadge(i)}</td><td class="src">${srcTags(it)}</td><td>${it.l}</td>
+        ${pctCell(c.d)}${pctCell(c.r)}${cell(c.c)}${cell(c.b)}${pctCell(c.p)}${pctCell(c.a)}${cell(c.hp)}${cell(c.sp)}
+        <td><button class="ex" data-x="${i}" title="remove from search">x</button></td></tr>`;
+    }
+  }
+  const moreRanked = allRanked.length - ranked.length;
+  const moreAbove = allAbove.length - above.length;
+  if (moreRanked > 0 || moreAbove > 0){
+    const step = Math.min(PAGE, Math.max(moreRanked, moreAbove));
+    const label = moreRanked > 0
+      ? `Show ${step} more of ${allRanked.length} (${moreRanked} left)`
+      : `Show ${step} more above-level items (${moreAbove} left)`;
+    html += `<tr class="sep"><td colspan="15"><button id="moreRows">${label}</button></td></tr>`;
+  }
+  html += '</tbody></table>';
+
+  const sc = $('list');
+  const keepTop = keyChanged ? 0 : sc.scrollTop;
+  sc.innerHTML = html;
+  sc.scrollTop = keepTop;
+
+  let lastMore = 0;
+  sc.onscroll = () => {
+    if (!document.getElementById('moreRows')) return;
+    const now = Date.now();
+    if (now - lastMore < 250) return;
+    if (sc.scrollTop + sc.clientHeight >= sc.scrollHeight - 300){
+      lastMore = now;
+      state.listLimit += 250;
+      renderList();
+    }
+  };
+
+  const rawCount = BY_TYPE[t].filter(i => ITEMS[i].l <= state.level && usable(ITEMS[i], sIdx)).length;
+  const hiddenSources = state.srcState.filter(v => v === -1).length;
+  let foot = `${allRanked.length} equippable ${TYPES[t]} for ${SCHOOLS[sIdx]} at level ${state.level}`;
+  if (allAbove.length) foot += ` - ${allAbove.length} above level shown greyed`;
+  if (ranked.length < allRanked.length) foot += ` - showing ${ranked.length}`;
+  if (ranked.length < rawCount){
+    const why = [];
+    if (state.excluded.size) why.push(`${state.excluded.size} excluded`);
+    if (hiddenSources) why.push(`${hiddenSources} source${hiddenSources === 1 ? '' : 's'} hidden`);
+    if (q) why.push(`search "${state.query.trim()}"`);
+    foot += ` - ${why.join(', ')}`;
+  }
+  $('listfoot').textContent = foot;
+
+  const moreBtn = $('moreRows');
+  if (moreBtn) moreBtn.onclick = () => { state.listLimit += 250; renderList(); };
+  $('list').querySelectorAll('button.eq').forEach(b=>{
+    b.onclick = ()=>{
+      state.build[t] = +b.dataset.i;
+      state.setScore = null;
+      state.buildRange = null;
+      state.slotRanges = null;
+      renderSlots(); renderTotals();
+    };
+  });
+  $('list').querySelectorAll('button.ex').forEach(b=>{
+    b.onclick = ()=>{
+      const idx = +b.dataset.x;
+      const hadResult = state.setScore != null;
+      state.excluded.add(idx);
+      let removed = false;
+      for (const t in state.build){
+        if (state.build[t] === idx){
+          delete state.build[t];
+          delete state.locked[t];
+          delete state.gemAssign[t];
+          delete state.pinAssign[t];
+          removed = true;
+        }
+      }
+      if (removed){
+        state.buildRange = null;
+        state.slotRanges = null;
+      }
+      bumpRank();
+      state.setScore = null;
+      renderList(); renderSlots(); renderTotals();
+      if (hadResult) bestInSlot();
+    };
+  });
+  if (ranked.length < rawCount){
+    const btn = document.createElement('button');
+    btn.className = 'eq';
+    btn.textContent = 'clear filters';
+    btn.onclick = ()=>{
+      state.excluded.clear();
+      state.srcOn = SOURCES.map(() => true);
+      state.query = '';
+      const qEl = $('q'); if (qEl) qEl.value = '';
+      applySources();
+    };
+    $('listfoot').appendChild(document.createTextNode('  '));
+    $('listfoot').appendChild(btn);
+  }
+}
+
+function itemUrl(it){
+  if (it && it.tid) return 'https://wizard404.com/gear/' + it.tid;
+  return 'https://wizard404.com/gear';
+}
+function socketIcon(shape){
+  const key = {Circle:'socket_circle', Square:'socket_square', Triangle:'socket_triangle', Tear:'socket_tear'}[shape];
+  const src = DATA.charAssets?.icons?.[key];
+  return src ? `<img class="socketicon" src="${src}" alt="">` : '';
+}
+
+function renderSlots(){
+  scheduleSave();
+  let html = '';
+  for (let t = 0; t < TYPES.length; t++){
+    const idx = state.build[t];
+    const it = idx != null ? ITEMS[idx] : null;
+    const val = it
+      ? `<a class="itemlink" href="${itemUrl(it)}" target="_blank" rel="noopener" title="Open this item on Wizard404">${it.n}</a>`
+      : '<span class="muted">not set</span>';
+    let sockHtml = '';
+    if (it && state.useGems && state.showGems){
+      const socks = it.so || [];
+      for (let k = 0; k < socks.length; k++){
+        const assigned = (state.gemAssign[t] || [])[k];
+        const auto = ((!assigned || assigned === 'auto') && state.autoGems)
+          ? bestGem(socks[k], state.schoolIndex) : null;
+        const cur = assigned === 'none' ? 'none'
+          : (assigned && assigned !== 'auto' ? assigned : (auto ? auto.id : 'auto'));
+        const opts = state.gems.filter(g => g.shape === socks[k]
+          && (!g.level || g.level <= state.level)
+          && !(state.filters.auctionable && g.na)
+          && (g.src == null || sourceAllowedBits(g.src)));
+        const gemTypes = [...new Set(opts.map(g => GEM_LABEL[g.stat] || g.stat))].sort();
+        const pickedType = (state.gemType[t] || [])[k] || '';
+        const pickedSchool = (state.gemSchool[t] || [])[k] || 'Any';
+        const gemSchools = ['Any', ...new Set(opts.map(g => g.school).filter(s => s && s !== 'Any'))].sort((a,b) => a === 'Any' ? -1 : b === 'Any' ? 1 : a.localeCompare(b));
+        const gemOptions = opts.map(g => {
+          const type = GEM_LABEL[g.stat] || g.stat;
+          return `<option data-type="${escAttr(type)}" data-school="${escAttr(g.school || 'Any')}" value="${g.id}"${cur === g.id ? ' selected' : ''}${pickedType && pickedType !== type ? ' hidden' : ''}${pickedSchool !== 'Any' && g.school !== 'Any' && g.school !== pickedSchool ? ' hidden' : ''}>${g.name} (${gemValueText(g)} ${type}) [${g.school}]</option>`;
+        }).join('');
+        sockHtml += `<div class="gemrow-slot">
+          <span class="shapetag">${socketIcon(socks[k])}${socks[k]}</span>
+          <label class="socketfield"><span>Gem type</span>
+            <select data-gemtype="${t}:${k}" class="gemtype">
+              <option value="">All types</option>
+              ${gemTypes.map(type => `<option value="${escAttr(type)}"${pickedType === type ? ' selected' : ''}>${type}</option>`).join('')}
+            </select>
+          </label>
+          <label class="socketfield"><span>School</span>
+            <select data-gemschool="${t}:${k}" class="gemschool">
+              ${gemSchools.map(school => `<option value="${escAttr(school)}"${pickedSchool === school ? ' selected' : ''}>${school === 'Any' ? 'Any school' : school}</option>`).join('')}
+            </select>
+          </label>
+          <label class="socketfield"><span>Gem</span>
+            <select data-gemselect="${t}:${k}">
+              <option value="auto"${cur === 'auto' ? ' selected' : ''}>Auto - best available</option>
+              <option value="none"${cur === 'none' ? ' selected' : ''}>Empty socket</option>
+              ${gemOptions}
+            </select>
+          </label>
+          <button class="ex" data-gemclear="${t}:${k}" title="clear gem">x</button></div>`;
+      }
+    }
+    let pinHtml = '';
+    if (it && state.usePins && state.showPins){
+      const psocks = it.pi || [];
+      for (let k = 0; k < psocks.length; k++){
+        const assigned = (state.pinAssign[t] || [])[k];
+        const auto = (!assigned && state.autoPins) ? bestPin(psocks[k], state.schoolIndex) : null;
+        const cur = assigned || (auto ? auto.id : '');
+        const opts = state.pins.filter(p => pinMatches(p, psocks[k], state.schoolIndex));
+        const pinTypes = [...new Set(opts.map(p => p.effect || p.shape || 'Other'))].sort();
+        const pickedType = (state.pinType[t] || [])[k] || '';
+        const pickedSchool = (state.pinSchool[t] || [])[k] || 'Any';
+        const pinSchools = ['Any', ...new Set(opts.map(p => p.school || p.req_school || 'Any').filter(Boolean))].sort((a,b) => a === 'Any' ? -1 : b === 'Any' ? 1 : a.localeCompare(b));
+        const pinOptions = opts.map(p => {
+          const owner = p.owner || p.school;
+          const base = p.name.replace(new RegExp(`, ${owner}\)$`), ')');
+          const req = p.req_mode === 'exclude' ? `Not ${p.req_school}`
+            : (p.req_mode === 'only' ? `${p.req_school} only` : 'Any school');
+          const type = p.effect || p.shape || 'Other';
+          return `<option data-type="${escAttr(type)}" value="${p.id}"${cur === p.id ? ' selected' : ''}${pickedType && pickedType !== type ? ' hidden' : ''}>${base} â€” ${p.school || 'Any'} ${type} [${req}]</option>`;
+        }).join('');
+        pinHtml += `<div class="gemrow-slot pinrow">
+          <span class="shapetag">${socketIcon(psocks[k])}${psocks[k]}</span>
+          <label class="socketfield"><span>Pin type</span>
+            <select data-pintype="${t}:${k}" class="pintype">
+              <option value="">All types</option>
+              ${pinTypes.map(type => `<option value="${escAttr(type)}"${pickedType === type ? ' selected' : ''}>${type}</option>`).join('')}
+            </select>
+          </label>
+          <label class="socketfield"><span>School</span>
+            <select data-pinschool="${t}:${k}" class="pinschool">
+              ${pinSchools.map(school => `<option value="${escAttr(school)}"${pickedSchool === school ? ' selected' : ''}>${school === 'Any' ? 'Any school' : school}</option>`).join('')}
+            </select>
+          </label>
+          <label class="socketfield"><span>Pin</span>
+            <select data-pinselect="${t}:${k}">
+              <option value="">Empty socket</option>
+              ${pinOptions}
+            </select>
+          </label>
+          <button class="ex" data-pinclear="${t}:${k}" title="clear pin">x</button></div>`;
+      }
+    }
+    let ctlHtml = '';
+    if (it){
+      const shapeText = arr => {
+        const c = {};
+        for (const s of arr) c[s] = (c[s] || 0) + 1;
+        return Object.entries(c).map(([s, n]) => `${n} ${s}`).join(' + ');
+      };
+      const gs = it.so || [], ps = it.pi || [];
+      if (gs.length){
+        if (!state.useGems) ctlHtml += `<div class="sockctl">${shapeText(gs)} gem socket${gs.length > 1 ? 's' : ''} - gems off <button class="mini" data-enable-gems>enable</button></div>`;
+        else if (!state.showGems) ctlHtml += `<div class="sockctl">${shapeText(gs)} gem socket${gs.length > 1 ? 's' : ''} <button class="mini" data-show-gems>show</button></div>`;
+        else ctlHtml += `<div class="sockctl"><button class="mini" data-hide-gems>hide gems</button><button class="mini" data-disable-gems>disable gems</button></div>`;
+      }
+      if (ps.length){
+        if (!state.usePins) ctlHtml += `<div class="sockctl">${shapeText(ps)} pin socket${ps.length > 1 ? 's' : ''} - pins off <button class="mini" data-enable-pins>enable</button></div>`;
+        else if (!state.showPins) ctlHtml += `<div class="sockctl">${shapeText(ps)} pin socket${ps.length > 1 ? 's' : ''} <button class="mini" data-show-pins>show</button></div>`;
+        else ctlHtml += `<div class="sockctl"><button class="mini" data-hide-pins>hide pins</button><button class="mini" data-disable-pins>disable pins</button></div>`;
+      }
+    }
+    html += `<div class="slot">
+      <div class="slothead"><b>${TYPES[t]}</b>
+        <div class="slotval">${val}</div>
+        <label class="lock"><input type="checkbox" data-lock="${t}"${state.locked[t] ? ' checked' : ''}> lock</label>
+        <button class="ex" data-clear="${t}" title="clear slot"${it ? '' : ' style="visibility:hidden"'}>x</button></div>
+      ${sockHtml ? `<div class="gemrows">${sockHtml}</div>` : ''}
+      ${pinHtml ? `<div class="pinrows">${pinHtml}</div>` : ''}
+      ${ctlHtml}</div>`;
+  }
+  $('slots').innerHTML = html;
+  $('slots').querySelectorAll('button[data-clear]').forEach(b=>{
+    b.onclick = ()=>{
+      delete state.build[+b.dataset.clear];
+      state.setScore = null;
+      state.buildRange = null;
+      state.slotRanges = null;
+      renderSlots(); renderTotals();
+    };
+  });
+  $('slots').querySelectorAll('button[data-gemclear]').forEach(b=>{
+    b.onclick = ()=>{
+      const [t, k] = b.dataset.gemclear.split(':').map(Number);
+      state.gemAssign[t] = state.gemAssign[t] || [];
+      state.gemAssign[t][k] = 'none';
+      renderSlots(); renderTotals();
+    };
+  });
+  const bindSock = (sel, fn) => $('slots').querySelectorAll(sel).forEach(b => { b.onclick = fn; });
+  bindSock('button[data-enable-gems]', () => {
+    state.useGems = true; state.showGems = true; $('useGems').checked = true;
+    resetGemCache(); renderSlots(); renderTotals();
+  });
+  bindSock('button[data-show-gems]', () => { state.showGems = true; renderSlots(); renderTotals(); });
+  bindSock('button[data-hide-gems]', () => { state.showGems = false; renderSlots(); renderTotals(); });
+  bindSock('button[data-disable-gems]', () => {
+    state.useGems = false; state.showGems = false; $('useGems').checked = false;
+    resetGemCache(); renderSlots(); renderTotals();
+  });
+  bindSock('button[data-enable-pins]', () => {
+    state.usePins = true; state.showPins = true; $('usePins').checked = true;
+    resetGemCache(); renderSlots(); renderTotals();
+  });
+  bindSock('button[data-show-pins]', () => { state.showPins = true; renderSlots(); renderTotals(); });
+  bindSock('button[data-hide-pins]', () => { state.showPins = false; renderSlots(); renderTotals(); });
+  bindSock('button[data-disable-pins]', () => {
+    state.usePins = false; state.showPins = false; $('usePins').checked = false;
+    resetGemCache(); renderSlots(); renderTotals();
+  });
+  $('slots').querySelectorAll('button[data-pinclear]').forEach(b=>{
+    b.onclick = ()=>{
+      const [t, k] = b.dataset.pinclear.split(':').map(Number);
+      state.pinAssign[t] = state.pinAssign[t] || [];
+      state.pinAssign[t][k] = null;
+      renderSlots(); renderTotals();
+    };
+  });
+  const filterSocketOptions = (row, targetSel, typeKey, schoolKey) => {
+    const typeSel = row.querySelector(`select[data-${typeKey === 'gemType' ? 'gemtype' : 'pintype'}]`);
+    const schoolSel = row.querySelector(`select[data-${schoolKey === 'gemSchool' ? 'gemschool' : 'pinschool'}]`);
+    const [t, k] = String(typeSel?.dataset[typeKey === 'gemType' ? 'gemtype' : 'pintype'] || '').split(':').map(Number);
+    if (!Number.isFinite(t) || !Number.isFinite(k)) return;
+    state[typeKey] = state[typeKey] || {};
+    state[schoolKey] = state[schoolKey] || {};
+    state[typeKey][t] = state[typeKey][t] || [];
+    state[schoolKey][t] = state[schoolKey][t] || [];
+    state[typeKey][t][k] = typeSel.value;
+    state[schoolKey][t][k] = schoolSel.value || 'Any';
+    const type = typeSel.value;
+    const school = schoolSel.value || 'Any';
+    targetSel.querySelectorAll('option[data-type]').forEach(o => {
+      const typeOk = !type || o.dataset.type === type;
+      const schoolOk = school === 'Any' || o.dataset.school === school || o.dataset.school === 'Any';
+      o.hidden = !(typeOk && schoolOk);
+    });
+    if (targetSel.selectedOptions[0] && targetSel.selectedOptions[0].hidden) targetSel.value = '';
+    scheduleSave();
+  };
+  $('slots').querySelectorAll('select[data-gemtype], select[data-gemschool]').forEach(sel=>{
+    sel.onchange = () => {
+      const row = sel.closest('.gemrow-slot');
+      filterSocketOptions(row, row.querySelector('select[data-gemselect]'), 'gemType', 'gemSchool');
+    };
+  });
+  $('slots').querySelectorAll('select[data-pintype], select[data-pinschool]').forEach(sel=>{
+    sel.onchange = () => {
+      const row = sel.closest('.gemrow-slot');
+      filterSocketOptions(row, row.querySelector('select[data-pinselect]'), 'pinType', 'pinSchool');
+    };
+  });
+  $('slots').querySelectorAll('select[data-gemselect]').forEach(sel=>{
+    sel.onchange = ()=>{
+      const [t, k] = sel.dataset.gemselect.split(':').map(Number);
+      state.gemAssign[t] = state.gemAssign[t] || [];
+      state.gemAssign[t][k] = sel.value || null;
+      state.setScore = null;
+      scheduleSave();
+      renderTotals();
+    };
+  });
+  $('slots').querySelectorAll('select[data-pinselect]').forEach(sel=>{
+    sel.onchange = ()=>{
+      const [t, k] = sel.dataset.pinselect.split(':').map(Number);
+      state.pinAssign[t] = state.pinAssign[t] || [];
+      state.pinAssign[t][k] = sel.value || null;
+      state.setScore = null;
+      scheduleSave();
+      renderTotals();
+    };
+  });
+  $('slots').querySelectorAll('input[data-lock]').forEach(cb=>{
+    cb.onchange = ()=>{
+      state.locked[+cb.dataset.lock] = cb.checked;
+      state.setScore = null;
+    };
+  });
+  renderDeep();
+}
+
+function renderDeep(){
+  const el = $('deepbody');
+  if (!el) return;
+  if (!state.build || !Object.keys(state.build).length){
+    el.innerHTML = '<div class="hint">Equip a build to see replacement levels.</div>';
+    return;
+  }
+  if (!state.slotRanges){
+    el.innerHTML = '<div class="hint">Run Best in slot to compute when each piece is replaced.</div>';
+    return;
+  }
+  let html = '<table><thead><tr><th class="l">Slot</th><th class="l">Item</th><th>Lvl</th><th>Better at</th></tr></thead><tbody>';
+  for (let t = 0; t < TYPES.length; t++){
+    const idx = state.build[t];
+    if (idx == null) continue;
+    const it = ITEMS[idx];
+    const rep = state.slotRanges[t];
+    html += `<tr><td class="l">${TYPES[t]}</td><td class="l name">${it.n}</td><td>${it.l}</td>` +
+      `<td>${rep == null ? 'none in data' : 'level ' + rep}</td></tr>`;
+  }
+  html += '</tbody></table>';
+  el.innerHTML = html;
+}
+
+function totalsFor(build){
+  const nS = SCHOOLS.length;
+  const rows = {d:Array(nS).fill(0), f:Array(nS).fill(0), r:Array(nS).fill(0),
+                acc:Array(nS).fill(0), c:Array(nS).fill(0), b:Array(nS).fill(0),
+                p:Array(nS).fill(0), pc:Array(nS).fill(0), fr:Array(nS).fill(0)};
+  const scal = {hp:0, mn:0, pp:0, sp:0, am:0, ho:0, hi:0, st:0, ds:0, mc:0, sb:0, en:0};
+  let count = 0;
+  for (const t in build){
+    const it = ITEMS[build[t]];
+    if (!it) continue;
+    count++;
+    for (let s=0;s<nS;s++){
+      const a = it.sch[SCHOOLS[s]] || ZERO;
+      rows.d[s]+=dsum(a[0], it.gd); rows.f[s]+=a[1];
+      rows.c[s]+=dsum(a[2], it.gc); rows.b[s]+=dsum(a[3], it.gcb, it.acb);
+      rows.p[s]+=dsum(a[4], it.gpa, it.pa); rows.r[s]+=dsum(a[5], it.gr);
+      rows.acc[s]+=dsum(a[6], it.ga);
+      if (SCHOOLS[s] !== 'Shadow') rows.pc[s]+=dsum(a[7], it.gpc, it.pc);
+    }
+    scal.hp+=it.hp; scal.mn+=it.mn; scal.pp+=it.pp; scal.sp+=it.sp;
+    scal.am+=it.am; scal.ho+=it.ho; scal.hi+=it.hi; scal.st+=it.st; scal.ds+=it.ds;
+    scal.mc+=it.mc; scal.sb+=it.sb;
+
+    if (state.useGems){
+      for (const g of chosenGems(it, state.schoolIndex, state.gemAssign[t])){
+        applyGem(g, state.schoolIndex, rows, scal);
+      }
+    }
+    if (state.usePins){
+      for (const p of chosenPins(it, state.schoolIndex, state.pinAssign[t])){
+        applyPin(p, state.schoolIndex, rows, scal);
+      }
+    }
+  }
+  applyMountStats(rows, scal);
+  if (activeMount()) count++;
+  if (state.level >= 110){
+    const tbl = (BASE_CFG.pip_conversion || {})[SCHOOLS[state.schoolIndex]] || {};
+    if (Object.keys(tbl).length) rows.pc[state.schoolIndex] += interp(tbl, state.level);
+  }
+  const s = state.schoolIndex;
+  const comp = {d:rows.d[s], f:rows.f[s], r:rows.r[s], a:rows.acc[s], c:rows.c[s],
+                b:rows.b[s], p:rows.p[s], pc:rows.pc[s], fr:rows.fr[s],
+                hp:scal.hp+state.base.hp, pp:scal.pp+state.base.pp,
+                sp:scal.sp + state.base.sp, st:scal.st, ho:scal.ho, hi:scal.hi,
+                am:scal.am + state.base.am, mn:scal.mn + state.base.mn,
+                en:state.base.en, deck:scal.ds + 3*scal.mc + scal.sb};
+  const setComp = setBonusComp(build);
+  for (const k in setComp) comp[k] = (comp[k] || 0) + setComp[k];
+  return {rows, scal, count, comp};
+}
+
+
+// ---------- Mount bonuses ----------
+
+function mountBaseName(name){
+  return String(name || '').replace(/\s*\((?:\d+\s*-?\s*day|perm(?:anent)?)\)\s*$/i, '').trim();
+}
+function mountChoiceKey(m){
+  const statKey = Object.keys(m.stats || {}).sort().map(k => `${k}:${m.stats[k]}`).join(',');
+  const setName = m.set ? (mountSetName(m) || ('#' + m.set)) : '';
+  return `${mountBaseName(m.n).toLowerCase()}|${statKey}|${setName}`;
+}
+function mountChoices(){
+  const seen = new Set();
+  const out = [];
+  for (const m of (DATA.mounts || [])){
+    const key = mountChoiceKey(m);
+    if (seen.has(key)) continue;
+    seen.add(key);
+    out.push(Object.assign({}, m, { n: mountBaseName(m.n) }));
+  }
+  return out;
+}
+
+const MOUNT_PCT_STATS = new Set(['Damage','ReduceDamage','ArmorPiercing','Accuracy','Healing']);
+function mountStatOne(key, value){
+  const name = key.replace(/^CanonicalAll/, 'All ').replace(/^Canonical/, '');
+  const pretty = name.replace(/([a-z])([A-Z])/g, '$1 $2');
+  const pct = [...MOUNT_PCT_STATS].some(t => pretty.includes(t)) ? '%' : '';
+  return `+${value}${pct} ${pretty}`;
+}
+function mountStatsText(m){
+  return Object.entries(m.stats || {})
+    .filter(([k, v]) => k !== 'SpeedBuff' && Number(v))
+    .map(([k, v]) => mountStatOne(k, v)).join(' · ');
+}
+
+function mountSetName(m){
+  if (!m || !m.set) return '';
+  const name = (DATA.sets || {})[m.set]?.name;
+  if (name && name.trim().toLowerCase() !== 'display name') return name;
+  return `${mountBaseName(m.n)} Set`;
+}
+function mountOptionLabel(m){
+  const bits = [m.n];
+  const stats = mountStatsText(m);
+  if (stats) bits.push(stats);
+  if (m.set){
+    bits.push(`Set: ${mountSetName(m) || ('#' + m.set)}`);
+  }
+  return bits.join(' — ');
+}
+function mountById(id){
+  return (DATA.mounts || []).find(m => Number(m.id) === Number(id)) || null;
+}
+function activeMount(){
+  if (!state.mountEnabled || !state.useMounts) return null;
+  return mountById(state.mount);
+}
+function applyMountStats(rows, scal){
+  const m = activeMount();
+  if (!m) return;
+  const stats = m.stats || {};
+  const allRows = {
+    CanonicalAllDamage:'d', CanonicalAllReduceDamage:'r', CanonicalAllCriticalHit:'c',
+    CanonicalAllBlock:'b', CanonicalAllArmorPiercing:'p', CanonicalAllAccuracy:'acc',
+    CanonicalAllPipConversion:'pc', CanonicalAllFlatDamage:'f',
+    CanonicalAllFlatReduceDamage:'fr'
+  };
+  const scalarMap = {
+    CanonicalMaxHealth:'hp', CanonicalPowerPip:'pp', CanonicalMaxMana:'mn',
+    CanonicalMaxEnergy:'en', CanonicalShadowPipRating:'sp', CanonicalAllArchmastery:'am',
+    CanonicalStunResistance:'st', CanonicalIncHealing:'hi', CanonicalOutHealing:'ho', CanonicalLifeHealing:'hi'
+  };
+  for (const key in stats){
+    const value = Number(stats[key]) || 0;
+    if (!value) continue;
+    if (allRows[key]){
+      const k = allRows[key];
+      for (let i=0;i<SCHOOLS.length;i++){
+        if (k === 'pc' && SCHOOLS[i] === 'Shadow') continue;
+        rows[k][i] += value;
+      }
+      continue;
+    }
+    if (scalarMap[key]){ scal[scalarMap[key]] = (scal[scalarMap[key]] || 0) + value; continue; }
+    const per = key.match(/^Canonical(Fire|Ice|Storm|Myth|Life|Death|Balance)(Damage|ReduceDamage|CriticalHit|Block|ArmorPiercing|Accuracy|PipConversion|FlatDamage|FlatReduceDamage)$/);
+    if (per){
+      const k = {Damage:'d',ReduceDamage:'r',CriticalHit:'c',Block:'b',ArmorPiercing:'p',Accuracy:'acc',PipConversion:'pc',FlatDamage:'f',FlatReduceDamage:'fr'}[per[2]];
+      const i = SCHOOLS.indexOf(per[1]);
+      if (i >= 0) rows[k][i] += value;
+    }
+  }
+}
+function mountScalarComp(){
+  const m = activeMount();
+  if (!m) return {};
+  const c = setStatComp(m.stats, state.schoolIndex);
+  const out = {};
+  for (const k in c) if (c[k]) out[k] = c[k];
+  return out;
+}
+// ---------- Pet bonuses and character sheet ----------
+const PET_ROW_KEYS = {d:'d', f:'f', c:'c', b:'b', p:'p', r:'r', a:'acc', pc:'pc', fr:'fr'};
+function petTotals(){
+  const nS = SCHOOLS.length;
+  const rows = {d:Array(nS).fill(0), f:Array(nS).fill(0), r:Array(nS).fill(0),
+                acc:Array(nS).fill(0), c:Array(nS).fill(0), b:Array(nS).fill(0),
+                p:Array(nS).fill(0), pc:Array(nS).fill(0), fr:Array(nS).fill(0)};
+  const scal = {hp:0,mn:0,pp:0,sp:0,am:0,ho:0,hi:0,st:0,en:0};
+  if (!state.pet || !state.pet.enabled) return {rows, scal, active:false};
+  for (const tal of (state.pet.bonuses || [])){
+    const v = Number(tal.value) || 0;
+    if (!v) continue;
+    const stat = tal.stat, school = tal.school || 'Any';
+    const rowKey = PET_ROW_KEYS[stat];
+    if (rowKey){
+      if (school === 'Any'){
+        for (let i=0;i<nS;i++){
+          if (rowKey === 'pc' && SCHOOLS[i] === 'Shadow') continue;
+          rows[rowKey][i] += v;
+        }
+      } else {
+        const i = SCHOOLS.indexOf(school);
+        if (i >= 0) rows[rowKey][i] += v;
+      }
+    } else if (stat in scal){
+      scal[stat] += v;
+    }
+  }
+  return {rows, scal, active:true};
+}
+function displayTotals(build){
+  const t = totalsFor(build);
+  const p = petTotals();
+  t.pet = p;
+  if (!p.active) return t;
+  for (const k in p.rows){
+    for (let i=0;i<SCHOOLS.length;i++) t.rows[k][i] = (t.rows[k][i] || 0) + p.rows[k][i];
+  }
+  for (const k in p.scal) t.scal[k] = (t.scal[k] || 0) + p.scal[k];
+  const s = state.schoolIndex;
+  t.comp.d += p.rows.d[s]; t.comp.f += p.rows.f[s]; t.comp.r += p.rows.r[s];
+  t.comp.a += p.rows.acc[s]; t.comp.c += p.rows.c[s]; t.comp.b += p.rows.b[s];
+  t.comp.p += p.rows.p[s]; t.comp.pc += p.rows.pc[s]; t.comp.fr += p.rows.fr[s];
+  t.comp.hp += p.scal.hp; t.comp.mn += p.scal.mn; t.comp.pp += p.scal.pp;
+  t.comp.sp += p.scal.sp; t.comp.am += p.scal.am; t.comp.ho += p.scal.ho;
+  t.comp.hi += p.scal.hi; t.comp.st += p.scal.st; t.comp.en += p.scal.en;
+  return t;
+}
+function petSummary(){
+  if (!state.pet || !state.pet.enabled) return '';
+  const n = (state.pet.bonuses || []).filter(t => Number(t.value)).length;
+  const w = (state.pet.talentIds || []).filter(Boolean).length;
+  return `${w} W404 talent${w === 1 ? '' : 's'} · ${n} final bonus${n === 1 ? '' : 'es'}`;
+}
+function petStatOptions(selected){
+  return GEM_STATS.map(([k,label]) => `<option value="${k}"${k===selected?' selected':''}>${escAttr(label)}</option>`).join('');
+}
+function petSchoolOptions(selected){
+  return ['Any', ...SCHOOLS.slice(0,7)].map(s => `<option value="${s}"${s===selected?' selected':''}>${s === 'Any' ? 'All schools' : s}</option>`).join('');
+}
+const PET_ATTRS = [
+  ['str', 'Strength'], ['int', 'Intellect'], ['agi', 'Agility'],
+  ['wil', 'Will'], ['pow', 'Power'],
+];
+function petTalentById(id){
+  return (DATA.petTalents || []).find(t => Number(t.id) === Number(id)) || null;
+}
+function selectedPet(){
+  const name = (state.pet?.species || '').toLowerCase();
+  if (!name) return null;
+  return (DATA.pets || []).find(p => String(p.n || '').toLowerCase() === name) || null;
+}
+const HATCHED_PET_CAPS = {str:255, int:250, agi:260, wil:260, pow:250};
+function petAttrCaps(){
+  return Object.assign({}, HATCHED_PET_CAPS);
+}
+function petTalentChoices(){
+  const all = (DATA.petTalents || []).filter(t => !/\(Locked\)/i.test(t.n || ''));
+  const pet = selectedPet();
+  if (!pet || !pet.talents?.length) return all;
+  const pool = new Set(pet.talents.map(t => String(t.n || '').toLowerCase()).filter(Boolean));
+  // Keep every selectable talent, but put the selected pet's pool first.
+  return all.slice().sort((a, b) => {
+    const ap = pool.has(String(a.n || '').toLowerCase()) ? 0 : 1;
+    const bp = pool.has(String(b.n || '').toLowerCase()) ? 0 : 1;
+    return ap - bp || String(a.n || '').localeCompare(String(b.n || ''));
+  });
+}
+function petAttributeTotals(){
+  const out = Object.assign({}, state.pet.attributes || {});
+  for (const id of state.pet.talentIds || []){
+    const t = petTalentById(id);
+    for (const st of (t?.stats || [])){
+      const key = {Strength:'str', Intellect:'int', Agility:'agi', Will:'wil', Power:'pow'}[st.stat_name];
+      if (key) out[key] = (out[key] || 0) + (Number(st.value) || 0);
+    }
+  }
+  return out;
+}
+function petAttributeBonuses(){
+  const out = {str:0, int:0, agi:0, wil:0, pow:0};
+  for (const id of state.pet.talentIds || []){
+    const t = petTalentById(id);
+    for (const st of (t?.stats || [])){
+      const key = {Strength:'str', Intellect:'int', Agility:'agi', Will:'wil', Power:'pow'}[st.stat_name];
+      if (key) out[key] += Number(st.value) || 0;
+    }
+  }
+  return out;
+}
+function petTalentInfo(t){
+  if (!t) return '';
+  const stats = (t.stats || []).map(s => `+${s.value} ${s.stat_name}`).join(' · ');
+  const effects = (t.effects || []).map(e => e.effect_name).filter(Boolean).join(' · ');
+  const power = t.power?.power_description || '';
+  return [stats, effects, power].filter(Boolean).join(' · ');
+}
+
+function petJewelById(id){
+  return (DATA.petJewels || []).find(j => Number(j.id) === Number(id)) || null;
+}
+function petJewelsFor(type, school){
+  return (DATA.petJewels || []).filter(j => {
+    if (type && j.type !== type) return false;
+    if (school && school !== 'Any' && j.school !== 'Any' && j.school !== school) return false;
+    return true;
+  });
+}
+function petJewelScore(j){
+  const map = {Damage:'d', Critical:'c', Resist:'r', Accuracy:'a', 'Armor Piercing':'p', Block:'b', 'Pet Stats':'hp', Healing:'hi', 'Stun Resist':'st'};
+  const k = map[j.type];
+  if (k && state.weights[k]) return state.weights[k];
+  return 0;
+}
+function bestPetJewel(){
+  if (!state.pet.enabled || !state.autoGems) return null;
+  const opts = petJewelsFor(state.pet.jewelType || '', state.pet.jewelSchool || 'Any');
+  return opts.slice().sort((a,b) => petJewelScore(b) - petJewelScore(a))[0] || null;
+}
+function petJewelResolved(){
+  if (!state.pet.enabled) return null;
+  if (!state.pet.jewelId || state.pet.jewelId === 'none') return null;
+  if (state.pet.jewelId === 'auto') return bestPetJewel();
+  return petJewelById(state.pet.jewelId);
+}
+function renderPetJewelUI(){
+  if (!$('petjewelrow')) return;
+  const all = DATA.petJewels || [];
+  if (!all.length){
+    $('petjewelrow').innerHTML = '<div class="hint">No pet jewels loaded.</div>';
+    return;
+  }
+  const types = [...new Set(all.map(j => j.type).filter(Boolean))].sort();
+  const schools = ['Any', ...new Set(all.map(j => j.school).filter(s => s && s !== 'Any'))].sort((a,b) => a === 'Any' ? -1 : b === 'Any' ? 1 : a.localeCompare(b));
+  const pickedType = state.pet.jewelType || '';
+  const pickedSchool = state.pet.jewelSchool || 'Any';
+  const jewels = petJewelsFor(pickedType, pickedSchool);
+  let selected = state.pet.jewelId || 'none';
+  if ((!state.pet.enabled || !state.autoGems) && selected === 'auto') selected = 'none';
+  const selectedJewel = selected === 'auto' ? petJewelResolved() : (selected === 'none' ? null : petJewelById(selected));
+  const selectedType = selected === 'auto' ? 'auto' : (selected === 'none' ? 'none' : selected);
+  const options = jewels.map(j => `<option value="${j.id}"${selectedType === String(j.id) ? ' selected' : ''}>${escAttr(j.n)} — ${escAttr(j.type)} [${escAttr(j.school)}]</option>`).join('');
+  $('petjewelrow').innerHTML = `
+    <label class="socketfield"><span>Type</span>
+      <select data-petjeweltype>${['', ...types].map(t => `<option value="${escAttr(t)}"${pickedType === t ? ' selected' : ''}>${t || 'All types'}</option>`).join('')}</select>
+    </label>
+    <label class="socketfield"><span>School</span>
+      <select data-petjewelschool>${schools.map(sc => `<option value="${escAttr(sc)}"${pickedSchool === sc ? ' selected' : ''}>${sc === 'Any' ? 'Any school' : sc}</option>`).join('')}</select>
+    </label>
+    <label class="socketfield"><span>Star jewel</span>
+      <select data-petjewelselect>
+        <option value="none"${selectedType === 'none' ? ' selected' : ''}>Empty socket</option>
+        <option value="auto"${selectedType === 'auto' ? ' selected' : ''}>Auto - best compatible</option>
+        ${options}
+      </select>
+    </label>`;
+  $('petjewelrow').onchange = e => {
+    if (e.target.matches('[data-petjeweltype]')) state.pet.jewelType = e.target.value;
+    if (e.target.matches('[data-petjewelschool]')) state.pet.jewelSchool = e.target.value || 'Any';
+    if (e.target.matches('[data-petjewelselect]')) state.pet.jewelId = e.target.value;
+    renderPetUI(); renderTotals(); scheduleSave();
+  };
+}
+function renderPetUI(){
+  if (!$('pettalents')) return;
+  let ids = (state.pet.talentIds || []).slice(0, 5);
+  while (ids.length < 5) ids.push(0);
+  const validTalentIds = new Set(petTalentChoices().map(t => Number(t.id)));
+  state.pet.talentIds = ids.map(id => (!id || validTalentIds.has(Number(id))) ? id : 0);
+  $('petEnabled').checked = !!state.pet.enabled;
+  if ($('petbody')) $('petbody').hidden = !!state.pet.collapsed;
+  if ($('petToggle')){ $('petToggle').textContent = state.pet.collapsed ? '▸' : '▾'; $('petToggle').setAttribute('aria-expanded', String(!state.pet.collapsed)); }
+  if ($('petSpecies')) $('petSpecies').value = state.pet.species || state.pet.name || '';
+  if (!state.pet.species && state.pet.name) state.pet.species = state.pet.name;
+  if ($('petNameList')) $('petNameList').innerHTML = (DATA.petNames || []).map(p => `<option value="${escAttr(p.n)}" label="${escAttr(p.school || 'Pet')}"></option>`).join('');
+  const phi = $('petheadicon'); if (phi) phi.src = DATA.charAssets?.icons?.pet || '';
+  $('petsummary').textContent = petSummary();
+
+  const attrs = state.pet.attributes || {};
+  const caps = petAttrCaps();
+  $('petattrs').innerHTML = PET_ATTRS.map(([k,label]) => {
+    const cap = caps[k] || 250;
+    const value = Math.min(cap, Math.max(0, Number(attrs[k]) || 0));
+    attrs[k] = value;
+    state.pet.attributes[k] = value;
+    return `<label><span class="attrname">${label}</span>
+      <span class="attrControls"><input type="number" min="0" max="${cap}" data-pattr="${k}" value="${value}">
+      <input type="range" min="0" max="${cap}" step="1" data-pattr-range="${k}" value="${value}"></span>
+      <small>Hatched max ${cap}</small></label>`;
+  }).join('');
+  const totals = petAttributeTotals();
+  const bonuses = petAttributeBonuses();
+  $('petattrsummary').textContent = 'Hatched caps with talent bonuses: ' + PET_ATTRS.map(([k,label]) => {
+    const base = Math.round(Number(attrs[k]) || 0);
+    const bonus = Math.round(bonuses[k] || 0);
+    return `${label} ${base}${bonus ? ' +' + bonus + ' = ' + Math.round(totals[k] || 0) : ''}`;
+  }).join(' · ');
+
+  if ($('petTalentList')){
+    $('petTalentList').innerHTML = petTalentChoices().map(t =>
+      `<option value="${escAttr(t.n || 'Talent')}" label="Rank ${t.r ?? 0}"></option>`).join('');
+  }
+  $('pettalentsW404').innerHTML = state.pet.talentIds.map((id, i) => {
+    const t = petTalentById(id);
+    return `<div class="talentrow" data-w404i="${i}">
+      <span class="ptslot">Talent ${i + 1}</span>
+      <div class="ptfield">
+        <input class="petTalentSearch" type="text" list="petTalentList" data-w404id="${i}" value="${escAttr(t?.n || '')}" placeholder="Type or choose a talent">
+        <div class="talentinfo">${escAttr(t ? petTalentInfo(t) : 'No talent selected')}</div>
+      </div>
+    </div>`;
+  }).join('');
+  $('pettalentnotes').textContent = `${state.pet.talentIds.filter(Boolean).length} of 5 talent slots filled. The selected pet's W404 pool is sorted first; all unlocked talents remain searchable.`;
+  renderPetJewelUI();
+
+  const rows = (state.pet.bonuses || []).map((t, i) => `
+    <div class="talentrow" data-i="${i}">
+      <input type="text" data-pf="name" value="${escAttr(t.name || '')}" placeholder="Bonus name">
+      <select data-pf="stat">${petStatOptions(t.stat || 'hp')}</select>
+      <select data-pf="school">${petSchoolOptions(t.school || 'Any')}</select>
+      <input type="number" data-pf="value" value="${Number(t.value) || 0}" placeholder="Value">
+      <button class="ex" data-petremove title="remove bonus">x</button>
+    </div>`).join('');
+  $('pettalents').innerHTML = rows || '<div class="hint">No manual final bonuses added.</div>';
+  if ($('pettalentsW404')){
+    $('pettalentsW404').oninput = null;
+    $('pettalentsW404').onchange = e => {
+      if (!e.target.matches('input[data-w404id]')) return;
+      const idx = Number(e.target.dataset.w404id);
+      const name = (e.target.value || '').trim().toLowerCase();
+      const talent = petTalentChoices().find(t => String(t.n || '').toLowerCase() === name);
+      state.pet.talentIds[idx] = talent ? Number(talent.id) : 0;
+      state.pet.talentIds = state.pet.talentIds.filter(id => id === 0 || petTalentById(id));
+      renderPetUI(); renderTotals(); scheduleSave();
+    };
+  }
+  if ($('petattrs')){
+    $('petattrs').oninput = e => {
+      const k = e.target.dataset.pattr || e.target.dataset.pattrRange;
+      if (!k) return;
+      const v = Math.max(0, Math.min(petAttrCaps()[k] || 250, Number(e.target.value) || 0));
+      state.pet.attributes[k] = v;
+      const label = e.target.closest('label');
+      const number = label?.querySelector('[data-pattr]');
+      const range = label?.querySelector('[data-pattr-range]');
+      if (number) number.value = v;
+      if (range) range.value = v;
+      const totals = petAttributeTotals(); const bonuses = petAttributeBonuses();
+      $('petattrsummary').textContent = 'Hatched caps with talent bonuses: ' + PET_ATTRS.map(([key,label]) => { const base = Math.round(Number(state.pet.attributes[key]) || 0); const bonus = Math.round(bonuses[key] || 0); return `${label} ${base}${bonus ? ' +' + bonus + ' = ' + Math.round(totals[key] || 0) : ''}`; }).join(' · ');
+      renderTotals(); scheduleSave();
+    };
+  }
+}
+
+function renderMountUI(){
+  if (!$('mountPick')) return;
+  const mounts = mountChoices();
+  const m = mountById(state.mount);
+  const selected = m ? mounts.find(c => mountChoiceKey(c) === mountChoiceKey(m)) : null;
+  $('mountPick').innerHTML = '<option value="">Choose a mount…</option>' + mounts.map(c =>
+    `<option value="${escAttr(c.id)}"${selected && c.id === selected.id ? ' selected' : ''}>${escAttr(mountOptionLabel(c))}</option>`).join('');
+  const mi = $('mountIcon');
+  if (mi){ mi.src = m?.icon || DATA.charAssets?.icons?.mount || ''; mi.style.display = mi.src ? '' : 'none'; }
+  $('mountEnabled').disabled = false;
+  $('mountEnabled').checked = !!(m && state.mountEnabled);
+  if (!m) state.mountEnabled = false;
+  if (!mounts.length){
+    $('mountinfo').textContent = 'No stat/set mounts loaded.';
+    return;
+  }
+  if (!m){
+    $('mountinfo').textContent = 'Choose a mount to see its stats and set bonus.';
+    return;
+  }
+  const statText = mountStatsText(m);
+  const setName = mountSetName(m);
+  $('mountinfo').textContent = [statText, setName ? `Set: ${setName}` : ''].filter(Boolean).join(' · ');
+}
+
+function charIcon(key, cls){
+  if (key === 'health' || key === 'mana'){
+    const src = DATA.charAssets?.backgrounds?.traits;
+    if (!src) return '';
+    const pos = key === 'health' ? '-84px -86px' : '-289px -86px';
+    return `<span class="iconsprite ${key}" style="background-image:url('${src}');background-position:${pos}"></span>`;
+  }
+  const src = DATA.charAssets?.icons?.[key];
+  return src ? `<img class="${cls || 'statIcon'}" src="${src}" alt="">` : '';
+}
+function levelTitle(level){
+  if (level >= 190) return 'Unlimited';
+  if (level >= 170) return 'Supreme';
+  if (level >= 150) return 'Legendary';
+  if (level >= 130) return 'Transcendent';
+  if (level >= 110) return 'Divine';
+  if (level >= 90) return 'Promethean';
+  if (level >= 70) return 'Archmage';
+  if (level >= 50) return 'Grandmaster';
+  if (level >= 40) return 'Master';
+  if (level >= 30) return 'Veteran';
+  if (level >= 25) return 'Expert';
+  if (level >= 20) return 'Adept';
+  if (level >= 15) return 'Initiate';
+  if (level >= 5) return 'Apprentice';
+  return 'Novice';
+}
+const CHAR_PAGES = [
+  ['Traits', 'Health, mana, damage, resistance, accuracy'],
+  ['Advanced Traits', 'Critical, block, stun resistance, healing'],
+  ['Advanced Traits', 'Armor piercing, pip conversion, power pips, shadow pip'],
+  ['Misc. Traits', 'Starting pips, archmastery, energy and pet bonuses'],
+];
+let charPage = 0;
+function charPrev(){ charPage = (charPage + CHAR_PAGES.length - 1) % CHAR_PAGES.length; renderCharacter(); }
+function charNext(){ charPage = (charPage + 1) % CHAR_PAGES.length; renderCharacter(); }
+function fmtChar(v, pct){
+  if (v == null || v === '') return '—';
+  const n = Math.round(Number(v) || 0);
+  return n.toLocaleString() + (pct ? '%' : '');
+}
+function charTable(label, rows, key, pct, indices, iconKey){
+  const idx = indices || SCHOOLS.map((_, i) => i);
+  const icons = DATA.charAssets?.icons || {};
+  return `<div class="chartable"><table><thead><tr><th>${escAttr(label)}</th>` +
+    idx.map(i => {
+      const icon = icons['school_' + SCHOOLS[i].toLowerCase()] || (SCHOOLS[i] === 'Shadow' ? icons.shadow : '');
+      return `<th>${icon ? `<img class="schoolicon" src="${icon}" alt="">` : ''}${SCHOOLS[i]}</th>`;
+    }).join('') + '</tr></thead><tbody><tr>' +
+    `<td>${charIcon(iconKey)}${escAttr(label)}</td>` + idx.map(i => `<td>${fmtChar((rows[key] || [])[i], pct)}</td>`).join('') +
+    '</tr></tbody></table></div>';
+}
+function renderCharacter(){
+  if (!$('charstats')) return;
+  const t = displayTotals(state.build);
+  const c = t.comp, rows = t.rows, scal = t.scal;
+  const bgKey = ['traits','advanced','advanced2','misc'][charPage];
+  const bg = DATA.charAssets?.backgrounds?.[bgKey] || '';
+  const title = (CHAR_PAGES[charPage] || CHAR_PAGES[0])[0];
+  const icons = DATA.charAssets?.icons || {};
+  const schoolIcon = s => icons['school_' + s.toLowerCase()] || (s === 'Shadow' ? icons.shadow : '');
+  const val = (n, pct, hideZero) => {
+    if (n == null || n === '') return '';
+    const v = Math.round(Number(n) || 0);
+    if (hideZero && !v) return '';
+    return v.toLocaleString() + (pct ? '%' : '');
+  };
+  const esc = escAttr;
+  const labelStyle = `font-family:'Wizard Fancy',Georgia,'Times New Roman',serif;font-weight:400;fill:#24140b;letter-spacing:.5px;paint-order:stroke;stroke:rgba(42,24,10,.38);stroke-width:.7px;stroke-linejoin:round`;
+  const valueStyle = `font-family:'Wizard Fancy',Georgia,'Times New Roman',serif;font-weight:400;fill:#111;text-anchor:middle;letter-spacing:.3px;paint-order:stroke;stroke:rgba(30,20,10,.25);stroke-width:.5px;stroke-linejoin:round`;
+  const titleStyle = 'font-family:Georgia,serif;font-weight:700;fill:#fff;text-anchor:middle;letter-spacing:2px';
+  const tipGroup = (content, tip) => `<g style="cursor:help"><title>${escAttr(tip || '')}</title>${content}</g>`;
+  const row = (name, key, y, pct, indices, positions) => {
+    const xp = [238,306,371,437,500,569,636,700];
+    const idx = indices || xp.map((_, i) => i);
+    return idx.map((i) => {
+      const x = (positions || xp)[i] || xp[i], icon = schoolIcon(SCHOOLS[i]);
+      const nudge = {Fire:[0,0], Ice:[0.5,0], Storm:[0,-0.5], Myth:[-1,-1.5], Life:[0,0], Death:[-0.5,-0.5], Balance:[0,0.5]}[SCHOOLS[i]] || [0,0];
+      const dx = nudge[0], dy = nudge[1];
+      return tipGroup((icon ? `<image href="${icon}" x="${x-18+dx}" y="${y-18+dy}" width="36" height="36"/>` : '') +
+        `<text x="${x}" y="${y+54}" style="${valueStyle}" font-size="23">${val(rows[key]?.[i], false, true)}</text>`, blockTip(key === 'acc' ? 'a' : key, i));
+    }).join('');
+  };
+  let inner = '';
+  if (charPage === 0){
+    inner = `
+      <text x="326" y="251" text-anchor="middle" style="${labelStyle}" font-size="24">HEALTH</text>
+      <text x="623" y="251" text-anchor="middle" style="${labelStyle}" font-size="24">MANA</text>
+      ${tipGroup(`<text x="290" y="324" style="${valueStyle}" font-size="30">${val(c.hp)}</text>`, scalarTip('hp', state.base.hp, 'Health'))}
+      ${tipGroup(`<text x="600" y="324" style="${valueStyle}" font-size="30">${val(c.mn)}</text>`, scalarTip('mn', state.base.mn, 'Mana'))}
+      <text x="480" y="414" text-anchor="middle" style="${labelStyle}" font-size="25">DAMAGE (% / +)</text>
+      ${row('damage','d',452,true)}
+      <text x="480" y="638" text-anchor="middle" style="${labelStyle}" font-size="25">RESISTANCE (% / +)</text>
+      ${row('resist','r',675,true)}
+      <text x="480" y="864" text-anchor="middle" style="${labelStyle}" font-size="25">ACCURACY (%)</text>
+      ${row('accuracy','acc',900,true)}`;
+  } else if (charPage === 1){
+    inner = `
+      <text x="465" y="273" text-anchor="middle" style="${labelStyle}" font-size="27">CRITICAL RATING</text>
+      ${row('critical','c',309,false,null,[236,304,367,432,495,560,627,693])}
+      <text x="470" y="473" text-anchor="middle" style="${labelStyle}" font-size="27">BLOCK RATING</text>
+      ${row('block','b',507,false,null,[236,304,367,432,495,560,627,693])}
+      <text x="310" y="660" text-anchor="middle" style="${labelStyle}" font-size="18"><tspan x="310">STUN</tspan><tspan x="310" dy="20">RESISTANCE</tspan></text>
+      ${tipGroup(`<text x="310" y="739" style="${valueStyle}" font-size="28">${val(c.st,true)}</text>`, scalarTip('st', 0, 'Stun resistance'))}
+      <text x="610" y="660" text-anchor="middle" style="${labelStyle}" font-size="18"><tspan x="610">HEALING</tspan><tspan x="610" dy="20">IN / OUT</tspan></text>
+      ${tipGroup(`<text x="610" y="739" style="${valueStyle}" font-size="28">${val(c.hi,true)} / ${val(c.ho,true)}</text>`, scalarTip('hi', 0, 'Healing in / out' ))}`;
+  } else if (charPage === 2){
+    inner = `
+      <text x="465" y="273" text-anchor="middle" style="${labelStyle}" font-size="27">ARMOR PIERCING</text>
+      ${row('pierce','p',309,true,null,[236,304,367,432,495,560,627,693])}
+      <text x="470" y="473" text-anchor="middle" style="${labelStyle}" font-size="27">PIP CONVERSION</text>
+      ${row('pipConversion','pc',507,false,[0,1,2,3,4,5,6],[235,311,387,464,538,614,694])}
+      <text x="310" y="660" text-anchor="middle" style="${labelStyle}" font-size="21">POWER PIPS</text>
+      ${tipGroup(`<text x="310" y="739" style="${valueStyle}" font-size="28">${val(c.pp,true)}</text>`, scalarTip('pp', state.base.pp, 'Power pips'))}
+      <text x="610" y="660" text-anchor="middle" style="${labelStyle}" font-size="18"><tspan x="610">SHADOW PIP</tspan><tspan x="610" dy="20">RATING</tspan></text>
+      ${tipGroup(`<text x="610" y="739" style="${valueStyle}" font-size="28">${val(c.sp)}</text>`, scalarTip('sp', state.base.sp, 'Shadow pip rating'))}`;
+  } else {
+    const box = (x,y,label,value,iconKey,tip) => tipGroup(`
+      <rect x="${x}" y="${y}" width="250" height="82" rx="8" fill="#e2c184" stroke="#8a5a1a" stroke-width="3"/>
+      ${iconKey ? `<image href="${iconKey}" x="${x+12}" y="${y+16}" width="42" height="42"/>` : ''}
+      <text x="${x+64}" y="${y+30}" text-anchor="start" style="${labelStyle}" font-size="21">${label}</text>
+      <text x="${x+125}" y="${y+68}" style="${valueStyle}" font-size="25">${value}</text>`, tip);
+    const school = schoolIcon(SCHOOLS[state.schoolIndex]);
+    inner = `
+      ${box(140,190,'STARTING PIPS','1 ○ 1 ✦',icons.power_pips)}
+      ${box(430,190,'SPEED','50%',icons.speed)}
+      ${box(140,360,'ARCHMASTERY',val(c.am),icons.archmastery,scalarTip('am', state.base.am, 'Archmastery'))}
+      ${box(430,360,'MASTERIES',SCHOOLS[state.schoolIndex],school,'Mastery from equipped gear')}
+      ${box(140,530,'ENERGY',val(c.en),icons.energy,scalarTip('en', state.base.en, 'Energy'))}
+      ${box(430,530,'FISHING LUCK','0%',icons.fishing,'Fishing luck from equipment')}
+      <text x="400" y="760" text-anchor="middle" style="${labelStyle}" font-size="20">PET BONUSES: ${state.pet?.enabled ? esc(state.pet.name || 'INCLUDED') : 'NONE'}</text>`;
+  }
+  const headers = DATA.charAssets?.headers || {};
+  const levelName = levelTitle(state.level);
+  const commonHeader = `
+    <g transform="translate(400,10) scale(0.85,0.6) translate(-400,0)">
+      ${headers.scroll ? `<image href="${headers.scroll}" x="0" y="-10" width="800" height="250" preserveAspectRatio="xMidYMin meet"/>` : ''}
+    </g>
+    <text x="400" y="60" text-anchor="middle" style="font-family:'Wizard Fancy',Georgia,'Times New Roman',serif;font-weight:700;fill:#2c1810;letter-spacing:2px" font-size="30">${esc(title.toUpperCase())}</text>
+    <clipPath id="arrowLeftClip"><rect x="52" y="12" width="64" height="64"/></clipPath>
+    <clipPath id="arrowRightClip"><rect x="684" y="12" width="64" height="64"/></clipPath>
+    <g style="cursor:pointer" onclick="charPrev()" role="button" aria-label="Previous character page" clip-path="url(#arrowLeftClip)">
+      <g transform="rotate(-90 84 44)"><image href="${headers.arrow}" x="52" y="12" width="256" height="128"/></g>
+    </g>
+    <g style="cursor:pointer" onclick="charNext()" role="button" aria-label="Next character page" clip-path="url(#arrowRightClip)">
+      <g transform="rotate(-90 716 44)"><image href="${headers.arrow}" x="684" y="-52" width="256" height="128"/></g>
+    </g>
+    ${headers.level ? `<image href="${headers.level}" x="120.75" y="112.5" width="552" height="75" preserveAspectRatio="none"/>` : ''}
+    <circle cx="147" cy="150" r="29" fill="#2b1d12" stroke="#d8a548" stroke-width="4"/>
+    ${schoolIcon(SCHOOLS[state.schoolIndex]) ? `<image href="${schoolIcon(SCHOOLS[state.schoolIndex])}" x="121" y="124" width="52" height="52"/>` : ''}
+    <text x="400" y="155" text-anchor="middle" style="font-family:Georgia,serif;font-weight:700;fill:#ffe76a" font-size="25">${levelName.toUpperCase()} (LEVEL ${state.level})</text>
+  `;
+  const bgCfg = [
+    {y:35,h:1000,par:'none'},
+    {y:50,h:1350,par:'xMidYMin meet'},
+    {y:50,h:1350,par:'xMidYMin meet'},
+    {y:45,h:1350,par:'xMidYMin meet'}
+  ][charPage] || {y:35,h:1000,par:'none'};
+  $('chartitle').textContent = title;
+  $('charstats').innerHTML = `<div class="stat-sheet"><svg viewBox="0 0 800 1100" role="img" aria-label="${esc(title)} character sheet">
+    ${bg ? `<image href="${bg}" x="0" y="${bgCfg.y}" width="800" height="${bgCfg.h}" preserveAspectRatio="${bgCfg.par}"/>` : ''}
+    ${commonHeader}
+    ${inner}
+  </svg></div>`;
+  $('charsub').textContent = '';
+  $('charpage').textContent = `${charPage + 1} / ${CHAR_PAGES.length}`;
+}
+function setView(view){
+  const character = view === 'character';
+  if ($('buildview')) $('buildview').hidden = character;
+  if ($('charview')) $('charview').hidden = !character;
+  document.querySelectorAll('.viewtab').forEach(b => b.classList.toggle('on', b.dataset.view === view));
+  if (character) renderCharacter();
+}
+
+function quickComp(build){
+  const s = SCHOOLS[state.schoolIndex];
+  const c = {d:0,f:0,r:0,a:0,c:0,b:0,p:0,pc:0,fr:0,
+             hp:state.base.hp, pp:state.base.pp, sp:0, st:0, deck:0};
+  for (const t in build){
+    const it = ITEMS[build[t]];
+    if (!it) continue;
+    const a = it.sch[s] || ZERO;
+    c.d+=dsum(a[0], it.gd); c.f+=a[1]; c.c+=dsum(a[2], it.gc);
+    c.b+=dsum(a[3], it.gcb, it.acb); c.p+=dsum(a[4], it.gpa, it.pa);
+    c.r+=dsum(a[5], it.gr); c.a+=dsum(a[6], it.ga);
+    if (s !== 'Shadow') c.pc+=dsum(a[7], it.gpc, it.pc);
+    c.hp+=it.hp; c.pp+=it.pp; c.sp+=it.sp; c.st+=it.st;
+    c.deck += (it.ds || 0) + 3*(it.mc || 0) + (it.sb || 0);
+  }
+  const sb = setBonusComp(build);
+  for (const k in sb) c[k] = (c[k] || 0) + sb[k];
+  return c;
+}
+function shortfallOf(c){
+  let s = 0;
+  for (const k in state.mins){
+    const need = state.mins[k] || 0;
+    if (!need) continue;
+    const have = c[k] || 0;
+    if (have < need) s += (need - have) / need;
+  }
+  return s;
+}
+function minsSet(){
+  return Object.keys(state.mins).some(k => (state.mins[k] || 0) > 0);
+}
+
+function escAttr(s){
+  return String(s).replace(/&/g, '&amp;').replace(/"/g, '&quot;')
+    .replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/\n/g, '&#10;');
+}
+const BLOCK_LABELS = {d:'Damage', f:'Flat damage', r:'Resistance', a:'Accuracy',
+  c:'Critical rating', b:'Block rating', p:'Armor piercing', pc:'Pip conversion', fr:'Flat resist'};
+function blockTip(key, si){
+  const lines = [];
+  if (key === 'pc' && si === state.schoolIndex){
+    const tbl = (BASE_CFG.pip_conversion || {})[SCHOOLS[si]] || {};
+    const base = Object.keys(tbl).length ? interp(tbl, state.level) : 0;
+    if (base) lines.push(`+${base} (base)`);
+  }
+  const PCT = { d: '%', r: '%', p: '%', a: '%' };
+  for (const t in state.build){
+    const it = ITEMS[state.build[t]];
+    if (!it) continue;
+    const v = comps(it, si)[key] || 0;
+    if (v) lines.push(`+${v}${PCT[key] || ''} (${it.n})`);
+    for (const g of chosenGems(it, si, state.gemAssign[t])){
+      if (g.stat !== key) continue;
+      if (PCT[key] && g.school !== 'Any' && g.school !== SCHOOLS[si]) continue;
+      lines.push(`${gemValueText(g)} (${g.name})`);
+    }
+    for (const p of chosenPins(it, si, state.pinAssign[t])){
+      for (const e of (p.effects || [])){
+        if (e.stat !== key) continue;
+        if (e.school !== 'Any' && e.school !== SCHOOLS[si]) continue;
+        lines.push(`${pinValueText(e)} (${p.name})`);
+      }
+    }
+  }
+  const mount = activeMount();
+  if (mount){
+    const mv = setStatComp(mount.stats, si)[key] || 0;
+    if (mv) lines.push(`+${mv} (${mount.n})`);
+  }
+  const petKey = key === 'a' ? 'acc' : key;
+  const pet = petTotals();
+  if (pet.active){
+    const pv = pet.rows?.[petKey]?.[si] || 0;
+    if (pv) lines.push(`+${pv}% (Pet)`);
+  }
+  const sb = setBonusComp(state.build);
+  if (sb[key]) lines.push(`+${sb[key]} (Set bonus)`);
+  const head = `${BLOCK_LABELS[key]} - ${SCHOOLS[si]}`;
+  return head + '\n' + (lines.length ? lines.join('\n') : 'No item contributes');
+}
+function scalarTip(key, baseVal, label){
+  const lines = [];
+  if (baseVal) lines.push(`+${baseVal} (base)`);
+  for (const t in state.build){
+    const it = ITEMS[state.build[t]];
+    if (!it) continue;
+    const v = it[key] || 0;
+    if (v) lines.push(`+${v} (${it.n})`);
+    for (const g of chosenGems(it, state.schoolIndex, state.gemAssign[t])){
+      if (g.stat === key) lines.push(`${gemValueText(g)} (${g.name})`);
+    }
+  }
+  const mount = activeMount();
+  if (mount){
+    const mv = setStatComp(mount.stats, state.schoolIndex)[key] || 0;
+    if (mv) lines.push(`+${mv} (${mount.n})`);
+  }
+  const pet = petTotals();
+  if (pet.active && pet.scal[key]) lines.push(`+${pet.scal[key]} (Pet)`);
+  const sb = setBonusComp(state.build);
+  if (sb[key]) lines.push(`+${sb[key]} (Set bonus)`);
+  return label + '\n' + (lines.length ? lines.join('\n') : 'No item contributes');
+}
+function chip(school, value, cap, suffix, showZero, tip){
+  const over = cap != null && value > cap;
+  const txt = value === 0 ? (showZero ? '0' + (suffix||'') : '') : value + (suffix||'');
+  const icon = DATA.charAssets?.icons?.['school_' + school.toLowerCase()] || (school === 'Shadow' ? DATA.charAssets?.icons?.shadow : '');
+  return `<div class="chip sch-${school}${over?' over':''}"${tip?` title="${escAttr(tip)}"`:''}>
+    <span class="cname">${icon ? `<img class="chipicon" src="${icon}" alt="">` : ''}${school}</span><span class="v">${txt}</span></div>`;
+}
+function block(title, note, values, cap, suffix, idx, force, showZero, key, flatValue, flatTip, flatLabel){
+  const use = idx || SCHOOLS.map((_, i) => i);
+  const any = force || use.some(i => values[i]) || flatValue != null;
+  if (!any) return '';
+  const flat = flatValue != null
+    ? `<div class="flatrow"${flatTip ? ` title="${escAttr(flatTip)}"` : ''}><span>${flatLabel || 'Flat'}</span><b>+${flatValue}</b></div>`
+    : '';
+  return `<div class="block"><h3>${title}${note?` <em>${note}</em>`:''}</h3>
+    <div class="chips">${use.map(i => chip(SCHOOLS[i], values[i], cap, suffix, showZero,
+      key ? blockTip(key, i) : '')).join('')}</div>${flat}</div>`;
+}
+function hero(label, value, sub, capInfo, tip){
+  return `<div class="h"${tip?` title="${escAttr(tip)}"`:''}><span>${label}</span><b>${value}</b>${capInfo||''}
+    ${sub?`<small>${sub}</small>`:''}</div>`;
+}
+
+function rangeSentence(br){
+  if (!br) return '';
+  if (br.capped) return `Recommended for level ${br.low} and up - nothing stronger exists in the current data.`;
+  if (br.high > br.low)
+    return `Recommended from level ${br.low} to ${br.high} - at level ${br.high + 1} a better item becomes available.`;
+  return `Recommended at level ${br.low} only - at level ${br.low + 1} a better item becomes available.`;
+}
+function requirementsHtml(comp){
+  if (!minsSet()) return '';
+  const rows = [];
+  for (const [k,label] of MINDEFS){
+    const need = state.mins[k] || 0;
+    if (!need) continue;
+    const have = Math.round(comp[k] || 0);
+    const ok = have >= need;
+    rows.push(`<div class="req ${ok?'ok':'bad'}"><span>${label}</span>` +
+      `<b>${have.toLocaleString()}</b><small>/ ${need.toLocaleString()}</small></div>`);
+  }
+  return `<div class="reqs">${rows.join('')}</div>`;
+}
+
+function renderTotals(){
+  scheduleSave();
+  const {rows, scal, count, comp, pet} = displayTotals(state.build);
+  if (!count){
+    $('totals').innerHTML = '<div class="empty">Pick items above, or press "Best in slot".</div>';
+    renderCharacter();
+    return;
+  }
+  const petHp = pet?.scal?.hp || 0;
+  const gearHp = scal.hp - petHp;
+  const petMn = pet?.scal?.mn || 0;
+  const gearMn = scal.mn - petMn;
+  const petPp = pet?.scal?.pp || 0;
+  const gearPp = scal.pp - petPp;
+  const hp = scal.hp + state.base.hp;
+  const mn = scal.mn + state.base.mn;
+  const pp = scal.pp + state.base.pp;
+  const capP = state.caps.pp;
+  const ppOver = capP != null && pp > capP;
+  const pct = capP ? Math.min(100, pp/capP*100) : 100;
+  const ppBar = `<div class="bar${ppOver?' over':''}"><i style="width:${pct}%"></i></div>` +
+    `<small>${state.base.pp}% base + ${gearPp}% gear${petPp ? ` + ${petPp}% pet` : ''} - cap ${capP ?? '-'}` +
+    (ppOver ? ` - <b style="color:var(--bad)">${pp-capP}% over</b>` : '') + `</small>`;
+
+  const accCap = state.caps.a, resCap = state.caps.r, stCap = state.caps.st;
+  const rangeLine = state.buildRange
+    ? `<div class="hint" style="margin-bottom:6px">${rangeSentence(state.buildRange)}</div>`
+    : '';
+  const optimized = state.setScore != null
+    ? `<div class="hint" style="margin-bottom:6px">${state.goal !== 'score' ? 'Optimised for ' + GOALS[state.goal][1].toLowerCase() : 'Optimised as a set'} - score ${state.setScore}` +
+      (state.searchInfo ? ` - ${state.searchInfo.starts} starts, ${state.searchInfo.passes} passes, ${state.searchInfo.swaps} swaps` : '') + `</div>` : '';
+  const modeLine = state.keepPicks
+    ? `<div class="hint" style="margin-bottom:6px">Keeping your picks - only empty slots are chosen.</div>` : '';
+  const petLine = state.pet?.enabled
+    ? `<div class="hint" style="margin-bottom:6px">Pet included${state.pet.name ? ': ' + escAttr(state.pet.name) : ''} - pet bonuses do not affect Best in Slot gear selection.</div>` : '';
+  let html = modeLine + optimized + rangeLine + petLine + requirementsHtml(comp) + `<div class="hero">
+    ${hero('Health', hp.toLocaleString(), `${state.base.hp.toLocaleString()} base + ${gearHp.toLocaleString()} gear${petHp ? ` + ${petHp.toLocaleString()} pet` : ''}`, '', scalarTip('hp', state.base.hp, 'Health'))}
+    ${hero('Mana', mn.toLocaleString(), `${state.base.mn.toLocaleString()} base + ${gearMn.toLocaleString()} gear${petMn ? ` + ${petMn.toLocaleString()} pet` : ''}`, '', scalarTip('mn', state.base.mn, 'Mana'))}
+    ${hero('Power pips', pp+'%', '', ppBar, scalarTip('pp', state.base.pp, 'Power pips'))}
+    ${hero('Energy', state.base.en + scal.en, '', '', scalarTip('en', state.base.en, 'Energy'))}
+    ${hero('Shadow pip rating', comp.sp, '', '', scalarTip('sp', state.base.sp, 'Shadow pip rating'))}
+    ${hero('Archmastery', comp.am, '', '', scalarTip('am', state.base.am, 'Archmastery'))}
+    ${hero('Healing out', scal.ho+'%', '', '', scalarTip('ho', 0, 'Healing out'))}
+    ${hero('Healing in', scal.hi+'%', '', '', scalarTip('hi', 0, 'Healing in'))}
+    ${hero('Stun resist', scal.st+'%', stCap!=null?`cap ${stCap}%`:'', '', scalarTip('st', 0, 'Stun resist'))}
+    ${hero('Deck size', scal.ds, '', '', scalarTip('ds', 0, 'Deck size'))}
+  </div>`;
+  let blocks = '';
+  blocks += block('Damage', '% / +', rows.d, null, '%', null, false, false, 'd',
+    comp.f, blockTip('f', state.schoolIndex), 'Flat damage');
+  const rAvg = Math.round(rows.r.reduce((a, b) => a + b, 0) / (rows.r.length || 1));
+  blocks += block('Resistance', `% / + - avg ${rAvg}%`, rows.r, resCap, '%', null, false, false, 'r',
+    comp.fr, blockTip('fr', state.schoolIndex), 'Flat resist');
+  blocks += block('Accuracy', '%', rows.acc, accCap, '%', null, true, true, 'a');
+  blocks += block('Critical rating', '', rows.c, null, '', null, false, false, 'c');
+  blocks += block('Block rating', '', rows.b, null, '', null, false, false, 'b');
+  blocks += block('Armor piercing', '%', rows.p, null, '%', null, false, false, 'p');
+  const seven = SCHOOLS.map((_, i) => i).filter(i => SCHOOLS[i] !== 'Shadow');
+  blocks += block('Pip conversion', '', rows.pc, null, '', seven, false, false, 'pc');
+  $('totals').innerHTML = html + `<div class="blocks">${blocks}</div>`;
+  renderCharacter();
+}
+
+const STAT_KEYS = ['d','f','r','a','c','b','p','pc','fr','hp','pp','sp','st','deck','ho','hi','rsum'];
+
+function baseTotals(){
+  const t = {};
+  for (const k of STAT_KEYS) t[k] = 0;
+  t.hp = state.base.hp;
+  t.pp = state.base.pp;
+  const mc = mountScalarComp();
+  for (const k in mc) t[k] = (t[k] || 0) + mc[k];
+  return t;
+}
+function addTotals(t, c){
+  const o = {};
+  for (const k of STAT_KEYS) o[k] = (t[k] || 0) + (c[k] || 0);
+  return o;
+}
+function subTotals(t, c){
+  const o = {};
+  for (const k of STAT_KEYS) o[k] = (t[k] || 0) - (c[k] || 0);
+  return o;
+}
+function capFor(k){
+  const v = state.caps ? state.caps[k] : null;
+  return v == null || v === '' ? null : +v;
+}
+function shortfallTot(t){
+  let s = 0;
+  for (const k in state.mins){
+    const need = state.mins[k] || 0;
+    if (!need) continue;
+    const have = t[k] || 0;
+    if (have < need) s += (need - have) / need;
+  }
+  return s;
+}
+// Set quality = weighted sum of the build's totals, each normalised against the
+// best any single item could contribute in that slot. Capped stats stop adding.
+function setScoreTot(t, ref){
+  let num = 0, den = 0;
+  for (const k in state.weights){
+    const w = state.weights[k];
+    if (!w) continue;
+    const r = ref[k];
+    if (!r) continue;
+    let v = t[k] || 0;
+    const cap = capFor(k);
+    if (cap != null) v = Math.min(v, cap);
+    num += w * (v / r);
+    den += w;
+  }
+  return den ? (num / den) * 100 : 0;
+}
+
+const GOALS = {
+  damage: ['d', 'Max damage'],
+  resist: ['r', 'Max resist (one school)'],
+  resistglobal: ['rsum', 'Max total resist'],
+  critical: ['c', 'Max critical'],
+  block: ['b', 'Max block'],
+  pierce: ['p', 'Max pierce'],
+  accuracy: ['a', 'Max accuracy'],
+  health: ['hp', 'Max health'],
+  healout: ['ho', 'Max healing out'],
+  healin: ['hi', 'Max healing in'],
+  powerpips: ['pp', 'Max power pips'],
+  shadowpip: ['sp', 'Max shadow pip']
+};
+function goalKey(){ return GOALS[state.goal] ? GOALS[state.goal][0] : null; }
+function goalValue(tot){
+  const k = goalKey();
+  if (!k) return 0;
+  let v = tot[k] || 0;
+  const cap = capFor(k);
+  if (cap != null) v = Math.min(v, cap);
+  return v;
+}
+// Returns > 0 when build a is better than build b.
+// Order: minimums met -> smallest shortfall -> goal value -> weighted score.
+function cmpBuild(a, b){
+  const af = a.sf <= 1e-9 ? 1 : 0, bf = b.sf <= 1e-9 ? 1 : 0;
+  if (af !== bf) return af - bf;
+  if (!af && Math.abs(a.sf - b.sf) > 1e-9) return b.sf - a.sf;
+  const k = goalKey();
+  if (k){
+    const ga = goalValue(a.tot), gb = goalValue(b.tot);
+    if (Math.abs(ga - gb) > 1e-9) return ga - gb;
+  }
+  return a.sc - b.sc;
+}
+
+// Single scalar used to sort beam partials without recomputing the comparison.
+function buildKey(e){
+  const feasible = e.sf <= 1e-9 ? 1 : 0;
+  if (feasible) return 1e12 + goalValue(e.tot) * 1e6 + e.sc * 1e3;
+  return -e.sf * 1e9 + goalValue(e.tot) * 1e3 + e.sc;
+}
+
+function bestInSlot(){
+  bumpRank();
+  const sIdx = state.schoolIndex;
+
+  const fixed = {};
+  for (let t = 0; t < TYPES.length; t++){
+    if ((state.keepPicks || state.locked[t]) && state.build[t] != null
+        && !state.excluded.has(state.build[t])) fixed[t] = state.build[t];
+  }
+  const skipEmpty = new Set();
+  for (let t = 0; t < TYPES.length; t++){
+    if (state.locked[t] && state.build[t] == null) skipEmpty.add(t);
+  }
+  const open = TYPES.map((_, i) => i).filter(t => !(t in fixed) && !skipEmpty.has(t));
+
+  const cache = new Map();
+  const getC = (i, assigned, pinAssigned) => {
+    const key = i + '|' + (assigned ? assigned.join(',') : '') + '|' + (pinAssigned ? pinAssigned.join(',') : '');
+    if (!cache.has(key)){
+      let c = comps(ITEMS[i], sIdx);
+      if (state.useGems && state.showGems && (state.autoGems || assigned)){
+        const gc = gemsForItem(ITEMS[i], sIdx, assigned || null);
+        if (Object.keys(gc).length){
+          c = Object.assign({}, c);
+          for (const k in gc) c[k] = (c[k] || 0) + gc[k];
+        }
+      }
+      if (state.usePins && state.showPins && (state.autoPins || pinAssigned)){
+        const qc = pinsForItem(ITEMS[i], sIdx, pinAssigned || null);
+        if (Object.keys(qc).length){
+          c = Object.assign({}, c);
+          for (const k in qc) c[k] = (c[k] || 0) + qc[k];
+        }
+      }
+      cache.set(key, c);
+    }
+    return cache.get(key);
+  };
+  const idsByType = TYPES.map((_, t) => typeIds(t, sIdx));
+  const base = baseTotals();
+  const ref = {};
+  const compCache = new Map();
+  const gemMax = new Map(), pinMax = new Map();
+  const itemComp = i => {
+    if (!compCache.has(i)) compCache.set(i, comps(ITEMS[i], sIdx));
+    return compCache.get(i);
+  };
+  const gemStatMax = (shape, k) => {
+    if (!(state.useGems && state.showGems)) return 0;
+    const key = shape + '|' + k;
+    if (gemMax.has(key)) return gemMax.get(key);
+    let mx = 0;
+    for (const g of state.gems){
+      if (!gemMatches(g, shape, sIdx)) continue;
+      const v = gemComp(g, sIdx)[k] || 0;
+      if (v > mx) mx = v;
+    }
+    gemMax.set(key, mx);
+    return mx;
+  };
+  const pinStatMax = (shape, k) => {
+    if (!(state.usePins && state.showPins)) return 0;
+    const key = shape + '|' + k;
+    if (pinMax.has(key)) return pinMax.get(key);
+    let mx = 0;
+    for (const p of state.pins){
+      if (!pinMatches(p, shape, sIdx)) continue;
+      const v = pinComp(p, sIdx)[k] || 0;
+      if (v > mx) mx = v;
+    }
+    pinMax.set(key, mx);
+    return mx;
+  };
+  for (const k of STAT_KEYS){
+    let total = base[k] || 0;
+    for (let t = 0; t < TYPES.length; t++){
+      let mx = 0;
+      for (const i of idsByType[t]){
+        const it = ITEMS[i];
+        let v = itemComp(i)[k] || 0;
+        for (const shape of (it.so || [])) v += gemStatMax(shape, k);
+        for (const shape of (it.pi || [])) v += pinStatMax(shape, k);
+        if (v > mx) mx = v;
+      }
+      total += mx;
+    }
+    const cap = capFor(k);
+    ref[k] = cap != null ? Math.min(total, cap) : total;
+  }
+  state.searchRef = ref;
+  resetGemCache();
+  let searchPasses = 0, searchSwaps = 0;
+  const rankedByType = TYPES.map((_, t) => rankRows(idsByType[t], sIdx, state.weights));
+
+  const pools = TYPES.map((_, t) => {
+    const ids = idsByType[t];
+    const chosen = new Map();
+    rankedByType[t].slice(0, 90).forEach(r => chosen.set(r.i, getC(r.i)));
+    for (const k of STAT_KEYS){
+      const top = ids.map(i => [i, getC(i)[k] || 0]).sort((a, b) => b[1] - a[1]).slice(0, 12);
+      for (const [i] of top) if (!chosen.has(i)) chosen.set(i, getC(i));
+    }
+    return [...chosen.entries()].map(([i, c]) => ({i, c}));
+  });
+
+
+  const start = baseTotals();
+  for (const t in fixed){
+    const c = getC(fixed[t], state.gemAssign[t], state.pinAssign[t]);
+    for (const k of STAT_KEYS) start[k] = (start[k] || 0) + (c[k] || 0);
+  }
+
+  const evalTot = tot => ({tot, sf: shortfallTot(tot), sc: setScoreTot(tot, ref)});
+  const evalBuild = build => {
+    const tot = baseTotals();
+    for (const t in build){
+      const c = getC(build[t], fixed[t] != null ? state.gemAssign[t] : null,
+                     fixed[t] != null ? state.pinAssign[t] : null);
+      for (const k of STAT_KEYS) tot[k] = (tot[k] || 0) + (c[k] || 0);
+    }
+    const sb = setBonusComp(build);
+    for (const k in sb) tot[k] = (tot[k] || 0) + sb[k];
+    const e = evalTot(tot);
+    e.build = Object.assign({}, build);
+    return e;
+  };
+  const finish = e => {
+    state.searchInfo = {passes: searchPasses, swaps: searchSwaps, starts: starts.length, gemRepairs: 0};
+    state.searchRef = ref;
+    resetGemCache();
+    state.build = e.build;
+
+    const plan = {};
+    if (state.useGems && state.showGems){
+      for (const t in e.build){
+        const it = ITEMS[e.build[t]];
+        const socks = it.so || [];
+        const arr = [];
+        for (let k = 0; k < socks.length; k++){
+          let g = null;
+          if (fixed[t] != null){
+            const id = (state.gemAssign[t] || [])[k];
+            g = id ? gemById(id) : null;
+            if (g && g.shape !== socks[k]) g = null;
+          }
+          if (!g && state.autoGems) arr.push('auto');
+          else arr.push(g ? g.id : null);
+        }
+        plan[t] = arr;
+      }
+    }
+
+    const pinPlan = {};
+    if (state.usePins && state.showPins){
+      for (const t in e.build){
+        const it = ITEMS[e.build[t]];
+        const psocks = it.pi || [];
+        const arr = [];
+        for (let k = 0; k < psocks.length; k++){
+          let p = null;
+          if (fixed[t] != null){
+            const id = (state.pinAssign[t] || [])[k];
+            p = id ? pinById(id) : null;
+            if (p && p.shape !== psocks[k]) p = null;
+          }
+          if (!p && state.autoPins) p = bestPin(psocks[k], state.schoolIndex);
+          arr.push(p ? p.id : null);
+        }
+        pinPlan[t] = arr;
+      }
+    }
+
+    const evalPlan = (build, p) => {
+      const tot = baseTotals();
+      for (const t in build){
+        const it = ITEMS[build[t]];
+        const c = Object.assign({}, comps(it, sIdx));
+        if (state.useGems && state.showGems){
+          const gc = gemsForItem(it, sIdx, p[t] || null);
+          for (const k in gc) c[k] = (c[k] || 0) + gc[k];
+        }
+        if (state.usePins && state.showPins){
+          const qc = pinsForItem(it, sIdx, pinPlan[t] || null);
+          for (const k in qc) c[k] = (c[k] || 0) + qc[k];
+        }
+        for (const k of STAT_KEYS) tot[k] = (tot[k] || 0) + (c[k] || 0);
+      }
+      return evalTot(tot);
+    };
+
+    let cur = evalPlan(e.build, plan);
+    if (state.useGems && state.autoGems && cur.sf > 1e-9){
+      for (let pass = 0; pass < 3 && cur.sf > 1e-9; pass++){
+        const deficit = Object.keys(state.mins).filter(k =>
+          state.mins[k] > 0 && (cur.tot[k] || 0) < state.mins[k]);
+        if (!deficit.length) break;
+        let improved = false;
+        for (const t in e.build){
+          const it = ITEMS[e.build[t]];
+          const socks = it.so || [];
+          for (let k = 0; k < socks.length; k++){
+            if (fixed[t] != null && (state.gemAssign[t] || [])[k]) continue;
+            const cands = state.gems.filter(g =>
+              deficit.includes(g.stat) && gemMatches(g, socks[k], sIdx));
+            let bestId = plan[t][k];
+            for (const g of cands){
+              if (g.id === plan[t][k]) continue;
+              const np = Object.assign({}, plan);
+              np[t] = plan[t].slice();
+              np[t][k] = g.id;
+              const ne = evalPlan(e.build, np);
+              if (cmpBuild(ne, cur) > 0){ cur = ne; bestId = g.id; }
+            }
+            if (bestId !== plan[t][k]){
+              plan[t][k] = bestId;
+              improved = true;
+              state.searchInfo.gemRepairs++;
+            }
+          }
+        }
+        if (!improved) break;
+      }
+    }
+
+    const anyMin = Object.values(state.mins).some(v => v > 0);
+    if (anyMin && state.useGems && state.autoGems && cur.sf <= 1e-9){
+      for (let pass = 0; pass < 3; pass++){
+        let improved = false;
+        for (const t in e.build){
+          const it = ITEMS[e.build[t]];
+          const socks = it.so || [];
+          for (let k = 0; k < socks.length; k++){
+            if (fixed[t] != null && (state.gemAssign[t] || [])[k]) continue;
+            const cands = state.gems.filter(g => gemMatches(g, socks[k], sIdx));
+            let bestId = plan[t][k];
+            for (const g of cands){
+              if (g.id === plan[t][k]) continue;
+              const np = Object.assign({}, plan);
+              np[t] = plan[t].slice();
+              np[t][k] = g.id;
+              const ne = evalPlan(e.build, np);
+              if (cmpBuild(ne, cur) > 0){ cur = ne; bestId = g.id; }
+            }
+            if (bestId !== plan[t][k]){
+              plan[t][k] = bestId;
+              improved = true;
+            }
+          }
+        }
+        if (!improved) break;
+      }
+    }
+
+    if (state.useGems && state.showGems) state.gemAssign = plan;
+    if (state.usePins && state.showPins) state.pinAssign = pinPlan;
+    state.setScore = Math.round(setScoreTot(totalsFor(e.build).comp, ref) * 10) / 10;
+    renderSlots(); renderTotals();
+  };
+
+  // Thorough mode. Several starting points, then repeated coordinate ascent
+  // until no single-slot change improves the result, then pairwise swaps.
+  const starts = [];
+
+  const rank1 = Object.assign({}, fixed);
+  for (const t of open){ const rows = rankedByType[t]; if (rows.length) rank1[t] = rows[0].i; }
+  starts.push(rank1);
+
+  if (Object.keys(state.build).length){
+    const cur = {};
+    let ok = true;
+    for (const t in state.build){
+      const i = state.build[t];
+      if (!idsByType[+t] || !idsByType[+t].includes(i)){ ok = false; break; }
+      cur[+t] = i;
+    }
+    if (ok && Object.keys(cur).length) starts.push(cur);
+  }
+
+  const K = 400;
+  let beam = [Object.assign(evalTot(Object.assign({}, start)),
+                            {picks: Object.entries(fixed).map(([t, i]) => [+t, +i])})];
+  for (const t of open){
+    const pool = pools[t];
+    if (!pool.length) continue;
+    const next = [];
+    for (const b of beam){
+      for (const cand of pool){
+        next.push(Object.assign(evalTot(addTotals(b.tot, cand.c)),
+                                {picks: b.picks.concat([[t, cand.i]])}));
+      }
+    }
+    for (const n of next) n.key = buildKey(n);
+    next.sort((a, b) => b.key - a.key);
+    beam = next.slice(0, K);
+  }
+  let bestBeam = null;
+  for (const b of beam){
+    const build = Object.assign({}, fixed);
+    for (const [t, id] of b.picks) build[t] = id;
+    const e = evalBuild(build);
+    if (!bestBeam || cmpBuild(e, bestBeam) > 0) bestBeam = e;
+  }
+  if (bestBeam) starts.push(bestBeam.build);
+
+  const climb = seed => {
+    const build = Object.assign({}, seed);
+    let cur = evalBuild(build);
+    for (let pass = 0; pass < 8; pass++){
+      searchPasses++;
+      let improved = false;
+      for (const t of open){
+        const curC = build[t] != null ? getC(build[t]) : null;
+        const base = curC ? subTotals(cur.tot, curC) : cur.tot;
+        const curSet = setBonusComp(build);
+        const hasSet = Object.values(build).some(i => ITEMS[i] && ITEMS[i].sid);
+        let bestI = build[t], bestE = cur;
+        for (const i of idsByType[t]){
+          if (i === build[t]) continue;
+          const tot = addTotals(base, getC(i));
+          if (hasSet || (ITEMS[i] && ITEMS[i].sid)){
+            const nextBuild = Object.assign({}, build, {[t]: i});
+            const nextSet = setBonusComp(nextBuild);
+            for (const k in nextSet) tot[k] = (tot[k] || 0) + (nextSet[k] || 0) - (curSet[k] || 0);
+          }
+          const e = {tot, sf: shortfallTot(tot), sc: setScoreTot(tot, ref)};
+          if (cmpBuild(e, bestE) > 0){ bestE = e; bestI = i; }
+        }
+        if (bestI !== build[t]){
+          build[t] = bestI;
+          cur = bestE;
+          searchSwaps++;
+          improved = true;
+        }
+      }
+      if (!improved) break;
+    }
+    // Pairwise refinement over the strongest candidates in each slot.
+    const top = {};
+    for (const t of open){
+      const ids = rankedByType[t].slice(0, 6).map(r => r.i);
+      top[t] = ids.length ? ids : (build[t] != null ? [build[t]] : []);
+    }
+    let moved = true, guard = 0;
+    while (moved && guard++ < 2){
+      moved = false;
+      for (let a = 0; a < open.length; a++){
+        for (let b = a + 1; b < open.length; b++){
+          const ta = open[a], tb = open[b];
+          for (const ia of top[ta]){
+            for (const ib of top[tb]){
+              if (ia === build[ta] && ib === build[tb]) continue;
+              const e = evalBuild(Object.assign({}, build, {[ta]: ia, [tb]: ib}));
+              if (cmpBuild(e, cur) > 0){
+                build[ta] = ia; build[tb] = ib; cur = e;
+                searchSwaps++;
+                moved = true;
+              }
+            }
+          }
+        }
+      }
+    }
+    return evalBuild(build);
+  };
+
+  let best = null;
+  for (const s of starts){
+    const e = climb(s);
+    if (!best || cmpBuild(e, best) > 0) best = e;
+  }
+
+  // How long does this exact set stay the best one?  It becomes wearable at the
+  // highest item level in it, and stops being best at the first higher level
+  // where some newly unlocked single piece would improve the set.
+  const chosen = Object.keys(best.build).map(Number);
+  const low = chosen.length ? Math.max(...chosen.map(t => ITEMS[best.build[t]].l)) : 1;
+  let high = low, capped = false;
+  if (low >= MAX_ITEM_LEVEL){
+    capped = true;
+  } else {
+    let stop = false;
+    for (let lv = low + 1; lv <= MAX_ITEM_LEVEL && !stop; lv++){
+      for (const i of (ITEMS_BY_LEVEL[lv] || [])){
+        const it = ITEMS[i];
+        if (best.build[it.t] == null) continue;
+        if (!usable(it, sIdx)) continue;
+        if (state.excluded.has(i)) continue;
+        if (!sourceAllowed(it)) continue;
+        if (!passesFilters(it)) continue;
+        const e = evalBuild(Object.assign({}, best.build, {[it.t]: i}));
+        if (cmpBuild(e, best) > 0){ high = lv - 1; stop = true; break; }
+      }
+      if (!stop) high = lv;
+    }
+    if (high >= MAX_ITEM_LEVEL) capped = true;
+  }
+  state.buildRange = {low, high, capped};
+
+  state.slotRanges = {};
+  for (const t of chosen){
+    const it = ITEMS[best.build[t]];
+    let rep = null;
+    for (let lv = it.l + 1; lv <= MAX_ITEM_LEVEL && rep === null; lv++){
+      for (const i of (ITEMS_BY_LEVEL[lv] || [])){
+        const cand = ITEMS[i];
+        if (cand.t !== t || !usable(cand, sIdx)) continue;
+        if (state.excluded.has(i) || !passesFilters(cand)) continue;
+        if (!sourceAllowed(cand)) continue;
+        const e = evalBuild(Object.assign({}, best.build, {[t]: i}));
+        if (cmpBuild(e, best) > 0){ rep = lv; break; }
+      }
+    }
+    state.slotRanges[t] = rep;
+  }
+  finish(best);
+}
+
+$('school').onchange = e => {
+  state.schoolIndex = +e.target.value;
+  bumpRank();
+  syncBase(); renderList(); renderSlots(); renderTotals();
+};
+$('lvl').oninput = e => setLevel(+e.target.value);
+$('goal').value = state.goal;
+const applyGoal = e => {
+  if (e.target.value === state.goal) return;
+  state.goal = e.target.value;
+  bumpRank();
+  state.setScore = null;
+  renderList(); renderSlots(); renderTotals();
+};
+$('goal').onchange = applyGoal;
+$('goal').oninput = applyGoal;
+$('keep').value = state.keepPicks ? '1' : '0';
+$('keep').onchange = e => {
+  state.keepPicks = e.target.value === '1';
+  state.setScore = null;
+  renderTotals();
+};
+$('wbtn').onclick = () => $('drawer').classList.toggle('on');
+$('srcbtn').onclick = e => { e.stopPropagation(); $('srcpop').classList.toggle('on'); };
+$('srcAll').onclick = () => {
+  const visible = new Set(visibleSourceIndices());
+  state.srcState = SOURCES.map((_, i) => visible.has(i) ? 1 : 0);
+  applySources();
+};
+$('srcNone').onclick = () => { state.srcState = SOURCES.map(() => 0); applySources(); };
+if (document.addEventListener) {
+  document.addEventListener('click', e => {
+    const pop = $('srcpop');
+    if (pop.classList.contains('on') && !pop.contains(e.target) && e.target !== $('srcbtn')) {
+      pop.classList.remove('on');
+    }
+  });
+}
+$('bis').onclick = () => {
+  const btn = $('bis');
+  const label = btn.textContent;
+  btn.textContent = 'Searching...';
+  btn.disabled = true;
+  setTimeout(() => {
+    try { bestInSlot(); }
+    finally { btn.textContent = label; btn.disabled = false; }
+  }, 30);
+};
+function buildText(){
+  const s = SCHOOLS[state.schoolIndex];
+  const goal = state.goal === 'score' ? 'Balanced' : (GOALS[state.goal] ? GOALS[state.goal][1] : state.goal);
+  const lines = [`Wizard101 build - ${s} level ${state.level} (${goal})`];
+  if (state.buildRange) lines.push(rangeSentence(state.buildRange));
+  lines.push('');
+  for (let t = 0; t < TYPES.length; t++){
+    const idx = state.build[t];
+    const it = idx != null ? ITEMS[idx] : null;
+    lines.push(`${TYPES[t]}: ${it ? it.n : '-'}`);
+    if (it && state.useGems){
+      const used = chosenGemSlots(it, state.schoolIndex, state.gemAssign[t] || null);
+      const parts = [];
+      for (let k = 0; k < used.length; k++){
+        if (used[k]) parts.push(`${(it.so || [])[k]} socket: ${used[k].name}`);
+      }
+      if (parts.length) lines.push(`  Gems: ${parts.join('; ')}`);
+    }
+  }
+  const tot = displayTotals(state.build);
+  lines.push('');
+  if (state.pet?.enabled){
+    lines.push(`Pet: ${state.pet.name || 'Unnamed'}`);
+  }
+  lines.push(`Damage ${Math.round(tot.comp.d)}% | Resist ${Math.round(tot.comp.r)}% | ` +
+             `Health ${Math.round(tot.comp.hp).toLocaleString()} | Power pips ${Math.round(tot.comp.pp)}% | ` +
+             `Shadow pip ${Math.round(tot.comp.sp)} | Archmastery ${Math.round(tot.comp.am)} | ` +
+             `Energy ${Math.round(tot.comp.en)}`);
+  return lines.join('\n');
+}
+async function copyText(text){
+  if (navigator.clipboard && navigator.clipboard.writeText){
+    await navigator.clipboard.writeText(text);
+    return;
+  }
+  const ta = document.createElement('textarea');
+  ta.value = text;
+  ta.style.position = 'fixed';
+  ta.style.opacity = '0';
+  document.body.appendChild(ta);
+  ta.select();
+  document.execCommand('copy');
+  document.body.removeChild(ta);
+}
+function setupText(){
+  return JSON.stringify({
+    kind: 'w101-setup',
+    v: 2,
+    copiedAt: new Date().toISOString(),
+    buildStamp: DATA.generated,
+    school: SCHOOLS[state.schoolIndex],
+    level: state.level,
+    goal: state.goal,
+    goalLabel: state.goal === 'score' ? 'Balanced (weights)'
+      : (GOALS[state.goal] ? GOALS[state.goal][1] : state.goal),
+    goalUI: (typeof document !== 'undefined' && document.getElementById('goal'))
+      ? document.getElementById('goal').value : null,
+    keepPicks: state.keepPicks,
+    order: state.order,
+    enabled: Object.fromEntries(PRIORITY_DEFS.map(([k]) => [k, state.enabled[k] !== false])),
+    weights: state.weights,
+    caps: state.caps,
+    mins: state.mins,
+    filters: state.filters,
+    srcOn: state.srcOn,
+    srcState: state.srcState,
+    srcNames: (DATA.sources || []),
+    useGems: state.useGems,
+    autoGems: state.autoGems,
+    showGems: state.showGems,
+    usePins: state.usePins,
+    autoPins: state.autoPins,
+    showPins: state.showPins,
+    pet: state.pet
+  }, null, 1);
+}
+$('copySetup').onclick = async () => {
+  const btn = $('copySetup');
+  try {
+    await copyText(setupText());
+    btn.textContent = 'Copied setup';
+  } catch (e) {
+    btn.textContent = 'Copy failed';
+  }
+  setTimeout(() => { btn.textContent = 'Copy setup'; }, 1600);
+};
+$('pasteSetup').onclick = () => {
+  const raw = prompt('Paste a Wizard101 setup JSON:');
+  if (!raw) return;
+  try {
+    const d = JSON.parse(raw);
+    if (d.kind && d.kind !== 'w101-setup') throw new Error('wrong kind');
+    if (d.school && SCHOOLS.includes(d.school)) state.schoolIndex = SCHOOLS.indexOf(d.school);
+    if (Number.isFinite(+d.level)) state.level = Math.max(1, Math.min(MAX_LEVEL, +d.level));
+    if (d.goal) state.goal = d.goal;
+    if (typeof d.keepPicks === 'boolean') state.keepPicks = d.keepPicks;
+    if (Array.isArray(d.order) && d.order.length) state.order = d.order.slice();
+    if (d.enabled && typeof d.enabled === 'object') state.enabled = Object.assign({}, d.enabled);
+    if (d.caps && typeof d.caps === 'object') state.caps = Object.assign({}, state.caps, d.caps);
+    if (d.mins && typeof d.mins === 'object') state.mins = Object.assign({}, state.mins, d.mins);
+    if (d.filters && typeof d.filters === 'object') state.filters = Object.assign({}, state.filters, d.filters);
+    const savedState = normalizeSourceArray(d.srcState);
+    const savedOn = normalizeSourceArray(d.srcOn);
+    if (Array.isArray(savedState) && savedState.length === SOURCES.length){
+      state.srcState = savedState.map(v => v === 1 ? 1 : (v === -1 ? -1 : 0));
+    } else if (Array.isArray(savedOn) && savedOn.length === SOURCES.length){
+      state.srcState = savedOn.map(v => v ? 1 : -1);
+    }
+    rebuildSourceMasks();
+    if (typeof d.useGems === 'boolean') state.useGems = d.useGems;
+    if (typeof d.autoGems === 'boolean') state.autoGems = d.autoGems;
+    if (typeof d.showGems === 'boolean') state.showGems = d.showGems;
+    if (typeof d.usePins === 'boolean') state.usePins = d.usePins;
+    if (typeof d.autoPins === 'boolean') state.autoPins = d.autoPins;
+    if (typeof d.showPins === 'boolean') state.showPins = d.showPins;
+    if (d.pet) state.pet = normalizePet(d.pet);
+    state.gemAssign = {};
+    state.pinAssign = {};
+    refreshWeights();
+    saveState();
+    if (typeof location !== 'undefined' && location.reload) location.reload();
+    else { renderSlots(); renderTotals(); }
+  } catch (e) {
+    alert('That does not look like a Wizard101 setup JSON.');
+  }
+};
+
+$('copyBuild').onclick = async () => {
+  const btn = $('copyBuild');
+  const text = buildText();
+  try {
+    if (navigator.clipboard && navigator.clipboard.writeText){
+      await navigator.clipboard.writeText(text);
+    } else {
+      throw new Error('no clipboard');
+    }
+    btn.textContent = 'Copied';
+  } catch (e) {
+    btn.textContent = 'Copy failed';
+  }
+  setTimeout(() => { btn.textContent = 'Copy build'; }, 1500);
+};
+
+$('clear').onclick = () => {
+  state.build = {}; state.buildRange = null; state.setScore = null;
+  state.gemAssign = {}; state.pinAssign = {};
+  renderSlots(); renderTotals();
+};
+if ($('resetSaved')) $('resetSaved').onclick = () => {
+  try { localStorage.removeItem(SAVE_KEY); } catch (e) {}
+  if (typeof location !== 'undefined') location.reload();
+};
+
+function setHeaderHeight(){
+  if (typeof document === 'undefined' || !document.querySelector) return;
+  const h = document.querySelector('header');
+  if (!h) return;
+  document.documentElement.style.setProperty('--hh', h.offsetHeight + 'px');
+}
+
+restoreState();
+buildHeader();
+if ($('resetSaved')) $('resetSaved').onclick = () => {
+  try { localStorage.removeItem(SAVE_KEY); } catch (e) {}
+  if (typeof location !== 'undefined') location.reload();
+};
+function syncHeaderControls(){
+  const goal = $('goal'); if (goal) goal.value = state.goal;
+  const lvl = $('lvl'); if (lvl) lvl.value = state.level;
+  const keep = $('keep'); if (keep) keep.value = state.keepPicks ? '1' : '0';
+  const school = $('school'); if (school) school.value = String(state.schoolIndex);
+}
+syncHeaderControls();
+setHeaderHeight();
+if (typeof window !== 'undefined' && window.addEventListener) {
+  window.addEventListener('resize', setHeaderHeight);
+  window.addEventListener('load', setHeaderHeight);
+}
+
+// v3 pet editor and view controls
+if ($('petEnabled')){
+  $('petEnabled').onchange = e => {
+    state.pet.enabled = e.target.checked;
+    renderPetUI(); renderTotals();
+  };
+  if ($('petToggle')) $('petToggle').onclick = () => {
+    state.pet.collapsed = !state.pet.collapsed;
+    renderPetUI(); scheduleSave();
+  };
+  if ($('mountPick')){
+    $('mountPick').onchange = e => {
+      const found = mountById(e.target.value);
+      state.mount = found ? found.id : null;
+      state.mountEnabled = !!found;
+      renderMountUI(); renderTotals(); scheduleSave();
+    };
+    $('mountEnabled').onchange = e => {
+      state.mountEnabled = e.target.checked;
+      renderTotals(); scheduleSave();
+    };
+  }
+  if ($('petSpecies')) $('petSpecies').onchange = e => {
+    const name = (e.target.value || '').trim();
+    const found = (DATA.petNames || []).find(p => p.n.toLowerCase() === name.toLowerCase());
+    state.pet.species = found ? found.n : name;
+    state.pet.name = state.pet.species;
+    const pet = selectedPet();
+    if (pet){
+      const caps = petAttrCaps();
+      state.pet.attributes = {str:caps.str, int:caps.int, agi:caps.agi, wil:caps.wil, pow:caps.pow};
+      const valid = new Set(petTalentChoices().map(t => Number(t.id)));
+      state.pet.talentIds = state.pet.talentIds.map(id => valid.has(Number(id)) ? id : 0);
+    }
+    renderPetUI(); renderTotals(); scheduleSave();
+  };
+  $('petAddTalent').onclick = () => {
+    state.pet.bonuses.push({ name:'', stat:'hp', school:'Any', value:0 });
+    renderPetUI(); renderTotals(); scheduleSave();
+  };
+  const petInput = e => {
+    const row = e.target.closest('.talentrow');
+    if (!row) return;
+    const i = +row.dataset.i, f = e.target.dataset.pf;
+    if (!state.pet.bonuses[i] || !f) return;
+    state.pet.bonuses[i][f] = f === 'value' ? (Number(e.target.value) || 0) : e.target.value;
+    $('petsummary').textContent = petSummary();
+    renderTotals();
+  };
+  $('pettalents').addEventListener('input', petInput);
+  $('pettalents').addEventListener('change', petInput);
+  $('pettalents').addEventListener('click', e => {
+    const b = e.target.closest('[data-petremove]');
+    if (!b) return;
+    const row = b.closest('.talentrow');
+    if (!row) return;
+    state.pet.bonuses.splice(+row.dataset.i, 1);
+    renderPetUI(); renderTotals();
+  });
+}
+document.querySelectorAll('.viewtab').forEach(b => b.onclick = () => setView(b.dataset.view));
+if ($('charPrev')) $('charPrev').onclick = () => { charPage = (charPage + CHAR_PAGES.length - 1) % CHAR_PAGES.length; renderCharacter(); };
+if ($('charNext')) $('charNext').onclick = () => { charPage = (charPage + 1) % CHAR_PAGES.length; renderCharacter(); };
+renderPetUI();
+renderMountUI();
+renderList();
+renderSlots();
+renderTotals();
+if (typeof location !== 'undefined' && (location.hash === '#character' || location.search.includes('view=character'))) setView('character');
+</script>
+</body>
+</html>

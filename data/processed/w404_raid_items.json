@@ -1,0 +1,8218 @@
+{
+ "source": "Wizard404 local catalog / wiki_sources source mask",
+ "source_bit": 10,
+ "source_name": "Raid",
+ "count": 821,
+ "items": [
+  {
+   "tid": 1569119,
+   "n": "Balanced Conical of The Void (Level 150+)",
+   "l": 150,
+   "t": 0,
+   "s": 6,
+   "src": 1026,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1569120,
+   "n": "Deadly Conical of The Void (Level 150+)",
+   "l": 150,
+   "t": 0,
+   "s": 5,
+   "src": 1026,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1569121,
+   "n": "Fiery Conical of The Void (Level 150+)",
+   "l": 150,
+   "t": 0,
+   "s": 0,
+   "src": 1026,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1569122,
+   "n": "Frigid Conical of The Void (Level 150+)",
+   "l": 150,
+   "t": 0,
+   "s": 1,
+   "src": 1026,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1569123,
+   "n": "Lively Conical of The Void (Level 150+)",
+   "l": 150,
+   "t": 0,
+   "s": 4,
+   "src": 1026,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1569124,
+   "n": "Mythic Conical of The Void (Level 150+)",
+   "l": 150,
+   "t": 0,
+   "s": 3,
+   "src": 1026,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1569125,
+   "n": "Stormy Conical of The Void (Level 150+)",
+   "l": 150,
+   "t": 0,
+   "s": 2,
+   "src": 1026,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1588732,
+   "n": "Balanced Conical of The Void (Level 160+)",
+   "l": 160,
+   "t": 0,
+   "s": 6,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1588733,
+   "n": "Deadly Conical of The Void (Level 160+)",
+   "l": 160,
+   "t": 0,
+   "s": 5,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1588734,
+   "n": "Fiery Conical of The Void (Level 160+)",
+   "l": 160,
+   "t": 0,
+   "s": 0,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1588735,
+   "n": "Frigid Conical of The Void (Level 160+)",
+   "l": 160,
+   "t": 0,
+   "s": 1,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1614279,
+   "n": "Hunhau's Comet Helm (Level 160+)",
+   "l": 160,
+   "t": 0,
+   "s": 1,
+   "src": 1030,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1614282,
+   "n": "Hunhau's Crying Sky Helm (Level 160+)",
+   "l": 160,
+   "t": 0,
+   "s": 2,
+   "src": 1030,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1614281,
+   "n": "Hunhau's Heavenly Helm (Level 160+)",
+   "l": 160,
+   "t": 0,
+   "s": 3,
+   "src": 1030,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1614278,
+   "n": "Hunhau's Meteoric Helm (Level 160+)",
+   "l": 160,
+   "t": 0,
+   "s": 0,
+   "src": 1030,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1614277,
+   "n": "Hunhau's Singularity Helm (Level 160+)",
+   "l": 160,
+   "t": 0,
+   "s": 5,
+   "src": 1030,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1614276,
+   "n": "Hunhau's Vacuum Helm (Level 160+)",
+   "l": 160,
+   "t": 0,
+   "s": 6,
+   "src": 1030,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1614280,
+   "n": "Hunhau's Xenoform Helm (Level 160+)",
+   "l": 160,
+   "t": 0,
+   "s": 4,
+   "src": 1030,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1588736,
+   "n": "Lively Conical of The Void (Level 160+)",
+   "l": 160,
+   "t": 0,
+   "s": 4,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1588737,
+   "n": "Mythic Conical of The Void (Level 160+)",
+   "l": 160,
+   "t": 0,
+   "s": 3,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1588738,
+   "n": "Stormy Conical of The Void (Level 160+)",
+   "l": 160,
+   "t": 0,
+   "s": 2,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1605865,
+   "n": "Xibalba Comet Helm (Level 160+)",
+   "l": 160,
+   "t": 0,
+   "s": 1,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1605868,
+   "n": "Xibalba Crying Sky Helm (Level 160+)",
+   "l": 160,
+   "t": 0,
+   "s": 2,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1605867,
+   "n": "Xibalba Heavenly Helm (Level 160+)",
+   "l": 160,
+   "t": 0,
+   "s": 3,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1605864,
+   "n": "Xibalba Meteoric Helm (Level 160+)",
+   "l": 160,
+   "t": 0,
+   "s": 0,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1605863,
+   "n": "Xibalba Singularity Helm (Level 160+)",
+   "l": 160,
+   "t": 0,
+   "s": 5,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1605862,
+   "n": "Xibalba Vacuum Helm (Level 160+)",
+   "l": 160,
+   "t": 0,
+   "s": 6,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1605866,
+   "n": "Xibalba Xenoform Helm (Level 160+)",
+   "l": 160,
+   "t": 0,
+   "s": 4,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1693998,
+   "n": "Ardent Crimefighter's Hat (Level 170+)",
+   "l": 170,
+   "t": 0,
+   "s": 0,
+   "src": 1030,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1696019,
+   "n": "Ardent Private Eye's Hat (Level 170+)",
+   "l": 170,
+   "t": 0,
+   "s": 0,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1696001,
+   "n": "Clever Crimefighter's Hat (Level 170+)",
+   "l": 170,
+   "t": 0,
+   "s": 3,
+   "src": 1030,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1696022,
+   "n": "Clever Private Eye's Hat (Level 170+)",
+   "l": 170,
+   "t": 0,
+   "s": 3,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1693999,
+   "n": "Crafty Crimefighter's Hat (Level 170+)",
+   "l": 170,
+   "t": 0,
+   "s": 1,
+   "src": 1030,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1696020,
+   "n": "Crafty Private Eye's Hat (Level 170+)",
+   "l": 170,
+   "t": 0,
+   "s": 1,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1663365,
+   "n": "Daemonic Crown of Freezing (Level 170+)",
+   "l": 170,
+   "t": 0,
+   "s": 1,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1663366,
+   "n": "Daemonic Crown of Health (Level 170+)",
+   "l": 170,
+   "t": 0,
+   "s": 4,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1663367,
+   "n": "Daemonic Crown of Infamy (Level 170+)",
+   "l": 170,
+   "t": 0,
+   "s": 3,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1663364,
+   "n": "Daemonic Crown of Overheating (Level 170+)",
+   "l": 170,
+   "t": 0,
+   "s": 0,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1663363,
+   "n": "Daemonic Crown of Overwriting (Level 170+)",
+   "l": 170,
+   "t": 0,
+   "s": 5,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1663368,
+   "n": "Daemonic Crown of Surging (Level 170+)",
+   "l": 170,
+   "t": 0,
+   "s": 2,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1696000,
+   "n": "Dynamic Crimefighter's Hat (Level 170+)",
+   "l": 170,
+   "t": 0,
+   "s": 4,
+   "src": 1030,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1696021,
+   "n": "Dynamic Private Eye's Hat (Level 170+)",
+   "l": 170,
+   "t": 0,
+   "s": 4,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1693997,
+   "n": "Grave Crimefighter's Hat (Level 170+)",
+   "l": 170,
+   "t": 0,
+   "s": 5,
+   "src": 1030,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1696018,
+   "n": "Grave Private Eye's Hat (Level 170+)",
+   "l": 170,
+   "t": 0,
+   "s": 5,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1625792,
+   "n": "Hunhau's Comet Helm (Level 170+)",
+   "l": 170,
+   "t": 0,
+   "s": 1,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1625795,
+   "n": "Hunhau's Crying Sky Helm (Level 170+)",
+   "l": 170,
+   "t": 0,
+   "s": 2,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1625794,
+   "n": "Hunhau's Heavenly Helm (Level 170+)",
+   "l": 170,
+   "t": 0,
+   "s": 3,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1625791,
+   "n": "Hunhau's Meteoric Helm (Level 170+)",
+   "l": 170,
+   "t": 0,
+   "s": 0,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1625790,
+   "n": "Hunhau's Singularity Helm (Level 170+)",
+   "l": 170,
+   "t": 0,
+   "s": 5,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1625789,
+   "n": "Hunhau's Vacuum Helm (Level 170+)",
+   "l": 170,
+   "t": 0,
+   "s": 6,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1625793,
+   "n": "Hunhau's Xenoform Helm (Level 170+)",
+   "l": 170,
+   "t": 0,
+   "s": 4,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1693996,
+   "n": "Prudent Crimefighter's Hat (Level 170+)",
+   "l": 170,
+   "t": 0,
+   "s": 6,
+   "src": 1030,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1696017,
+   "n": "Prudent Private Eye's Hat (Level 170+)",
+   "l": 170,
+   "t": 0,
+   "s": 6,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1696002,
+   "n": "Shocking Crimefighter's Hat (Level 170+)",
+   "l": 170,
+   "t": 0,
+   "s": 2,
+   "src": 1030,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1696023,
+   "n": "Shocking Private Eye's Hat (Level 170+)",
+   "l": 170,
+   "t": 0,
+   "s": 2,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1663341,
+   "n": "Unreal Crown of Absurdity (Level 170+)",
+   "l": 170,
+   "t": 0,
+   "s": 6,
+   "src": 1030,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1663344,
+   "n": "Unreal Crown of Freezing (Level 170+)",
+   "l": 170,
+   "t": 0,
+   "s": 1,
+   "src": 1030,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1663345,
+   "n": "Unreal Crown of Health (Level 170+)",
+   "l": 170,
+   "t": 0,
+   "s": 4,
+   "src": 1030,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1663346,
+   "n": "Unreal Crown of Infamy (Level 170+)",
+   "l": 170,
+   "t": 0,
+   "s": 3,
+   "src": 1030,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1663343,
+   "n": "Unreal Crown of Overheating (Level 170+)",
+   "l": 170,
+   "t": 0,
+   "s": 0,
+   "src": 1030,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1663342,
+   "n": "Unreal Crown of Overwriting (Level 170+)",
+   "l": 170,
+   "t": 0,
+   "s": 5,
+   "src": 1030,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1663347,
+   "n": "Unreal Crown of Surging (Level 170+)",
+   "l": 170,
+   "t": 0,
+   "s": 2,
+   "src": 1030,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1625771,
+   "n": "Xibalba Comet Helm (Level 170+)",
+   "l": 170,
+   "t": 0,
+   "s": 1,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1625774,
+   "n": "Xibalba Crying Sky Helm (Level 170+)",
+   "l": 170,
+   "t": 0,
+   "s": 2,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1625773,
+   "n": "Xibalba Heavenly Helm (Level 170+)",
+   "l": 170,
+   "t": 0,
+   "s": 3,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1625770,
+   "n": "Xibalba Meteoric Helm (Level 170+)",
+   "l": 170,
+   "t": 0,
+   "s": 0,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1625769,
+   "n": "Xibalba Singularity Helm (Level 170+)",
+   "l": 170,
+   "t": 0,
+   "s": 5,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1625768,
+   "n": "Xibalba Vacuum Helm (Level 170+)",
+   "l": 170,
+   "t": 0,
+   "s": 6,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1625772,
+   "n": "Xibalba Xenoform Helm (Level 170+)",
+   "l": 170,
+   "t": 0,
+   "s": 4,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1712287,
+   "n": "Ardent Crimefighter's Hat (Level 180+)",
+   "l": 180,
+   "t": 0,
+   "s": 0,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1712308,
+   "n": "Ardent Private Eye's Hat (Level 180+)",
+   "l": 180,
+   "t": 0,
+   "s": 0,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1712290,
+   "n": "Clever Crimefighter's Hat (Level 180+)",
+   "l": 180,
+   "t": 0,
+   "s": 3,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1712311,
+   "n": "Clever Private Eye's Hat (Level 180+)",
+   "l": 180,
+   "t": 0,
+   "s": 3,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1712288,
+   "n": "Crafty Crimefighter's Hat (Level 180+)",
+   "l": 180,
+   "t": 0,
+   "s": 1,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1712309,
+   "n": "Crafty Private Eye's Hat (Level 180+)",
+   "l": 180,
+   "t": 0,
+   "s": 1,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1712289,
+   "n": "Dynamic Crimefighter's Hat (Level 180+)",
+   "l": 180,
+   "t": 0,
+   "s": 4,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1712310,
+   "n": "Dynamic Private Eye's Hat (Level 180+)",
+   "l": 180,
+   "t": 0,
+   "s": 4,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1739835,
+   "n": "Emblematic Hanami Menpo (Level 180+)",
+   "l": 180,
+   "t": 0,
+   "s": 3,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1739856,
+   "n": "Emblematic Sakura Menpo (Level 180+)",
+   "l": 180,
+   "t": 0,
+   "s": 3,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1739833,
+   "n": "Frozen Hanami Menpo (Level 180+)",
+   "l": 180,
+   "t": 0,
+   "s": 1,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1739854,
+   "n": "Frozen Sakura Menpo (Level 180+)",
+   "l": 180,
+   "t": 0,
+   "s": 1,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1712286,
+   "n": "Grave Crimefighter's Hat (Level 180+)",
+   "l": 180,
+   "t": 0,
+   "s": 5,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1712307,
+   "n": "Grave Private Eye's Hat (Level 180+)",
+   "l": 180,
+   "t": 0,
+   "s": 5,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1739830,
+   "n": "Peaceful Hanami Menpo (Level 180+)",
+   "l": 180,
+   "t": 0,
+   "s": 6,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1739851,
+   "n": "Peaceful Sakura Menpo (Level 180+)",
+   "l": 180,
+   "t": 0,
+   "s": 6,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1712285,
+   "n": "Prudent Crimefighter's Hat (Level 180+)",
+   "l": 180,
+   "t": 0,
+   "s": 6,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1712306,
+   "n": "Prudent Private Eye's Hat (Level 180+)",
+   "l": 180,
+   "t": 0,
+   "s": 6,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1739832,
+   "n": "Scorching Hanami Menpo (Level 180+)",
+   "l": 180,
+   "t": 0,
+   "s": 0,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1739853,
+   "n": "Scorching Sakura Menpo (Level 180+)",
+   "l": 180,
+   "t": 0,
+   "s": 0,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1712291,
+   "n": "Shocking Crimefighter's Hat (Level 180+)",
+   "l": 180,
+   "t": 0,
+   "s": 2,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1739836,
+   "n": "Shocking Hanami Menpo (Level 180+)",
+   "l": 180,
+   "t": 0,
+   "s": 2,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1712312,
+   "n": "Shocking Private Eye's Hat (Level 180+)",
+   "l": 180,
+   "t": 0,
+   "s": 2,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1739857,
+   "n": "Shocking Sakura Menpo (Level 180+)",
+   "l": 180,
+   "t": 0,
+   "s": 2,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1739834,
+   "n": "Vibrant Hanami Menpo (Level 180+)",
+   "l": 180,
+   "t": 0,
+   "s": 4,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1739855,
+   "n": "Vibrant Sakura Menpo (Level 180+)",
+   "l": 180,
+   "t": 0,
+   "s": 4,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1739831,
+   "n": "Withering Hanami Menpo (Level 180+)",
+   "l": 180,
+   "t": 0,
+   "s": 5,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1739852,
+   "n": "Withering Sakura Menpo (Level 180+)",
+   "l": 180,
+   "t": 0,
+   "s": 5,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1569126,
+   "n": "Balanced Robe of The Void (Level 150+)",
+   "l": 150,
+   "t": 1,
+   "s": 6,
+   "src": 1026,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1569127,
+   "n": "Deadly Robe of The Void (Level 150+)",
+   "l": 150,
+   "t": 1,
+   "s": 5,
+   "src": 1026,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1569128,
+   "n": "Fiery Robe of The Void (Level 150+)",
+   "l": 150,
+   "t": 1,
+   "s": 0,
+   "src": 1026,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1569129,
+   "n": "Frigid Robe of The Void (Level 150+)",
+   "l": 150,
+   "t": 1,
+   "s": 1,
+   "src": 1026,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1569130,
+   "n": "Lively Robe of The Void (Level 150+)",
+   "l": 150,
+   "t": 1,
+   "s": 4,
+   "src": 1026,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1569131,
+   "n": "Mythic Robe of The Void (Level 150+)",
+   "l": 150,
+   "t": 1,
+   "s": 3,
+   "src": 1026,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1569132,
+   "n": "Stormy Robe of The Void (Level 150+)",
+   "l": 150,
+   "t": 1,
+   "s": 2,
+   "src": 1026,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1588739,
+   "n": "Balanced Robe of The Void (Level 160+)",
+   "l": 160,
+   "t": 1,
+   "s": 6,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1588740,
+   "n": "Deadly Robe of The Void (Level 160+)",
+   "l": 160,
+   "t": 1,
+   "s": 5,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1588741,
+   "n": "Fiery Robe of The Void (Level 160+)",
+   "l": 160,
+   "t": 1,
+   "s": 0,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1588742,
+   "n": "Frigid Robe of The Void (Level 160+)",
+   "l": 160,
+   "t": 1,
+   "s": 1,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1614286,
+   "n": "Hunhau's Comet Mail (Level 160+)",
+   "l": 160,
+   "t": 1,
+   "s": 1,
+   "src": 1030,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1614289,
+   "n": "Hunhau's Crying Sky Mail (Level 160+)",
+   "l": 160,
+   "t": 1,
+   "s": 2,
+   "src": 1030,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1614288,
+   "n": "Hunhau's Heavenly Mail (Level 160+)",
+   "l": 160,
+   "t": 1,
+   "s": 3,
+   "src": 1030,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1614285,
+   "n": "Hunhau's Meteoric Mail (Level 160+)",
+   "l": 160,
+   "t": 1,
+   "s": 0,
+   "src": 1030,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1614284,
+   "n": "Hunhau's Singularity Mail (Level 160+)",
+   "l": 160,
+   "t": 1,
+   "s": 5,
+   "src": 1030,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1614283,
+   "n": "Hunhau's Vacuum Mail (Level 160+)",
+   "l": 160,
+   "t": 1,
+   "s": 6,
+   "src": 1030,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1614287,
+   "n": "Hunhau's Xenoform Mail (Level 160+)",
+   "l": 160,
+   "t": 1,
+   "s": 4,
+   "src": 1030,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1588743,
+   "n": "Lively Robe of The Void (Level 160+)",
+   "l": 160,
+   "t": 1,
+   "s": 4,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1588744,
+   "n": "Mythic Robe of The Void (Level 160+)",
+   "l": 160,
+   "t": 1,
+   "s": 3,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1588745,
+   "n": "Stormy Robe of The Void (Level 160+)",
+   "l": 160,
+   "t": 1,
+   "s": 2,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1605872,
+   "n": "Xibalba Comet Mail (Level 160+)",
+   "l": 160,
+   "t": 1,
+   "s": 1,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1605875,
+   "n": "Xibalba Crying Sky Mail (Level 160+)",
+   "l": 160,
+   "t": 1,
+   "s": 2,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1605874,
+   "n": "Xibalba Heavenly Mail (Level 160+)",
+   "l": 160,
+   "t": 1,
+   "s": 3,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1605871,
+   "n": "Xibalba Meteoric Mail (Level 160+)",
+   "l": 160,
+   "t": 1,
+   "s": 0,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1605870,
+   "n": "Xibalba Singularity Mail (Level 160+)",
+   "l": 160,
+   "t": 1,
+   "s": 5,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1605869,
+   "n": "Xibalba Vacuum Mail (Level 160+)",
+   "l": 160,
+   "t": 1,
+   "s": 6,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1605873,
+   "n": "Xibalba Xenoform Mail (Level 160+)",
+   "l": 160,
+   "t": 1,
+   "s": 4,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1696005,
+   "n": "Ardent Crimefighter's Coat (Level 170+)",
+   "l": 170,
+   "t": 1,
+   "s": 0,
+   "src": 1030,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1696026,
+   "n": "Ardent Private Eye's Coat (Level 170+)",
+   "l": 170,
+   "t": 1,
+   "s": 0,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1696008,
+   "n": "Clever Crimefighter's Coat (Level 170+)",
+   "l": 170,
+   "t": 1,
+   "s": 3,
+   "src": 1030,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1696029,
+   "n": "Clever Private Eye's Coat (Level 170+)",
+   "l": 170,
+   "t": 1,
+   "s": 3,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1696006,
+   "n": "Crafty Crimefighter's Coat (Level 170+)",
+   "l": 170,
+   "t": 1,
+   "s": 1,
+   "src": 1030,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1696027,
+   "n": "Crafty Private Eye's Coat (Level 170+)",
+   "l": 170,
+   "t": 1,
+   "s": 1,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1663372,
+   "n": "Daemonic Armor of Freezing (Level 170+)",
+   "l": 170,
+   "t": 1,
+   "s": 1,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1663373,
+   "n": "Daemonic Armor of Health (Level 170+)",
+   "l": 170,
+   "t": 1,
+   "s": 4,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1663374,
+   "n": "Daemonic Armor of Infamy (Level 170+)",
+   "l": 170,
+   "t": 1,
+   "s": 3,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1663371,
+   "n": "Daemonic Armor of Overheating (Level 170+)",
+   "l": 170,
+   "t": 1,
+   "s": 0,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1663370,
+   "n": "Daemonic Armor of Overwriting (Level 170+)",
+   "l": 170,
+   "t": 1,
+   "s": 5,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1663375,
+   "n": "Daemonic Armor of Surging (Level 170+)",
+   "l": 170,
+   "t": 1,
+   "s": 2,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1696007,
+   "n": "Dynamic Crimefighter's Coat (Level 170+)",
+   "l": 170,
+   "t": 1,
+   "s": 4,
+   "src": 1030,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1696028,
+   "n": "Dynamic Private Eye's Coat (Level 170+)",
+   "l": 170,
+   "t": 1,
+   "s": 4,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1696004,
+   "n": "Grave Crimefighter's Coat (Level 170+)",
+   "l": 170,
+   "t": 1,
+   "s": 5,
+   "src": 1030,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1696025,
+   "n": "Grave Private Eye's Coat (Level 170+)",
+   "l": 170,
+   "t": 1,
+   "s": 5,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1625799,
+   "n": "Hunhau's Comet Mail (Level 170+)",
+   "l": 170,
+   "t": 1,
+   "s": 1,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1625802,
+   "n": "Hunhau's Crying Sky Mail (Level 170+)",
+   "l": 170,
+   "t": 1,
+   "s": 2,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1625801,
+   "n": "Hunhau's Heavenly Mail (Level 170+)",
+   "l": 170,
+   "t": 1,
+   "s": 3,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1625798,
+   "n": "Hunhau's Meteoric Mail (Level 170+)",
+   "l": 170,
+   "t": 1,
+   "s": 0,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1625797,
+   "n": "Hunhau's Singularity Mail (Level 170+)",
+   "l": 170,
+   "t": 1,
+   "s": 5,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1625796,
+   "n": "Hunhau's Vacuum Mail (Level 170+)",
+   "l": 170,
+   "t": 1,
+   "s": 6,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1625800,
+   "n": "Hunhau's Xenoform Mail (Level 170+)",
+   "l": 170,
+   "t": 1,
+   "s": 4,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1696003,
+   "n": "Prudent Crimefighter's Coat (Level 170+)",
+   "l": 170,
+   "t": 1,
+   "s": 6,
+   "src": 1030,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1696024,
+   "n": "Prudent Private Eye's Coat (Level 170+)",
+   "l": 170,
+   "t": 1,
+   "s": 6,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1696009,
+   "n": "Shocking Crimefighter's Coat (Level 170+)",
+   "l": 170,
+   "t": 1,
+   "s": 2,
+   "src": 1030,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1696030,
+   "n": "Shocking Private Eye's Coat (Level 170+)",
+   "l": 170,
+   "t": 1,
+   "s": 2,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1663348,
+   "n": "Unreal Armor of Absurdity (Level 170+)",
+   "l": 170,
+   "t": 1,
+   "s": 6,
+   "src": 1030,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1663351,
+   "n": "Unreal Armor of Freezing (Level 170+)",
+   "l": 170,
+   "t": 1,
+   "s": 1,
+   "src": 1030,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1663352,
+   "n": "Unreal Armor of Health (Level 170+)",
+   "l": 170,
+   "t": 1,
+   "s": 4,
+   "src": 1030,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1663353,
+   "n": "Unreal Armor of Infamy (Level 170+)",
+   "l": 170,
+   "t": 1,
+   "s": 3,
+   "src": 1030,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1663350,
+   "n": "Unreal Armor of Overheating (Level 170+)",
+   "l": 170,
+   "t": 1,
+   "s": 0,
+   "src": 1030,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1663349,
+   "n": "Unreal Armor of Overwriting (Level 170+)",
+   "l": 170,
+   "t": 1,
+   "s": 5,
+   "src": 1030,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1663354,
+   "n": "Unreal Armor of Surging (Level 170+)",
+   "l": 170,
+   "t": 1,
+   "s": 2,
+   "src": 1030,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1625778,
+   "n": "Xibalba Comet Mail (Level 170+)",
+   "l": 170,
+   "t": 1,
+   "s": 1,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1625781,
+   "n": "Xibalba Crying Sky Mail (Level 170+)",
+   "l": 170,
+   "t": 1,
+   "s": 2,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1625780,
+   "n": "Xibalba Heavenly Mail (Level 170+)",
+   "l": 170,
+   "t": 1,
+   "s": 3,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1625777,
+   "n": "Xibalba Meteoric Mail (Level 170+)",
+   "l": 170,
+   "t": 1,
+   "s": 0,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1625776,
+   "n": "Xibalba Singularity Mail (Level 170+)",
+   "l": 170,
+   "t": 1,
+   "s": 5,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1625775,
+   "n": "Xibalba Vacuum Mail (Level 170+)",
+   "l": 170,
+   "t": 1,
+   "s": 6,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1625779,
+   "n": "Xibalba Xenoform Mail (Level 170+)",
+   "l": 170,
+   "t": 1,
+   "s": 4,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1712294,
+   "n": "Ardent Crimefighter's Coat (Level 180+)",
+   "l": 180,
+   "t": 1,
+   "s": 0,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1712315,
+   "n": "Ardent Private Eye's Coat (Level 180+)",
+   "l": 180,
+   "t": 1,
+   "s": 0,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1712297,
+   "n": "Clever Crimefighter's Coat (Level 180+)",
+   "l": 180,
+   "t": 1,
+   "s": 3,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1712318,
+   "n": "Clever Private Eye's Coat (Level 180+)",
+   "l": 180,
+   "t": 1,
+   "s": 3,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1712295,
+   "n": "Crafty Crimefighter's Coat (Level 180+)",
+   "l": 180,
+   "t": 1,
+   "s": 1,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1712316,
+   "n": "Crafty Private Eye's Coat (Level 180+)",
+   "l": 180,
+   "t": 1,
+   "s": 1,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1712296,
+   "n": "Dynamic Crimefighter's Coat (Level 180+)",
+   "l": 180,
+   "t": 1,
+   "s": 4,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1712317,
+   "n": "Dynamic Private Eye's Coat (Level 180+)",
+   "l": 180,
+   "t": 1,
+   "s": 4,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1739842,
+   "n": "Emblematic Hanami Katchu (Level 180+)",
+   "l": 180,
+   "t": 1,
+   "s": 3,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1739863,
+   "n": "Emblematic Sakura Katchu (Level 180+)",
+   "l": 180,
+   "t": 1,
+   "s": 3,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1739840,
+   "n": "Frozen Hanami Katchu (Level 180+)",
+   "l": 180,
+   "t": 1,
+   "s": 1,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1739861,
+   "n": "Frozen Sakura Katchu (Level 180+)",
+   "l": 180,
+   "t": 1,
+   "s": 1,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1712293,
+   "n": "Grave Crimefighter's Coat (Level 180+)",
+   "l": 180,
+   "t": 1,
+   "s": 5,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1712314,
+   "n": "Grave Private Eye's Coat (Level 180+)",
+   "l": 180,
+   "t": 1,
+   "s": 5,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1739837,
+   "n": "Peaceful Hanami Katchu (Level 180+)",
+   "l": 180,
+   "t": 1,
+   "s": 6,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1739858,
+   "n": "Peaceful Sakura Katchu (Level 180+)",
+   "l": 180,
+   "t": 1,
+   "s": 6,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1712292,
+   "n": "Prudent Crimefighter's Coat (Level 180+)",
+   "l": 180,
+   "t": 1,
+   "s": 6,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1712313,
+   "n": "Prudent Private Eye's Coat (Level 180+)",
+   "l": 180,
+   "t": 1,
+   "s": 6,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1739839,
+   "n": "Scorching Hanami Katchu (Level 180+)",
+   "l": 180,
+   "t": 1,
+   "s": 0,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1739860,
+   "n": "Scorching Sakura Katchu (Level 180+)",
+   "l": 180,
+   "t": 1,
+   "s": 0,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1712298,
+   "n": "Shocking Crimefighter's Coat (Level 180+)",
+   "l": 180,
+   "t": 1,
+   "s": 2,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1739843,
+   "n": "Shocking Hanami Katchu (Level 180+)",
+   "l": 180,
+   "t": 1,
+   "s": 2,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1712319,
+   "n": "Shocking Private Eye's Coat (Level 180+)",
+   "l": 180,
+   "t": 1,
+   "s": 2,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1739864,
+   "n": "Shocking Sakura Katchu (Level 180+)",
+   "l": 180,
+   "t": 1,
+   "s": 2,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1739841,
+   "n": "Vibrant Hanami Katchu (Level 180+)",
+   "l": 180,
+   "t": 1,
+   "s": 4,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1739862,
+   "n": "Vibrant Sakura Katchu (Level 180+)",
+   "l": 180,
+   "t": 1,
+   "s": 4,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1739838,
+   "n": "Withering Hanami Katchu (Level 180+)",
+   "l": 180,
+   "t": 1,
+   "s": 5,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1739859,
+   "n": "Withering Sakura Katchu (Level 180+)",
+   "l": 180,
+   "t": 1,
+   "s": 5,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1569133,
+   "n": "Balanced Boots of The Void (Level 150+)",
+   "l": 150,
+   "t": 2,
+   "s": 6,
+   "src": 1026,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1569134,
+   "n": "Deadly Boots of The Void (Level 150+)",
+   "l": 150,
+   "t": 2,
+   "s": 5,
+   "src": 1026,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1569135,
+   "n": "Fiery Boots of The Void (Level 150+)",
+   "l": 150,
+   "t": 2,
+   "s": 0,
+   "src": 1026,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1569136,
+   "n": "Frigid Boots of The Void (Level 150+)",
+   "l": 150,
+   "t": 2,
+   "s": 1,
+   "src": 1026,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1569137,
+   "n": "Lively Boots of The Void (Level 150+)",
+   "l": 150,
+   "t": 2,
+   "s": 4,
+   "src": 1026,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1569138,
+   "n": "Mythic Boots of The Void (Level 150+)",
+   "l": 150,
+   "t": 2,
+   "s": 3,
+   "src": 1026,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1569139,
+   "n": "Stormy Boots of The Void (Level 150+)",
+   "l": 150,
+   "t": 2,
+   "s": 2,
+   "src": 1026,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1588746,
+   "n": "Balanced Boots of The Void (Level 160+)",
+   "l": 160,
+   "t": 2,
+   "s": 6,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1588747,
+   "n": "Deadly Boots of The Void (Level 160+)",
+   "l": 160,
+   "t": 2,
+   "s": 5,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1588748,
+   "n": "Fiery Boots of The Void (Level 160+)",
+   "l": 160,
+   "t": 2,
+   "s": 0,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1588749,
+   "n": "Frigid Boots of The Void (Level 160+)",
+   "l": 160,
+   "t": 2,
+   "s": 1,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1614293,
+   "n": "Hunhau's Comet Boots (Level 160+)",
+   "l": 160,
+   "t": 2,
+   "s": 1,
+   "src": 1030,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1614296,
+   "n": "Hunhau's Crying Sky Boots (Level 160+)",
+   "l": 160,
+   "t": 2,
+   "s": 2,
+   "src": 1030,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1614295,
+   "n": "Hunhau's Heavenly Boots (Level 160+)",
+   "l": 160,
+   "t": 2,
+   "s": 3,
+   "src": 1030,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1614292,
+   "n": "Hunhau's Meteoric Boots (Level 160+)",
+   "l": 160,
+   "t": 2,
+   "s": 0,
+   "src": 1030,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1614291,
+   "n": "Hunhau's Singularity Boots (Level 160+)",
+   "l": 160,
+   "t": 2,
+   "s": 5,
+   "src": 1030,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1614290,
+   "n": "Hunhau's Vacuum Boots (Level 160+)",
+   "l": 160,
+   "t": 2,
+   "s": 6,
+   "src": 1030,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1614294,
+   "n": "Hunhau's Xenoform Boots (Level 160+)",
+   "l": 160,
+   "t": 2,
+   "s": 4,
+   "src": 1030,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1588750,
+   "n": "Lively Boots of The Void (Level 160+)",
+   "l": 160,
+   "t": 2,
+   "s": 4,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1588751,
+   "n": "Mythic Boots of The Void (Level 160+)",
+   "l": 160,
+   "t": 2,
+   "s": 3,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1588752,
+   "n": "Stormy Boots of The Void (Level 160+)",
+   "l": 160,
+   "t": 2,
+   "s": 2,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1605879,
+   "n": "Xibalba Comet Boots (Level 160+)",
+   "l": 160,
+   "t": 2,
+   "s": 1,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1605882,
+   "n": "Xibalba Crying Sky Boots (Level 160+)",
+   "l": 160,
+   "t": 2,
+   "s": 2,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1605881,
+   "n": "Xibalba Heavenly Boots (Level 160+)",
+   "l": 160,
+   "t": 2,
+   "s": 3,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1605878,
+   "n": "Xibalba Meteoric Boots (Level 160+)",
+   "l": 160,
+   "t": 2,
+   "s": 0,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1605877,
+   "n": "Xibalba Singularity Boots (Level 160+)",
+   "l": 160,
+   "t": 2,
+   "s": 5,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1605876,
+   "n": "Xibalba Vacuum Boots (Level 160+)",
+   "l": 160,
+   "t": 2,
+   "s": 6,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1605880,
+   "n": "Xibalba Xenoform Boots (Level 160+)",
+   "l": 160,
+   "t": 2,
+   "s": 4,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1696012,
+   "n": "Ardent Crimefighter's Shoes (Level 170+)",
+   "l": 170,
+   "t": 2,
+   "s": 0,
+   "src": 1030,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1696033,
+   "n": "Ardent Private Eye's Shoes (Level 170+)",
+   "l": 170,
+   "t": 2,
+   "s": 0,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1696015,
+   "n": "Clever Crimefighter's Shoes (Level 170+)",
+   "l": 170,
+   "t": 2,
+   "s": 3,
+   "src": 1030,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1696036,
+   "n": "Clever Private Eye's Shoes (Level 170+)",
+   "l": 170,
+   "t": 2,
+   "s": 3,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1696013,
+   "n": "Crafty Crimefighter's Shoes (Level 170+)",
+   "l": 170,
+   "t": 2,
+   "s": 1,
+   "src": 1030,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1696034,
+   "n": "Crafty Private Eye's Shoes (Level 170+)",
+   "l": 170,
+   "t": 2,
+   "s": 1,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1663379,
+   "n": "Daemonic Wraps of Freezing (Level 170+)",
+   "l": 170,
+   "t": 2,
+   "s": 1,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1663380,
+   "n": "Daemonic Wraps of Health (Level 170+)",
+   "l": 170,
+   "t": 2,
+   "s": 4,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1663381,
+   "n": "Daemonic Wraps of Infamy (Level 170+)",
+   "l": 170,
+   "t": 2,
+   "s": 3,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1663378,
+   "n": "Daemonic Wraps of Overheating (Level 170+)",
+   "l": 170,
+   "t": 2,
+   "s": 0,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1663377,
+   "n": "Daemonic Wraps of Overwriting (Level 170+)",
+   "l": 170,
+   "t": 2,
+   "s": 5,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1663382,
+   "n": "Daemonic Wraps of Surging (Level 170+)",
+   "l": 170,
+   "t": 2,
+   "s": 2,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1696014,
+   "n": "Dynamic Crimefighter's Shoes (Level 170+)",
+   "l": 170,
+   "t": 2,
+   "s": 4,
+   "src": 1030,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1696035,
+   "n": "Dynamic Private Eye's Shoes (Level 170+)",
+   "l": 170,
+   "t": 2,
+   "s": 4,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1696011,
+   "n": "Grave Crimefighter's Shoes (Level 170+)",
+   "l": 170,
+   "t": 2,
+   "s": 5,
+   "src": 1030,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1696032,
+   "n": "Grave Private Eye's Shoes (Level 170+)",
+   "l": 170,
+   "t": 2,
+   "s": 5,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1625806,
+   "n": "Hunhau's Comet Boots (Level 170+)",
+   "l": 170,
+   "t": 2,
+   "s": 1,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1625809,
+   "n": "Hunhau's Crying Sky Boots (Level 170+)",
+   "l": 170,
+   "t": 2,
+   "s": 2,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1625808,
+   "n": "Hunhau's Heavenly Boots (Level 170+)",
+   "l": 170,
+   "t": 2,
+   "s": 3,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1625805,
+   "n": "Hunhau's Meteoric Boots (Level 170+)",
+   "l": 170,
+   "t": 2,
+   "s": 0,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1625804,
+   "n": "Hunhau's Singularity Boots (Level 170+)",
+   "l": 170,
+   "t": 2,
+   "s": 5,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1625803,
+   "n": "Hunhau's Vacuum Boots (Level 170+)",
+   "l": 170,
+   "t": 2,
+   "s": 6,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1625807,
+   "n": "Hunhau's Xenoform Boots (Level 170+)",
+   "l": 170,
+   "t": 2,
+   "s": 4,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1696010,
+   "n": "Prudent Crimefighter's Shoes (Level 170+)",
+   "l": 170,
+   "t": 2,
+   "s": 6,
+   "src": 1030,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1696031,
+   "n": "Prudent Private Eye's Shoes (Level 170+)",
+   "l": 170,
+   "t": 2,
+   "s": 6,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1696016,
+   "n": "Shocking Crimefighter's Shoes (Level 170+)",
+   "l": 170,
+   "t": 2,
+   "s": 2,
+   "src": 1030,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1696037,
+   "n": "Shocking Private Eye's Shoes (Level 170+)",
+   "l": 170,
+   "t": 2,
+   "s": 2,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1663355,
+   "n": "Unreal Wraps of Absurdity (Level 170+)",
+   "l": 170,
+   "t": 2,
+   "s": 6,
+   "src": 1030,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1663358,
+   "n": "Unreal Wraps of Freezing (Level 170+)",
+   "l": 170,
+   "t": 2,
+   "s": 1,
+   "src": 1030,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1663359,
+   "n": "Unreal Wraps of Health (Level 170+)",
+   "l": 170,
+   "t": 2,
+   "s": 4,
+   "src": 1030,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1663360,
+   "n": "Unreal Wraps of Infamy (Level 170+)",
+   "l": 170,
+   "t": 2,
+   "s": 3,
+   "src": 1030,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1663357,
+   "n": "Unreal Wraps of Overheating (Level 170+)",
+   "l": 170,
+   "t": 2,
+   "s": 0,
+   "src": 1030,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1663356,
+   "n": "Unreal Wraps of Overwriting (Level 170+)",
+   "l": 170,
+   "t": 2,
+   "s": 5,
+   "src": 1030,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1663361,
+   "n": "Unreal Wraps of Surging (Level 170+)",
+   "l": 170,
+   "t": 2,
+   "s": 2,
+   "src": 1030,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1625785,
+   "n": "Xibalba Comet Boots (Level 170+)",
+   "l": 170,
+   "t": 2,
+   "s": 1,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1625788,
+   "n": "Xibalba Crying Sky Boots (Level 170+)",
+   "l": 170,
+   "t": 2,
+   "s": 2,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1625787,
+   "n": "Xibalba Heavenly Boots (Level 170+)",
+   "l": 170,
+   "t": 2,
+   "s": 3,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1625784,
+   "n": "Xibalba Meteoric Boots (Level 170+)",
+   "l": 170,
+   "t": 2,
+   "s": 0,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1625783,
+   "n": "Xibalba Singularity Boots (Level 170+)",
+   "l": 170,
+   "t": 2,
+   "s": 5,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1625782,
+   "n": "Xibalba Vacuum Boots (Level 170+)",
+   "l": 170,
+   "t": 2,
+   "s": 6,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1625786,
+   "n": "Xibalba Xenoform Boots (Level 170+)",
+   "l": 170,
+   "t": 2,
+   "s": 4,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1712301,
+   "n": "Ardent Crimefighter's Shoes (Level 180+)",
+   "l": 180,
+   "t": 2,
+   "s": 0,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1712322,
+   "n": "Ardent Private Eye's Shoes (Level 180+)",
+   "l": 180,
+   "t": 2,
+   "s": 0,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1712304,
+   "n": "Clever Crimefighter's Shoes (Level 180+)",
+   "l": 180,
+   "t": 2,
+   "s": 3,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1712325,
+   "n": "Clever Private Eye's Shoes (Level 180+)",
+   "l": 180,
+   "t": 2,
+   "s": 3,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1712302,
+   "n": "Crafty Crimefighter's Shoes (Level 180+)",
+   "l": 180,
+   "t": 2,
+   "s": 1,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1712323,
+   "n": "Crafty Private Eye's Shoes (Level 180+)",
+   "l": 180,
+   "t": 2,
+   "s": 1,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1712303,
+   "n": "Dynamic Crimefighter's Shoes (Level 180+)",
+   "l": 180,
+   "t": 2,
+   "s": 4,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1712324,
+   "n": "Dynamic Private Eye's Shoes (Level 180+)",
+   "l": 180,
+   "t": 2,
+   "s": 4,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1739849,
+   "n": "Emblematic Hanami Waraji (Level 180+)",
+   "l": 180,
+   "t": 2,
+   "s": 3,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1739870,
+   "n": "Emblematic Sakura Waraji (Level 180+)",
+   "l": 180,
+   "t": 2,
+   "s": 3,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1739847,
+   "n": "Frozen Hanami Waraji (Level 180+)",
+   "l": 180,
+   "t": 2,
+   "s": 1,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1739868,
+   "n": "Frozen Sakura Waraji (Level 180+)",
+   "l": 180,
+   "t": 2,
+   "s": 1,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1712300,
+   "n": "Grave Crimefighter's Shoes (Level 180+)",
+   "l": 180,
+   "t": 2,
+   "s": 5,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1712321,
+   "n": "Grave Private Eye's Shoes (Level 180+)",
+   "l": 180,
+   "t": 2,
+   "s": 5,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1739844,
+   "n": "Peaceful Hanami Waraji (Level 180+)",
+   "l": 180,
+   "t": 2,
+   "s": 6,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1739865,
+   "n": "Peaceful Sakura Waraji (Level 180+)",
+   "l": 180,
+   "t": 2,
+   "s": 6,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1712299,
+   "n": "Prudent Crimefighter's Shoes (Level 180+)",
+   "l": 180,
+   "t": 2,
+   "s": 6,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1712320,
+   "n": "Prudent Private Eye's Shoes (Level 180+)",
+   "l": 180,
+   "t": 2,
+   "s": 6,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1739846,
+   "n": "Scorching Hanami Waraji (Level 180+)",
+   "l": 180,
+   "t": 2,
+   "s": 0,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1739867,
+   "n": "Scorching Sakura Waraji (Level 180+)",
+   "l": 180,
+   "t": 2,
+   "s": 0,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1712305,
+   "n": "Shocking Crimefighter's Shoes (Level 180+)",
+   "l": 180,
+   "t": 2,
+   "s": 2,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1739850,
+   "n": "Shocking Hanami Waraji (Level 180+)",
+   "l": 180,
+   "t": 2,
+   "s": 2,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1712326,
+   "n": "Shocking Private Eye's Shoes (Level 180+)",
+   "l": 180,
+   "t": 2,
+   "s": 2,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1739871,
+   "n": "Shocking Sakura Waraji (Level 180+)",
+   "l": 180,
+   "t": 2,
+   "s": 2,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1739848,
+   "n": "Vibrant Hanami Waraji (Level 180+)",
+   "l": 180,
+   "t": 2,
+   "s": 4,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1739869,
+   "n": "Vibrant Sakura Waraji (Level 180+)",
+   "l": 180,
+   "t": 2,
+   "s": 4,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1739845,
+   "n": "Withering Hanami Waraji (Level 180+)",
+   "l": 180,
+   "t": 2,
+   "s": 5,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1739866,
+   "n": "Withering Sakura Waraji (Level 180+)",
+   "l": 180,
+   "t": 2,
+   "s": 5,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1569196,
+   "n": "Nullity's Balanced Blade (Level 150+)",
+   "l": 150,
+   "t": 3,
+   "s": 6,
+   "src": 1026,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1569197,
+   "n": "Nullity's Deadly Blade (Level 150+)",
+   "l": 150,
+   "t": 3,
+   "s": 5,
+   "src": 1026,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1569198,
+   "n": "Nullity's Fiery Blade (Level 150+)",
+   "l": 150,
+   "t": 3,
+   "s": 0,
+   "src": 1026,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1569199,
+   "n": "Nullity's Frigid Blade (Level 150+)",
+   "l": 150,
+   "t": 3,
+   "s": 1,
+   "src": 1026,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1569200,
+   "n": "Nullity's Lively Blade (Level 150+)",
+   "l": 150,
+   "t": 3,
+   "s": 4,
+   "src": 1026,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1569201,
+   "n": "Nullity's Mythic Blade (Level 150+)",
+   "l": 150,
+   "t": 3,
+   "s": 3,
+   "src": 1026,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1569202,
+   "n": "Nullity's Stormy Blade (Level 150+)",
+   "l": 150,
+   "t": 3,
+   "s": 2,
+   "src": 1026,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1569203,
+   "n": "The Void's Balanced Blade (Level 150+)",
+   "l": 150,
+   "t": 3,
+   "s": 6,
+   "src": 1026,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1569204,
+   "n": "The Void's Deadly Blade (Level 150+)",
+   "l": 150,
+   "t": 3,
+   "s": 5,
+   "src": 1026,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1569205,
+   "n": "The Void's Fiery Blade (Level 150+)",
+   "l": 150,
+   "t": 3,
+   "s": 0,
+   "src": 1026,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1569206,
+   "n": "The Void's Frigid Blade (Level 150+)",
+   "l": 150,
+   "t": 3,
+   "s": 1,
+   "src": 1026,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1569207,
+   "n": "The Void's Lively Blade (Level 150+)",
+   "l": 150,
+   "t": 3,
+   "s": 4,
+   "src": 1026,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1569208,
+   "n": "The Void's Mythic Blade (Level 150+)",
+   "l": 150,
+   "t": 3,
+   "s": 3,
+   "src": 1026,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1569209,
+   "n": "The Void's Stormy Blade (Level 150+)",
+   "l": 150,
+   "t": 3,
+   "s": 2,
+   "src": 1026,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1614251,
+   "n": "Hunhau's Comet Sword (Level 160+)",
+   "l": 160,
+   "t": 3,
+   "s": 1,
+   "src": 1030,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1614254,
+   "n": "Hunhau's Crying Sky Sword (Level 160+)",
+   "l": 160,
+   "t": 3,
+   "s": 2,
+   "src": 1030,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1614253,
+   "n": "Hunhau's Heavenly Sword (Level 160+)",
+   "l": 160,
+   "t": 3,
+   "s": 3,
+   "src": 1030,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1614250,
+   "n": "Hunhau's Meteoric Sword (Level 160+)",
+   "l": 160,
+   "t": 3,
+   "s": 0,
+   "src": 1030,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1614249,
+   "n": "Hunhau's Singularity Sword (Level 160+)",
+   "l": 160,
+   "t": 3,
+   "s": 5,
+   "src": 1030,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1614248,
+   "n": "Hunhau's Vacuum Sword (Level 160+)",
+   "l": 160,
+   "t": 3,
+   "s": 6,
+   "src": 1030,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1614252,
+   "n": "Hunhau's Xenoform Sword (Level 160+)",
+   "l": 160,
+   "t": 3,
+   "s": 4,
+   "src": 1030,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1588753,
+   "n": "Nullity's Balanced Blade (Level 160+)",
+   "l": 160,
+   "t": 3,
+   "s": 6,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1588754,
+   "n": "Nullity's Deadly Blade (Level 160+)",
+   "l": 160,
+   "t": 3,
+   "s": 5,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1588755,
+   "n": "Nullity's Fiery Blade (Level 160+)",
+   "l": 160,
+   "t": 3,
+   "s": 0,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1588756,
+   "n": "Nullity's Frigid Blade (Level 160+)",
+   "l": 160,
+   "t": 3,
+   "s": 1,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1588757,
+   "n": "Nullity's Lively Blade (Level 160+)",
+   "l": 160,
+   "t": 3,
+   "s": 4,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1588758,
+   "n": "Nullity's Mythic Blade (Level 160+)",
+   "l": 160,
+   "t": 3,
+   "s": 3,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1588759,
+   "n": "Nullity's Stormy Blade (Level 160+)",
+   "l": 160,
+   "t": 3,
+   "s": 2,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1588760,
+   "n": "The Void's Balanced Blade (Level 160+)",
+   "l": 160,
+   "t": 3,
+   "s": 6,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1588761,
+   "n": "The Void's Deadly Blade (Level 160+)",
+   "l": 160,
+   "t": 3,
+   "s": 5,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1588762,
+   "n": "The Void's Fiery Blade (Level 160+)",
+   "l": 160,
+   "t": 3,
+   "s": 0,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1588763,
+   "n": "The Void's Frigid Blade (Level 160+)",
+   "l": 160,
+   "t": 3,
+   "s": 1,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1588764,
+   "n": "The Void's Lively Blade (Level 160+)",
+   "l": 160,
+   "t": 3,
+   "s": 4,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1588765,
+   "n": "The Void's Mythic Blade (Level 160+)",
+   "l": 160,
+   "t": 3,
+   "s": 3,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1588766,
+   "n": "The Void's Stormy Blade (Level 160+)",
+   "l": 160,
+   "t": 3,
+   "s": 2,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1605886,
+   "n": "Xibalba Comet Sword (Level 160+)",
+   "l": 160,
+   "t": 3,
+   "s": 1,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1605889,
+   "n": "Xibalba Crying Sky Sword (Level 160+)",
+   "l": 160,
+   "t": 3,
+   "s": 2,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1605888,
+   "n": "Xibalba Heavenly Sword (Level 160+)",
+   "l": 160,
+   "t": 3,
+   "s": 3,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1605885,
+   "n": "Xibalba Meteoric Sword (Level 160+)",
+   "l": 160,
+   "t": 3,
+   "s": 0,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1605884,
+   "n": "Xibalba Singularity Sword (Level 160+)",
+   "l": 160,
+   "t": 3,
+   "s": 5,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1605883,
+   "n": "Xibalba Vacuum Sword (Level 160+)",
+   "l": 160,
+   "t": 3,
+   "s": 6,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1605887,
+   "n": "Xibalba Xenoform Sword (Level 160+)",
+   "l": 160,
+   "t": 3,
+   "s": 4,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1696103,
+   "n": "Ardent Attunement Rod (Level 170+)",
+   "l": 170,
+   "t": 3,
+   "s": 0,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1696096,
+   "n": "Ardent Attunement Staff (Level 170+)",
+   "l": 170,
+   "t": 3,
+   "s": 0,
+   "src": 1030,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1696106,
+   "n": "Clever Attunement Rod (Level 170+)",
+   "l": 170,
+   "t": 3,
+   "s": 3,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1696099,
+   "n": "Clever Attunement Staff (Level 170+)",
+   "l": 170,
+   "t": 3,
+   "s": 3,
+   "src": 1030,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1696104,
+   "n": "Crafty Attunement Rod (Level 170+)",
+   "l": 170,
+   "t": 3,
+   "s": 1,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1696097,
+   "n": "Crafty Attunement Staff (Level 170+)",
+   "l": 170,
+   "t": 3,
+   "s": 1,
+   "src": 1030,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1663281,
+   "n": "Daemonic Staff of Freezing (Level 170+)",
+   "l": 170,
+   "t": 3,
+   "s": 1,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1663282,
+   "n": "Daemonic Staff of Health (Level 170+)",
+   "l": 170,
+   "t": 3,
+   "s": 4,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1663283,
+   "n": "Daemonic Staff of Infamy (Level 170+)",
+   "l": 170,
+   "t": 3,
+   "s": 3,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1663280,
+   "n": "Daemonic Staff of Overheating (Level 170+)",
+   "l": 170,
+   "t": 3,
+   "s": 0,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1663279,
+   "n": "Daemonic Staff of Overwriting (Level 170+)",
+   "l": 170,
+   "t": 3,
+   "s": 5,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1663284,
+   "n": "Daemonic Staff of Surging (Level 170+)",
+   "l": 170,
+   "t": 3,
+   "s": 2,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1696105,
+   "n": "Dynamic Attunement Rod (Level 170+)",
+   "l": 170,
+   "t": 3,
+   "s": 4,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1696098,
+   "n": "Dynamic Attunement Staff (Level 170+)",
+   "l": 170,
+   "t": 3,
+   "s": 4,
+   "src": 1030,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1696102,
+   "n": "Grave Attunement Rod (Level 170+)",
+   "l": 170,
+   "t": 3,
+   "s": 5,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1696095,
+   "n": "Grave Attunement Staff (Level 170+)",
+   "l": 170,
+   "t": 3,
+   "s": 5,
+   "src": 1030,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1625849,
+   "n": "Hunhau's Comet Sword (Level 170+)",
+   "l": 170,
+   "t": 3,
+   "s": 1,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1625852,
+   "n": "Hunhau's Crying Sky Sword (Level 170+)",
+   "l": 170,
+   "t": 3,
+   "s": 2,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1625851,
+   "n": "Hunhau's Heavenly Sword (Level 170+)",
+   "l": 170,
+   "t": 3,
+   "s": 3,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1625848,
+   "n": "Hunhau's Meteoric Sword (Level 170+)",
+   "l": 170,
+   "t": 3,
+   "s": 0,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1625847,
+   "n": "Hunhau's Singularity Sword (Level 170+)",
+   "l": 170,
+   "t": 3,
+   "s": 5,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1625846,
+   "n": "Hunhau's Vacuum Sword (Level 170+)",
+   "l": 170,
+   "t": 3,
+   "s": 6,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1625850,
+   "n": "Hunhau's Xenoform Sword (Level 170+)",
+   "l": 170,
+   "t": 3,
+   "s": 4,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1696101,
+   "n": "Prudent Attunement Rod (Level 170+)",
+   "l": 170,
+   "t": 3,
+   "s": 6,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1696094,
+   "n": "Prudent Attunement Staff (Level 170+)",
+   "l": 170,
+   "t": 3,
+   "s": 6,
+   "src": 1030,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1696107,
+   "n": "Shocking Attunement Rod (Level 170+)",
+   "l": 170,
+   "t": 3,
+   "s": 2,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1696100,
+   "n": "Shocking Attunement Staff (Level 170+)",
+   "l": 170,
+   "t": 3,
+   "s": 2,
+   "src": 1030,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1663274,
+   "n": "Unreal Staff of Freezing (Level 170+)",
+   "l": 170,
+   "t": 3,
+   "s": 1,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1663275,
+   "n": "Unreal Staff of Health (Level 170+)",
+   "l": 170,
+   "t": 3,
+   "s": 4,
+   "src": 1030,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1663276,
+   "n": "Unreal Staff of Infamy (Level 170+)",
+   "l": 170,
+   "t": 3,
+   "s": 3,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1663273,
+   "n": "Unreal Staff of Overheating (Level 170+)",
+   "l": 170,
+   "t": 3,
+   "s": 0,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1663272,
+   "n": "Unreal Staff of Overwriting (Level 170+)",
+   "l": 170,
+   "t": 3,
+   "s": 5,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1663277,
+   "n": "Unreal Staff of Surging (Level 170+)",
+   "l": 170,
+   "t": 3,
+   "s": 2,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1625842,
+   "n": "Xibalba Comet Sword (Level 170+)",
+   "l": 170,
+   "t": 3,
+   "s": 1,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1625845,
+   "n": "Xibalba Crying Sky Sword (Level 170+)",
+   "l": 170,
+   "t": 3,
+   "s": 2,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1625844,
+   "n": "Xibalba Heavenly Sword (Level 170+)",
+   "l": 170,
+   "t": 3,
+   "s": 3,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1625841,
+   "n": "Xibalba Meteoric Sword (Level 170+)",
+   "l": 170,
+   "t": 3,
+   "s": 0,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1625840,
+   "n": "Xibalba Singularity Sword (Level 170+)",
+   "l": 170,
+   "t": 3,
+   "s": 5,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1625839,
+   "n": "Xibalba Vacuum Sword (Level 170+)",
+   "l": 170,
+   "t": 3,
+   "s": 6,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1625843,
+   "n": "Xibalba Xenoform Sword (Level 170+)",
+   "l": 170,
+   "t": 3,
+   "s": 4,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1712378,
+   "n": "Ardent Attunement Rod (Level 180+)",
+   "l": 180,
+   "t": 3,
+   "s": 0,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1712371,
+   "n": "Ardent Attunement Staff (Level 180+)",
+   "l": 180,
+   "t": 3,
+   "s": 0,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1712381,
+   "n": "Clever Attunement Rod (Level 180+)",
+   "l": 180,
+   "t": 3,
+   "s": 3,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1712374,
+   "n": "Clever Attunement Staff (Level 180+)",
+   "l": 180,
+   "t": 3,
+   "s": 3,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1712379,
+   "n": "Crafty Attunement Rod (Level 180+)",
+   "l": 180,
+   "t": 3,
+   "s": 1,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1712372,
+   "n": "Crafty Attunement Staff (Level 180+)",
+   "l": 180,
+   "t": 3,
+   "s": 1,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1712380,
+   "n": "Dynamic Attunement Rod (Level 180+)",
+   "l": 180,
+   "t": 3,
+   "s": 4,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1712373,
+   "n": "Dynamic Attunement Staff (Level 180+)",
+   "l": 180,
+   "t": 3,
+   "s": 4,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1739896,
+   "n": "Emblematic Hanami Katana (Level 180+)",
+   "l": 180,
+   "t": 3,
+   "s": 3,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1739903,
+   "n": "Emblematic Sakura Katana (Level 180+)",
+   "l": 180,
+   "t": 3,
+   "s": 3,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1739894,
+   "n": "Frozen Hanami Katana (Level 180+)",
+   "l": 180,
+   "t": 3,
+   "s": 1,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1739901,
+   "n": "Frozen Sakura Katana (Level 180+)",
+   "l": 180,
+   "t": 3,
+   "s": 1,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1712377,
+   "n": "Grave Attunement Rod (Level 180+)",
+   "l": 180,
+   "t": 3,
+   "s": 5,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1712370,
+   "n": "Grave Attunement Staff (Level 180+)",
+   "l": 180,
+   "t": 3,
+   "s": 5,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1739891,
+   "n": "Peaceful Hanami Katana (Level 180+)",
+   "l": 180,
+   "t": 3,
+   "s": 6,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1739898,
+   "n": "Peaceful Sakura Katana (Level 180+)",
+   "l": 180,
+   "t": 3,
+   "s": 6,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1712376,
+   "n": "Prudent Attunement Rod (Level 180+)",
+   "l": 180,
+   "t": 3,
+   "s": 6,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1712369,
+   "n": "Prudent Attunement Staff (Level 180+)",
+   "l": 180,
+   "t": 3,
+   "s": 6,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1739893,
+   "n": "Scorching Hanami Katana (Level 180+)",
+   "l": 180,
+   "t": 3,
+   "s": 0,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1739900,
+   "n": "Scorching Sakura Katana (Level 180+)",
+   "l": 180,
+   "t": 3,
+   "s": 0,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1712382,
+   "n": "Shocking Attunement Rod (Level 180+)",
+   "l": 180,
+   "t": 3,
+   "s": 2,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1712375,
+   "n": "Shocking Attunement Staff (Level 180+)",
+   "l": 180,
+   "t": 3,
+   "s": 2,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1739897,
+   "n": "Shocking Hanami Katana (Level 180+)",
+   "l": 180,
+   "t": 3,
+   "s": 2,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1739904,
+   "n": "Shocking Sakura Katana (Level 180+)",
+   "l": 180,
+   "t": 3,
+   "s": 2,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1739895,
+   "n": "Vibrant Hanami Katana (Level 180+)",
+   "l": 180,
+   "t": 3,
+   "s": 4,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1739902,
+   "n": "Vibrant Sakura Katana (Level 180+)",
+   "l": 180,
+   "t": 3,
+   "s": 4,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1739899,
+   "n": "Withering Sakura Katana (Level 180+)",
+   "l": 180,
+   "t": 3,
+   "s": 5,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1569140,
+   "n": "Nullity's Balanced Athame (Level 150+)",
+   "l": 150,
+   "t": 4,
+   "s": 6,
+   "src": 1026,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1569141,
+   "n": "Nullity's Deadly Athame (Level 150+)",
+   "l": 150,
+   "t": 4,
+   "s": 5,
+   "src": 1026,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1569142,
+   "n": "Nullity's Fiery Athame (Level 150+)",
+   "l": 150,
+   "t": 4,
+   "s": 0,
+   "src": 1026,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1569143,
+   "n": "Nullity's Frigid Athame (Level 150+)",
+   "l": 150,
+   "t": 4,
+   "s": 1,
+   "src": 1026,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1569144,
+   "n": "Nullity's Lively Athame (Level 150+)",
+   "l": 150,
+   "t": 4,
+   "s": 4,
+   "src": 1026,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1569145,
+   "n": "Nullity's Mythic Athame (Level 150+)",
+   "l": 150,
+   "t": 4,
+   "s": 3,
+   "src": 1026,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1569146,
+   "n": "Nullity's Stormy Athame (Level 150+)",
+   "l": 150,
+   "t": 4,
+   "s": 2,
+   "src": 1026,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1569154,
+   "n": "The Void's Balanced Athame (Level 150+)",
+   "l": 150,
+   "t": 4,
+   "s": 6,
+   "src": 1026,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1569155,
+   "n": "The Void's Deadly Athame (Level 150+)",
+   "l": 150,
+   "t": 4,
+   "s": 5,
+   "src": 1026,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1569156,
+   "n": "The Void's Fiery Athame (Level 150+)",
+   "l": 150,
+   "t": 4,
+   "s": 0,
+   "src": 1026,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1569157,
+   "n": "The Void's Frigid Athame (Level 150+)",
+   "l": 150,
+   "t": 4,
+   "s": 1,
+   "src": 1026,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1569158,
+   "n": "The Void's Lively Athame (Level 150+)",
+   "l": 150,
+   "t": 4,
+   "s": 4,
+   "src": 1026,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1569159,
+   "n": "The Void's Mythic Athame (Level 150+)",
+   "l": 150,
+   "t": 4,
+   "s": 3,
+   "src": 1026,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1569160,
+   "n": "The Void's Stormy Athame (Level 150+)",
+   "l": 150,
+   "t": 4,
+   "s": 2,
+   "src": 1026,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1614265,
+   "n": "Hunhau's Comet Athame (Level 160+)",
+   "l": 160,
+   "t": 4,
+   "s": 1,
+   "src": 1030,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1614268,
+   "n": "Hunhau's Crying Sky Athame (Level 160+)",
+   "l": 160,
+   "t": 4,
+   "s": 2,
+   "src": 1030,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1614267,
+   "n": "Hunhau's Heavenly Athame (Level 160+)",
+   "l": 160,
+   "t": 4,
+   "s": 3,
+   "src": 1030,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1614264,
+   "n": "Hunhau's Meteoric Athame (Level 160+)",
+   "l": 160,
+   "t": 4,
+   "s": 0,
+   "src": 1030,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1614263,
+   "n": "Hunhau's Singularity Athame (Level 160+)",
+   "l": 160,
+   "t": 4,
+   "s": 5,
+   "src": 1030,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1614262,
+   "n": "Hunhau's Vacuum Athame (Level 160+)",
+   "l": 160,
+   "t": 4,
+   "s": 6,
+   "src": 1030,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1614266,
+   "n": "Hunhau's Xenoform Athame (Level 160+)",
+   "l": 160,
+   "t": 4,
+   "s": 4,
+   "src": 1030,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1588767,
+   "n": "Nullity's Balanced Athame (Level 160+)",
+   "l": 160,
+   "t": 4,
+   "s": 6,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1588768,
+   "n": "Nullity's Deadly Athame (Level 160+)",
+   "l": 160,
+   "t": 4,
+   "s": 5,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1588769,
+   "n": "Nullity's Fiery Athame (Level 160+)",
+   "l": 160,
+   "t": 4,
+   "s": 0,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1588770,
+   "n": "Nullity's Frigid Athame (Level 160+)",
+   "l": 160,
+   "t": 4,
+   "s": 1,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1588771,
+   "n": "Nullity's Lively Athame (Level 160+)",
+   "l": 160,
+   "t": 4,
+   "s": 4,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1588772,
+   "n": "Nullity's Mythic Athame (Level 160+)",
+   "l": 160,
+   "t": 4,
+   "s": 3,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1588773,
+   "n": "Nullity's Stormy Athame (Level 160+)",
+   "l": 160,
+   "t": 4,
+   "s": 2,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1588781,
+   "n": "The Void's Balanced Athame (Level 160+)",
+   "l": 160,
+   "t": 4,
+   "s": 6,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1588782,
+   "n": "The Void's Deadly Athame (Level 160+)",
+   "l": 160,
+   "t": 4,
+   "s": 5,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1588783,
+   "n": "The Void's Fiery Athame (Level 160+)",
+   "l": 160,
+   "t": 4,
+   "s": 0,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1588784,
+   "n": "The Void's Frigid Athame (Level 160+)",
+   "l": 160,
+   "t": 4,
+   "s": 1,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1588785,
+   "n": "The Void's Lively Athame (Level 160+)",
+   "l": 160,
+   "t": 4,
+   "s": 4,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1588786,
+   "n": "The Void's Mythic Athame (Level 160+)",
+   "l": 160,
+   "t": 4,
+   "s": 3,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1588787,
+   "n": "The Void's Stormy Athame (Level 160+)",
+   "l": 160,
+   "t": 4,
+   "s": 2,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1605893,
+   "n": "Xibalba Comet Athame (Level 160+)",
+   "l": 160,
+   "t": 4,
+   "s": 1,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1605896,
+   "n": "Xibalba Crying Sky Athame (Level 160+)",
+   "l": 160,
+   "t": 4,
+   "s": 2,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1605895,
+   "n": "Xibalba Heavenly Athame (Level 160+)",
+   "l": 160,
+   "t": 4,
+   "s": 3,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1605892,
+   "n": "Xibalba Meteoric Athame (Level 160+)",
+   "l": 160,
+   "t": 4,
+   "s": 0,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1605891,
+   "n": "Xibalba Singularity Athame (Level 160+)",
+   "l": 160,
+   "t": 4,
+   "s": 5,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1605890,
+   "n": "Xibalba Vacuum Athame (Level 160+)",
+   "l": 160,
+   "t": 4,
+   "s": 6,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1605894,
+   "n": "Xibalba Xenoform Athame (Level 160+)",
+   "l": 160,
+   "t": 4,
+   "s": 4,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1696043,
+   "n": "Clever Crimefighter's Knife (Level 170+)",
+   "l": 170,
+   "t": 4,
+   "s": 3,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1696064,
+   "n": "Clever Private Eye's Knife (Level 170+)",
+   "l": 170,
+   "t": 4,
+   "s": 3,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1696041,
+   "n": "Crafty Crimefighter's Knife (Level 170+)",
+   "l": 170,
+   "t": 4,
+   "s": 1,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1696062,
+   "n": "Crafty Private Eye's Knife (Level 170+)",
+   "l": 170,
+   "t": 4,
+   "s": 1,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1663309,
+   "n": "Daemonic Dirk of Freezing (Level 170+)",
+   "l": 170,
+   "t": 4,
+   "s": 1,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1663310,
+   "n": "Daemonic Dirk of Health (Level 170+)",
+   "l": 170,
+   "t": 4,
+   "s": 4,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1663311,
+   "n": "Daemonic Dirk of Infamy (Level 170+)",
+   "l": 170,
+   "t": 4,
+   "s": 3,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1663308,
+   "n": "Daemonic Dirk of Overheating (Level 170+)",
+   "l": 170,
+   "t": 4,
+   "s": 0,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1663307,
+   "n": "Daemonic Dirk of Overwriting (Level 170+)",
+   "l": 170,
+   "t": 4,
+   "s": 5,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1663312,
+   "n": "Daemonic Dirk of Surging (Level 170+)",
+   "l": 170,
+   "t": 4,
+   "s": 2,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1696042,
+   "n": "Dynamic Crimefighter's Knife (Level 170+)",
+   "l": 170,
+   "t": 4,
+   "s": 4,
+   "src": 1030,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1696039,
+   "n": "Grave Crimefighter's Knife (Level 170+)",
+   "l": 170,
+   "t": 4,
+   "s": 5,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1696060,
+   "n": "Grave Private Eye's Knife (Level 170+)",
+   "l": 170,
+   "t": 4,
+   "s": 5,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1625827,
+   "n": "Hunhau's Comet Athame (Level 170+)",
+   "l": 170,
+   "t": 4,
+   "s": 1,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1625830,
+   "n": "Hunhau's Crying Sky Athame (Level 170+)",
+   "l": 170,
+   "t": 4,
+   "s": 2,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1625829,
+   "n": "Hunhau's Heavenly Athame (Level 170+)",
+   "l": 170,
+   "t": 4,
+   "s": 3,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1625826,
+   "n": "Hunhau's Meteoric Athame (Level 170+)",
+   "l": 170,
+   "t": 4,
+   "s": 0,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1625825,
+   "n": "Hunhau's Singularity Athame (Level 170+)",
+   "l": 170,
+   "t": 4,
+   "s": 5,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1625824,
+   "n": "Hunhau's Vacuum Athame (Level 170+)",
+   "l": 170,
+   "t": 4,
+   "s": 6,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1625828,
+   "n": "Hunhau's Xenoform Athame (Level 170+)",
+   "l": 170,
+   "t": 4,
+   "s": 4,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1696059,
+   "n": "Prudent Private Eye's Knife (Level 170+)",
+   "l": 170,
+   "t": 4,
+   "s": 6,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1696044,
+   "n": "Shocking Crimefighter's Knife (Level 170+)",
+   "l": 170,
+   "t": 4,
+   "s": 2,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1696065,
+   "n": "Shocking Private Eye's Knife (Level 170+)",
+   "l": 170,
+   "t": 4,
+   "s": 2,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1663288,
+   "n": "Unreal Dirk of Freezing (Level 170+)",
+   "l": 170,
+   "t": 4,
+   "s": 1,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1663289,
+   "n": "Unreal Dirk of Health (Level 170+)",
+   "l": 170,
+   "t": 4,
+   "s": 4,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1663290,
+   "n": "Unreal Dirk of Infamy (Level 170+)",
+   "l": 170,
+   "t": 4,
+   "s": 3,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1663287,
+   "n": "Unreal Dirk of Overheating (Level 170+)",
+   "l": 170,
+   "t": 4,
+   "s": 0,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1663286,
+   "n": "Unreal Dirk of Overwriting (Level 170+)",
+   "l": 170,
+   "t": 4,
+   "s": 5,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1663291,
+   "n": "Unreal Dirk of Surging (Level 170+)",
+   "l": 170,
+   "t": 4,
+   "s": 2,
+   "src": 1030,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1625813,
+   "n": "Xibalba Comet Athame (Level 170+)",
+   "l": 170,
+   "t": 4,
+   "s": 1,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1625816,
+   "n": "Xibalba Crying Sky Athame (Level 170+)",
+   "l": 170,
+   "t": 4,
+   "s": 2,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1625815,
+   "n": "Xibalba Heavenly Athame (Level 170+)",
+   "l": 170,
+   "t": 4,
+   "s": 3,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1625812,
+   "n": "Xibalba Meteoric Athame (Level 170+)",
+   "l": 170,
+   "t": 4,
+   "s": 0,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1625811,
+   "n": "Xibalba Singularity Athame (Level 170+)",
+   "l": 170,
+   "t": 4,
+   "s": 5,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1625810,
+   "n": "Xibalba Vacuum Athame (Level 170+)",
+   "l": 170,
+   "t": 4,
+   "s": 6,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1625814,
+   "n": "Xibalba Xenoform Athame (Level 170+)",
+   "l": 170,
+   "t": 4,
+   "s": 4,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1712329,
+   "n": "Ardent Crimefighter's Knife (Level 180+)",
+   "l": 180,
+   "t": 4,
+   "s": 0,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1712343,
+   "n": "Ardent Private Eye's Knife (Level 180+)",
+   "l": 180,
+   "t": 4,
+   "s": 0,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1712332,
+   "n": "Clever Crimefighter's Knife (Level 180+)",
+   "l": 180,
+   "t": 4,
+   "s": 3,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1712346,
+   "n": "Clever Private Eye's Knife (Level 180+)",
+   "l": 180,
+   "t": 4,
+   "s": 3,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1712330,
+   "n": "Crafty Crimefighter's Knife (Level 180+)",
+   "l": 180,
+   "t": 4,
+   "s": 1,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1712344,
+   "n": "Crafty Private Eye's Knife (Level 180+)",
+   "l": 180,
+   "t": 4,
+   "s": 1,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1712331,
+   "n": "Dynamic Crimefighter's Knife (Level 180+)",
+   "l": 180,
+   "t": 4,
+   "s": 4,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1712345,
+   "n": "Dynamic Private Eye's Knife (Level 180+)",
+   "l": 180,
+   "t": 4,
+   "s": 4,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1739765,
+   "n": "Emblematic Hanami Tanto (Level 180+)",
+   "l": 180,
+   "t": 4,
+   "s": 3,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1739786,
+   "n": "Emblematic Sakura Tanto (Level 180+)",
+   "l": 180,
+   "t": 4,
+   "s": 3,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1739763,
+   "n": "Frozen Hanami Tanto (Level 180+)",
+   "l": 180,
+   "t": 4,
+   "s": 1,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1739784,
+   "n": "Frozen Sakura Tanto (Level 180+)",
+   "l": 180,
+   "t": 4,
+   "s": 1,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1712328,
+   "n": "Grave Crimefighter's Knife (Level 180+)",
+   "l": 180,
+   "t": 4,
+   "s": 5,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1712342,
+   "n": "Grave Private Eye's Knife (Level 180+)",
+   "l": 180,
+   "t": 4,
+   "s": 5,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1739760,
+   "n": "Peaceful Hanami Tanto (Level 180+)",
+   "l": 180,
+   "t": 4,
+   "s": 6,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1739781,
+   "n": "Peaceful Sakura Tanto (Level 180+)",
+   "l": 180,
+   "t": 4,
+   "s": 6,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1712327,
+   "n": "Prudent Crimefighter's Knife (Level 180+)",
+   "l": 180,
+   "t": 4,
+   "s": 6,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1712341,
+   "n": "Prudent Private Eye's Knife (Level 180+)",
+   "l": 180,
+   "t": 4,
+   "s": 6,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1739762,
+   "n": "Scorching Hanami Tanto (Level 180+)",
+   "l": 180,
+   "t": 4,
+   "s": 0,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1739783,
+   "n": "Scorching Sakura Tanto (Level 180+)",
+   "l": 180,
+   "t": 4,
+   "s": 0,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1712333,
+   "n": "Shocking Crimefighter's Knife (Level 180+)",
+   "l": 180,
+   "t": 4,
+   "s": 2,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1739766,
+   "n": "Shocking Hanami Tanto (Level 180+)",
+   "l": 180,
+   "t": 4,
+   "s": 2,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1712347,
+   "n": "Shocking Private Eye's Knife (Level 180+)",
+   "l": 180,
+   "t": 4,
+   "s": 2,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1739787,
+   "n": "Shocking Sakura Tanto (Level 180+)",
+   "l": 180,
+   "t": 4,
+   "s": 2,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1739764,
+   "n": "Vibrant Hanami Tanto (Level 180+)",
+   "l": 180,
+   "t": 4,
+   "s": 4,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1739785,
+   "n": "Vibrant Sakura Tanto (Level 180+)",
+   "l": 180,
+   "t": 4,
+   "s": 4,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1739761,
+   "n": "Withering Hanami Tanto (Level 180+)",
+   "l": 180,
+   "t": 4,
+   "s": 5,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1739782,
+   "n": "Withering Sakura Tanto (Level 180+)",
+   "l": 180,
+   "t": 4,
+   "s": 5,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1569168,
+   "n": "Nullity's Balanced Totem (Level 150+)",
+   "l": 150,
+   "t": 5,
+   "s": 6,
+   "src": 1026,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1569169,
+   "n": "Nullity's Deadly Totem (Level 150+)",
+   "l": 150,
+   "t": 5,
+   "s": 5,
+   "src": 1026,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1569170,
+   "n": "Nullity's Fiery Totem (Level 150+)",
+   "l": 150,
+   "t": 5,
+   "s": 0,
+   "src": 1026,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1569171,
+   "n": "Nullity's Frigid Totem (Level 150+)",
+   "l": 150,
+   "t": 5,
+   "s": 1,
+   "src": 1026,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1569172,
+   "n": "Nullity's Lively Totem (Level 150+)",
+   "l": 150,
+   "t": 5,
+   "s": 4,
+   "src": 1026,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1569173,
+   "n": "Nullity's Mythic Totem (Level 150+)",
+   "l": 150,
+   "t": 5,
+   "s": 3,
+   "src": 1026,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1569174,
+   "n": "Nullity's Stormy Totem (Level 150+)",
+   "l": 150,
+   "t": 5,
+   "s": 2,
+   "src": 1026,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1569175,
+   "n": "The Void's Balanced Totem (Level 150+)",
+   "l": 150,
+   "t": 5,
+   "s": 6,
+   "src": 1026,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1569176,
+   "n": "The Void's Deadly Totem (Level 150+)",
+   "l": 150,
+   "t": 5,
+   "s": 5,
+   "src": 1026,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1569177,
+   "n": "The Void's Fiery Totem (Level 150+)",
+   "l": 150,
+   "t": 5,
+   "s": 0,
+   "src": 1026,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1569178,
+   "n": "The Void's Frigid Totem (Level 150+)",
+   "l": 150,
+   "t": 5,
+   "s": 1,
+   "src": 1026,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1569179,
+   "n": "The Void's Lively Totem (Level 150+)",
+   "l": 150,
+   "t": 5,
+   "s": 4,
+   "src": 1026,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1569180,
+   "n": "The Void's Mythic Totem (Level 150+)",
+   "l": 150,
+   "t": 5,
+   "s": 3,
+   "src": 1026,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1569181,
+   "n": "The Void's Stormy Totem (Level 150+)",
+   "l": 150,
+   "t": 5,
+   "s": 2,
+   "src": 1026,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1614300,
+   "n": "Hunhau's Comet Amulet (Level 160+)",
+   "l": 160,
+   "t": 5,
+   "s": 1,
+   "src": 1030,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1614303,
+   "n": "Hunhau's Crying Sky Amulet (Level 160+)",
+   "l": 160,
+   "t": 5,
+   "s": 2,
+   "src": 1030,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1614302,
+   "n": "Hunhau's Heavenly Amulet (Level 160+)",
+   "l": 160,
+   "t": 5,
+   "s": 3,
+   "src": 1030,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1614299,
+   "n": "Hunhau's Meteoric Amulet (Level 160+)",
+   "l": 160,
+   "t": 5,
+   "s": 0,
+   "src": 1030,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1614298,
+   "n": "Hunhau's Singularity Amulet (Level 160+)",
+   "l": 160,
+   "t": 5,
+   "s": 5,
+   "src": 1030,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1614297,
+   "n": "Hunhau's Vacuum Amulet (Level 160+)",
+   "l": 160,
+   "t": 5,
+   "s": 6,
+   "src": 1030,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1614301,
+   "n": "Hunhau's Xenoform Amulet (Level 160+)",
+   "l": 160,
+   "t": 5,
+   "s": 4,
+   "src": 1030,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1588795,
+   "n": "Nullity's Balanced Totem (Level 160+)",
+   "l": 160,
+   "t": 5,
+   "s": 6,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1588796,
+   "n": "Nullity's Deadly Totem (Level 160+)",
+   "l": 160,
+   "t": 5,
+   "s": 5,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1588797,
+   "n": "Nullity's Fiery Totem (Level 160+)",
+   "l": 160,
+   "t": 5,
+   "s": 0,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1588798,
+   "n": "Nullity's Frigid Totem (Level 160+)",
+   "l": 160,
+   "t": 5,
+   "s": 1,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1588799,
+   "n": "Nullity's Lively Totem (Level 160+)",
+   "l": 160,
+   "t": 5,
+   "s": 4,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1588800,
+   "n": "Nullity's Mythic Totem (Level 160+)",
+   "l": 160,
+   "t": 5,
+   "s": 3,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1588801,
+   "n": "Nullity's Stormy Totem (Level 160+)",
+   "l": 160,
+   "t": 5,
+   "s": 2,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1588802,
+   "n": "The Void's Balanced Totem (Level 160+)",
+   "l": 160,
+   "t": 5,
+   "s": 6,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1588803,
+   "n": "The Void's Deadly Totem (Level 160+)",
+   "l": 160,
+   "t": 5,
+   "s": 5,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1588804,
+   "n": "The Void's Fiery Totem (Level 160+)",
+   "l": 160,
+   "t": 5,
+   "s": 0,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1588805,
+   "n": "The Void's Frigid Totem (Level 160+)",
+   "l": 160,
+   "t": 5,
+   "s": 1,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1588806,
+   "n": "The Void's Lively Totem (Level 160+)",
+   "l": 160,
+   "t": 5,
+   "s": 4,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1588807,
+   "n": "The Void's Mythic Totem (Level 160+)",
+   "l": 160,
+   "t": 5,
+   "s": 3,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1588808,
+   "n": "The Void's Stormy Totem (Level 160+)",
+   "l": 160,
+   "t": 5,
+   "s": 2,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1605907,
+   "n": "Xibalba Comet Amulet (Level 160+)",
+   "l": 160,
+   "t": 5,
+   "s": 1,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1605910,
+   "n": "Xibalba Crying Sky Amulet (Level 160+)",
+   "l": 160,
+   "t": 5,
+   "s": 2,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1605909,
+   "n": "Xibalba Heavenly Amulet (Level 160+)",
+   "l": 160,
+   "t": 5,
+   "s": 3,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1605906,
+   "n": "Xibalba Meteoric Amulet (Level 160+)",
+   "l": 160,
+   "t": 5,
+   "s": 0,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1605905,
+   "n": "Xibalba Singularity Amulet (Level 160+)",
+   "l": 160,
+   "t": 5,
+   "s": 5,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1605904,
+   "n": "Xibalba Vacuum Amulet (Level 160+)",
+   "l": 160,
+   "t": 5,
+   "s": 6,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1605908,
+   "n": "Xibalba Xenoform Amulet (Level 160+)",
+   "l": 160,
+   "t": 5,
+   "s": 4,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1696055,
+   "n": "Crafty Crimefighter's Clasp (Level 170+)",
+   "l": 170,
+   "t": 5,
+   "s": 1,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1696076,
+   "n": "Crafty Private Eye's Clasp (Level 170+)",
+   "l": 170,
+   "t": 5,
+   "s": 1,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1663316,
+   "n": "Daemonic Ampul of Freezing (Level 170+)",
+   "l": 170,
+   "t": 5,
+   "s": 1,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1663317,
+   "n": "Daemonic Ampul of Health (Level 170+)",
+   "l": 170,
+   "t": 5,
+   "s": 4,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1663318,
+   "n": "Daemonic Ampul of Infamy (Level 170+)",
+   "l": 170,
+   "t": 5,
+   "s": 3,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1663315,
+   "n": "Daemonic Ampul of Overheating (Level 170+)",
+   "l": 170,
+   "t": 5,
+   "s": 0,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1663314,
+   "n": "Daemonic Ampul of Overwriting (Level 170+)",
+   "l": 170,
+   "t": 5,
+   "s": 5,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1663319,
+   "n": "Daemonic Ampul of Surging (Level 170+)",
+   "l": 170,
+   "t": 5,
+   "s": 2,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1696056,
+   "n": "Dynamic Crimefighter's Clasp (Level 170+)",
+   "l": 170,
+   "t": 5,
+   "s": 4,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1696077,
+   "n": "Dynamic Private Eye's Clasp (Level 170+)",
+   "l": 170,
+   "t": 5,
+   "s": 4,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1625750,
+   "n": "Hunhau's Comet Amulet (Level 170+)",
+   "l": 170,
+   "t": 5,
+   "s": 1,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1625753,
+   "n": "Hunhau's Crying Sky Amulet (Level 170+)",
+   "l": 170,
+   "t": 5,
+   "s": 2,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1625752,
+   "n": "Hunhau's Heavenly Amulet (Level 170+)",
+   "l": 170,
+   "t": 5,
+   "s": 3,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1625749,
+   "n": "Hunhau's Meteoric Amulet (Level 170+)",
+   "l": 170,
+   "t": 5,
+   "s": 0,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1625748,
+   "n": "Hunhau's Singularity Amulet (Level 170+)",
+   "l": 170,
+   "t": 5,
+   "s": 5,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1625747,
+   "n": "Hunhau's Vacuum Amulet (Level 170+)",
+   "l": 170,
+   "t": 5,
+   "s": 6,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1625751,
+   "n": "Hunhau's Xenoform Amulet (Level 170+)",
+   "l": 170,
+   "t": 5,
+   "s": 4,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1696052,
+   "n": "Prudent Crimefighter's Clasp (Level 170+)",
+   "l": 170,
+   "t": 5,
+   "s": 6,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1696058,
+   "n": "Shocking Crimefighter's Clasp (Level 170+)",
+   "l": 170,
+   "t": 5,
+   "s": 2,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1696079,
+   "n": "Shocking Private Eye's Clasp (Level 170+)",
+   "l": 170,
+   "t": 5,
+   "s": 2,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1663295,
+   "n": "Unreal Ampul of Freezing (Level 170+)",
+   "l": 170,
+   "t": 5,
+   "s": 1,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1663296,
+   "n": "Unreal Ampul of Health (Level 170+)",
+   "l": 170,
+   "t": 5,
+   "s": 4,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1663297,
+   "n": "Unreal Ampul of Infamy (Level 170+)",
+   "l": 170,
+   "t": 5,
+   "s": 3,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1663294,
+   "n": "Unreal Ampul of Overheating (Level 170+)",
+   "l": 170,
+   "t": 5,
+   "s": 0,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1663293,
+   "n": "Unreal Ampul of Overwriting (Level 170+)",
+   "l": 170,
+   "t": 5,
+   "s": 5,
+   "src": 1030,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1663298,
+   "n": "Unreal Ampul of Surging (Level 170+)",
+   "l": 170,
+   "t": 5,
+   "s": 2,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1625743,
+   "n": "Xibalba Comet Amulet (Level 170+)",
+   "l": 170,
+   "t": 5,
+   "s": 1,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1625746,
+   "n": "Xibalba Crying Sky Amulet (Level 170+)",
+   "l": 170,
+   "t": 5,
+   "s": 2,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1625745,
+   "n": "Xibalba Heavenly Amulet (Level 170+)",
+   "l": 170,
+   "t": 5,
+   "s": 3,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1625742,
+   "n": "Xibalba Meteoric Amulet (Level 170+)",
+   "l": 170,
+   "t": 5,
+   "s": 0,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1625741,
+   "n": "Xibalba Singularity Amulet (Level 170+)",
+   "l": 170,
+   "t": 5,
+   "s": 5,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1625740,
+   "n": "Xibalba Vacuum Amulet (Level 170+)",
+   "l": 170,
+   "t": 5,
+   "s": 6,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1625744,
+   "n": "Xibalba Xenoform Amulet (Level 170+)",
+   "l": 170,
+   "t": 5,
+   "s": 4,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1712357,
+   "n": "Ardent Crimefighter's Clasp (Level 180+)",
+   "l": 180,
+   "t": 5,
+   "s": 0,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1712364,
+   "n": "Ardent Private Eye's Clasp (Level 180+)",
+   "l": 180,
+   "t": 5,
+   "s": 0,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1712360,
+   "n": "Clever Crimefighter's Clasp (Level 180+)",
+   "l": 180,
+   "t": 5,
+   "s": 3,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1712367,
+   "n": "Clever Private Eye's Clasp (Level 180+)",
+   "l": 180,
+   "t": 5,
+   "s": 3,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1712358,
+   "n": "Crafty Crimefighter's Clasp (Level 180+)",
+   "l": 180,
+   "t": 5,
+   "s": 1,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1712365,
+   "n": "Crafty Private Eye's Clasp (Level 180+)",
+   "l": 180,
+   "t": 5,
+   "s": 1,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1712359,
+   "n": "Dynamic Crimefighter's Clasp (Level 180+)",
+   "l": 180,
+   "t": 5,
+   "s": 4,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1712366,
+   "n": "Dynamic Private Eye's Clasp (Level 180+)",
+   "l": 180,
+   "t": 5,
+   "s": 4,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1739758,
+   "n": "Emblematic Hanami Amulet (Level 180+)",
+   "l": 180,
+   "t": 5,
+   "s": 3,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1739800,
+   "n": "Emblematic Sakura Amulet (Level 180+)",
+   "l": 180,
+   "t": 5,
+   "s": 3,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1739756,
+   "n": "Frozen Hanami Amulet (Level 180+)",
+   "l": 180,
+   "t": 5,
+   "s": 1,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1739798,
+   "n": "Frozen Sakura Amulet (Level 180+)",
+   "l": 180,
+   "t": 5,
+   "s": 1,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1712356,
+   "n": "Grave Crimefighter's Clasp (Level 180+)",
+   "l": 180,
+   "t": 5,
+   "s": 5,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1712363,
+   "n": "Grave Private Eye's Clasp (Level 180+)",
+   "l": 180,
+   "t": 5,
+   "s": 5,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1739753,
+   "n": "Peaceful Hanami Amulet (Level 180+)",
+   "l": 180,
+   "t": 5,
+   "s": 6,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1739795,
+   "n": "Peaceful Sakura Amulet (Level 180+)",
+   "l": 180,
+   "t": 5,
+   "s": 6,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1712355,
+   "n": "Prudent Crimefighter's Clasp (Level 180+)",
+   "l": 180,
+   "t": 5,
+   "s": 6,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1712362,
+   "n": "Prudent Private Eye's Clasp (Level 180+)",
+   "l": 180,
+   "t": 5,
+   "s": 6,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1739755,
+   "n": "Scorching Hanami Amulet (Level 180+)",
+   "l": 180,
+   "t": 5,
+   "s": 0,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1739797,
+   "n": "Scorching Sakura Amulet (Level 180+)",
+   "l": 180,
+   "t": 5,
+   "s": 0,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1712361,
+   "n": "Shocking Crimefighter's Clasp (Level 180+)",
+   "l": 180,
+   "t": 5,
+   "s": 2,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1739759,
+   "n": "Shocking Hanami Amulet (Level 180+)",
+   "l": 180,
+   "t": 5,
+   "s": 2,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1712368,
+   "n": "Shocking Private Eye's Clasp (Level 180+)",
+   "l": 180,
+   "t": 5,
+   "s": 2,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1739801,
+   "n": "Shocking Sakura Amulet (Level 180+)",
+   "l": 180,
+   "t": 5,
+   "s": 2,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1739757,
+   "n": "Vibrant Hanami Amulet (Level 180+)",
+   "l": 180,
+   "t": 5,
+   "s": 4,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1739799,
+   "n": "Vibrant Sakura Amulet (Level 180+)",
+   "l": 180,
+   "t": 5,
+   "s": 4,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1739754,
+   "n": "Withering Hanami Amulet (Level 180+)",
+   "l": 180,
+   "t": 5,
+   "s": 5,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1739796,
+   "n": "Withering Sakura Amulet (Level 180+)",
+   "l": 180,
+   "t": 5,
+   "s": 5,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1569147,
+   "n": "Nullity's Balanced Ring (Level 150+)",
+   "l": 150,
+   "t": 6,
+   "s": 6,
+   "src": 1026,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1569148,
+   "n": "Nullity's Deadly Ring (Level 150+)",
+   "l": 150,
+   "t": 6,
+   "s": 5,
+   "src": 1026,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1569149,
+   "n": "Nullity's Fiery Ring (Level 150+)",
+   "l": 150,
+   "t": 6,
+   "s": 0,
+   "src": 1026,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1569150,
+   "n": "Nullity's Frigid Ring (Level 150+)",
+   "l": 150,
+   "t": 6,
+   "s": 1,
+   "src": 1026,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1569151,
+   "n": "Nullity's Lively Ring (Level 150+)",
+   "l": 150,
+   "t": 6,
+   "s": 4,
+   "src": 1026,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1569152,
+   "n": "Nullity's Mythic Ring (Level 150+)",
+   "l": 150,
+   "t": 6,
+   "s": 3,
+   "src": 1026,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1569153,
+   "n": "Nullity's Stormy Ring (Level 150+)",
+   "l": 150,
+   "t": 6,
+   "s": 2,
+   "src": 1026,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1569161,
+   "n": "The Void's Balanced Ring (Level 150+)",
+   "l": 150,
+   "t": 6,
+   "s": 6,
+   "src": 1026,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1569162,
+   "n": "The Void's Deadly Ring (Level 150+)",
+   "l": 150,
+   "t": 6,
+   "s": 5,
+   "src": 1026,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1569163,
+   "n": "The Void's Fiery Ring (Level 150+)",
+   "l": 150,
+   "t": 6,
+   "s": 0,
+   "src": 1026,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1569164,
+   "n": "The Void's Frigid Ring (Level 150+)",
+   "l": 150,
+   "t": 6,
+   "s": 1,
+   "src": 1026,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1569165,
+   "n": "The Void's Lively Ring (Level 150+)",
+   "l": 150,
+   "t": 6,
+   "s": 4,
+   "src": 1026,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1569166,
+   "n": "The Void's Mythic Ring (Level 150+)",
+   "l": 150,
+   "t": 6,
+   "s": 3,
+   "src": 1026,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1569167,
+   "n": "The Void's Stormy Ring (Level 150+)",
+   "l": 150,
+   "t": 6,
+   "s": 2,
+   "src": 1026,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1614272,
+   "n": "Hunhau's Comet Ring (Level 160+)",
+   "l": 160,
+   "t": 6,
+   "s": 1,
+   "src": 1030,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1614275,
+   "n": "Hunhau's Crying Sky Ring (Level 160+)",
+   "l": 160,
+   "t": 6,
+   "s": 2,
+   "src": 1030,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1614274,
+   "n": "Hunhau's Heavenly Ring (Level 160+)",
+   "l": 160,
+   "t": 6,
+   "s": 3,
+   "src": 1030,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1614271,
+   "n": "Hunhau's Meteoric Ring (Level 160+)",
+   "l": 160,
+   "t": 6,
+   "s": 0,
+   "src": 1030,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1614270,
+   "n": "Hunhau's Singularity Ring (Level 160+)",
+   "l": 160,
+   "t": 6,
+   "s": 5,
+   "src": 1030,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1614269,
+   "n": "Hunhau's Vacuum Ring (Level 160+)",
+   "l": 160,
+   "t": 6,
+   "s": 6,
+   "src": 1030,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1614273,
+   "n": "Hunhau's Xenoform Ring (Level 160+)",
+   "l": 160,
+   "t": 6,
+   "s": 4,
+   "src": 1030,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1588774,
+   "n": "Nullity's Balanced Ring (Level 160+)",
+   "l": 160,
+   "t": 6,
+   "s": 6,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1588775,
+   "n": "Nullity's Deadly Ring (Level 160+)",
+   "l": 160,
+   "t": 6,
+   "s": 5,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1588776,
+   "n": "Nullity's Fiery Ring (Level 160+)",
+   "l": 160,
+   "t": 6,
+   "s": 0,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1588777,
+   "n": "Nullity's Frigid Ring (Level 160+)",
+   "l": 160,
+   "t": 6,
+   "s": 1,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1588778,
+   "n": "Nullity's Lively Ring (Level 160+)",
+   "l": 160,
+   "t": 6,
+   "s": 4,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1588779,
+   "n": "Nullity's Mythic Ring (Level 160+)",
+   "l": 160,
+   "t": 6,
+   "s": 3,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1588780,
+   "n": "Nullity's Stormy Ring (Level 160+)",
+   "l": 160,
+   "t": 6,
+   "s": 2,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1588788,
+   "n": "The Void's Balanced Ring (Level 160+)",
+   "l": 160,
+   "t": 6,
+   "s": 6,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1588789,
+   "n": "The Void's Deadly Ring (Level 160+)",
+   "l": 160,
+   "t": 6,
+   "s": 5,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1588790,
+   "n": "The Void's Fiery Ring (Level 160+)",
+   "l": 160,
+   "t": 6,
+   "s": 0,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1588791,
+   "n": "The Void's Frigid Ring (Level 160+)",
+   "l": 160,
+   "t": 6,
+   "s": 1,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1588792,
+   "n": "The Void's Lively Ring (Level 160+)",
+   "l": 160,
+   "t": 6,
+   "s": 4,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1588793,
+   "n": "The Void's Mythic Ring (Level 160+)",
+   "l": 160,
+   "t": 6,
+   "s": 3,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1588794,
+   "n": "The Void's Stormy Ring (Level 160+)",
+   "l": 160,
+   "t": 6,
+   "s": 2,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1605900,
+   "n": "Xibalba Comet Ring (Level 160+)",
+   "l": 160,
+   "t": 6,
+   "s": 1,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1605903,
+   "n": "Xibalba Crying Sky Ring (Level 160+)",
+   "l": 160,
+   "t": 6,
+   "s": 2,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1605902,
+   "n": "Xibalba Heavenly Ring (Level 160+)",
+   "l": 160,
+   "t": 6,
+   "s": 3,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1605899,
+   "n": "Xibalba Meteoric Ring (Level 160+)",
+   "l": 160,
+   "t": 6,
+   "s": 0,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1605898,
+   "n": "Xibalba Singularity Ring (Level 160+)",
+   "l": 160,
+   "t": 6,
+   "s": 5,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1605897,
+   "n": "Xibalba Vacuum Ring (Level 160+)",
+   "l": 160,
+   "t": 6,
+   "s": 6,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1605901,
+   "n": "Xibalba Xenoform Ring (Level 160+)",
+   "l": 160,
+   "t": 6,
+   "s": 4,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1696050,
+   "n": "Clever Crimefighter's Ring (Level 170+)",
+   "l": 170,
+   "t": 6,
+   "s": 3,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1696071,
+   "n": "Clever Private Eye's Ring (Level 170+)",
+   "l": 170,
+   "t": 6,
+   "s": 3,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1696048,
+   "n": "Crafty Crimefighter's Ring (Level 170+)",
+   "l": 170,
+   "t": 6,
+   "s": 1,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1696069,
+   "n": "Crafty Private Eye's Ring (Level 170+)",
+   "l": 170,
+   "t": 6,
+   "s": 1,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1663323,
+   "n": "Daemonic Ring of Freezing (Level 170+)",
+   "l": 170,
+   "t": 6,
+   "s": 1,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1663324,
+   "n": "Daemonic Ring of Health (Level 170+)",
+   "l": 170,
+   "t": 6,
+   "s": 4,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1663325,
+   "n": "Daemonic Ring of Infamy (Level 170+)",
+   "l": 170,
+   "t": 6,
+   "s": 3,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1663322,
+   "n": "Daemonic Ring of Overheating (Level 170+)",
+   "l": 170,
+   "t": 6,
+   "s": 0,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1663321,
+   "n": "Daemonic Ring of Overwriting (Level 170+)",
+   "l": 170,
+   "t": 6,
+   "s": 5,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1663326,
+   "n": "Daemonic Ring of Surging (Level 170+)",
+   "l": 170,
+   "t": 6,
+   "s": 2,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1696046,
+   "n": "Grave Crimefighter's Ring (Level 170+)",
+   "l": 170,
+   "t": 6,
+   "s": 5,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1696067,
+   "n": "Grave Private Eye's Ring (Level 170+)",
+   "l": 170,
+   "t": 6,
+   "s": 5,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1625834,
+   "n": "Hunhau's Comet Ring (Level 170+)",
+   "l": 170,
+   "t": 6,
+   "s": 1,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1625837,
+   "n": "Hunhau's Crying Sky Ring (Level 170+)",
+   "l": 170,
+   "t": 6,
+   "s": 2,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1625836,
+   "n": "Hunhau's Heavenly Ring (Level 170+)",
+   "l": 170,
+   "t": 6,
+   "s": 3,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1625833,
+   "n": "Hunhau's Meteoric Ring (Level 170+)",
+   "l": 170,
+   "t": 6,
+   "s": 0,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1625832,
+   "n": "Hunhau's Singularity Ring (Level 170+)",
+   "l": 170,
+   "t": 6,
+   "s": 5,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1625831,
+   "n": "Hunhau's Vacuum Ring (Level 170+)",
+   "l": 170,
+   "t": 6,
+   "s": 6,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1625835,
+   "n": "Hunhau's Xenoform Ring (Level 170+)",
+   "l": 170,
+   "t": 6,
+   "s": 4,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1696045,
+   "n": "Prudent Crimefighter's Ring (Level 170+)",
+   "l": 170,
+   "t": 6,
+   "s": 6,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1696066,
+   "n": "Prudent Private Eye's Ring (Level 170+)",
+   "l": 170,
+   "t": 6,
+   "s": 6,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1696051,
+   "n": "Shocking Crimefighter's Ring (Level 170+)",
+   "l": 170,
+   "t": 6,
+   "s": 2,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1663302,
+   "n": "Unreal Ring of Freezing (Level 170+)",
+   "l": 170,
+   "t": 6,
+   "s": 1,
+   "src": 1030,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1663303,
+   "n": "Unreal Ring of Health (Level 170+)",
+   "l": 170,
+   "t": 6,
+   "s": 4,
+   "src": 1030,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1663304,
+   "n": "Unreal Ring of Infamy (Level 170+)",
+   "l": 170,
+   "t": 6,
+   "s": 3,
+   "src": 1030,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1663301,
+   "n": "Unreal Ring of Overheating (Level 170+)",
+   "l": 170,
+   "t": 6,
+   "s": 0,
+   "src": 1030,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1663300,
+   "n": "Unreal Ring of Overwriting (Level 170+)",
+   "l": 170,
+   "t": 6,
+   "s": 5,
+   "src": 1030,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1663305,
+   "n": "Unreal Ring of Surging (Level 170+)",
+   "l": 170,
+   "t": 6,
+   "s": 2,
+   "src": 1030,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1625820,
+   "n": "Xibalba Comet Ring (Level 170+)",
+   "l": 170,
+   "t": 6,
+   "s": 1,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1625823,
+   "n": "Xibalba Crying Sky Ring (Level 170+)",
+   "l": 170,
+   "t": 6,
+   "s": 2,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1625822,
+   "n": "Xibalba Heavenly Ring (Level 170+)",
+   "l": 170,
+   "t": 6,
+   "s": 3,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1625819,
+   "n": "Xibalba Meteoric Ring (Level 170+)",
+   "l": 170,
+   "t": 6,
+   "s": 0,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1625818,
+   "n": "Xibalba Singularity Ring (Level 170+)",
+   "l": 170,
+   "t": 6,
+   "s": 5,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1625817,
+   "n": "Xibalba Vacuum Ring (Level 170+)",
+   "l": 170,
+   "t": 6,
+   "s": 6,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1625821,
+   "n": "Xibalba Xenoform Ring (Level 170+)",
+   "l": 170,
+   "t": 6,
+   "s": 4,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1712336,
+   "n": "Ardent Crimefighter's Ring (Level 180+)",
+   "l": 180,
+   "t": 6,
+   "s": 0,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1712350,
+   "n": "Ardent Private Eye's Ring (Level 180+)",
+   "l": 180,
+   "t": 6,
+   "s": 0,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1712339,
+   "n": "Clever Crimefighter's Ring (Level 180+)",
+   "l": 180,
+   "t": 6,
+   "s": 3,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1712353,
+   "n": "Clever Private Eye's Ring (Level 180+)",
+   "l": 180,
+   "t": 6,
+   "s": 3,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1712337,
+   "n": "Crafty Crimefighter's Ring (Level 180+)",
+   "l": 180,
+   "t": 6,
+   "s": 1,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1712351,
+   "n": "Crafty Private Eye's Ring (Level 180+)",
+   "l": 180,
+   "t": 6,
+   "s": 1,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1712338,
+   "n": "Dynamic Crimefighter's Ring (Level 180+)",
+   "l": 180,
+   "t": 6,
+   "s": 4,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1712352,
+   "n": "Dynamic Private Eye's Ring (Level 180+)",
+   "l": 180,
+   "t": 6,
+   "s": 4,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1739772,
+   "n": "Emblematic Hanami Signet (Level 180+)",
+   "l": 180,
+   "t": 6,
+   "s": 3,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1739793,
+   "n": "Emblematic Sakura Signet (Level 180+)",
+   "l": 180,
+   "t": 6,
+   "s": 3,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1739770,
+   "n": "Frozen Hanami Signet (Level 180+)",
+   "l": 180,
+   "t": 6,
+   "s": 1,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1739791,
+   "n": "Frozen Sakura Signet (Level 180+)",
+   "l": 180,
+   "t": 6,
+   "s": 1,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1712335,
+   "n": "Grave Crimefighter's Ring (Level 180+)",
+   "l": 180,
+   "t": 6,
+   "s": 5,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1712349,
+   "n": "Grave Private Eye's Ring (Level 180+)",
+   "l": 180,
+   "t": 6,
+   "s": 5,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1739767,
+   "n": "Peaceful Hanami Signet (Level 180+)",
+   "l": 180,
+   "t": 6,
+   "s": 6,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1739788,
+   "n": "Peaceful Sakura Signet (Level 180+)",
+   "l": 180,
+   "t": 6,
+   "s": 6,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1712334,
+   "n": "Prudent Crimefighter's Ring (Level 180+)",
+   "l": 180,
+   "t": 6,
+   "s": 6,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1712348,
+   "n": "Prudent Private Eye's Ring (Level 180+)",
+   "l": 180,
+   "t": 6,
+   "s": 6,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1739769,
+   "n": "Scorching Hanami Signet (Level 180+)",
+   "l": 180,
+   "t": 6,
+   "s": 0,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1739790,
+   "n": "Scorching Sakura Signet (Level 180+)",
+   "l": 180,
+   "t": 6,
+   "s": 0,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1712340,
+   "n": "Shocking Crimefighter's Ring (Level 180+)",
+   "l": 180,
+   "t": 6,
+   "s": 2,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1739773,
+   "n": "Shocking Hanami Signet (Level 180+)",
+   "l": 180,
+   "t": 6,
+   "s": 2,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1712354,
+   "n": "Shocking Private Eye's Ring (Level 180+)",
+   "l": 180,
+   "t": 6,
+   "s": 2,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1739794,
+   "n": "Shocking Sakura Signet (Level 180+)",
+   "l": 180,
+   "t": 6,
+   "s": 2,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1739771,
+   "n": "Vibrant Hanami Signet (Level 180+)",
+   "l": 180,
+   "t": 6,
+   "s": 4,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1739792,
+   "n": "Vibrant Sakura Signet (Level 180+)",
+   "l": 180,
+   "t": 6,
+   "s": 4,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1739768,
+   "n": "Withering Hanami Signet (Level 180+)",
+   "l": 180,
+   "t": 6,
+   "s": 5,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1739789,
+   "n": "Withering Sakura Signet (Level 180+)",
+   "l": 180,
+   "t": 6,
+   "s": 5,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1569182,
+   "n": "Nullity's Balanced Cards (Level 150+)",
+   "l": 150,
+   "t": 7,
+   "s": 6,
+   "src": 1026,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1569183,
+   "n": "Nullity's Deadly Cards (Level 150+)",
+   "l": 150,
+   "t": 7,
+   "s": 5,
+   "src": 1026,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1569184,
+   "n": "Nullity's Fiery Cards (Level 150+)",
+   "l": 150,
+   "t": 7,
+   "s": 0,
+   "src": 1026,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1569185,
+   "n": "Nullity's Frigid Cards (Level 150+)",
+   "l": 150,
+   "t": 7,
+   "s": 1,
+   "src": 1026,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1569186,
+   "n": "Nullity's Lively Cards (Level 150+)",
+   "l": 150,
+   "t": 7,
+   "s": 4,
+   "src": 1026,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1569187,
+   "n": "Nullity's Mythic Cards (Level 150+)",
+   "l": 150,
+   "t": 7,
+   "s": 3,
+   "src": 1026,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1569188,
+   "n": "Nullity's Stormy Cards (Level 150+)",
+   "l": 150,
+   "t": 7,
+   "s": 2,
+   "src": 1026,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1569189,
+   "n": "The Void's Balanced Cards (Level 150+)",
+   "l": 150,
+   "t": 7,
+   "s": 6,
+   "src": 1026,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1569190,
+   "n": "The Void's Deadly Cards (Level 150+)",
+   "l": 150,
+   "t": 7,
+   "s": 5,
+   "src": 1026,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1569191,
+   "n": "The Void's Fiery Cards (Level 150+)",
+   "l": 150,
+   "t": 7,
+   "s": 0,
+   "src": 1026,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1569192,
+   "n": "The Void's Frigid Cards (Level 150+)",
+   "l": 150,
+   "t": 7,
+   "s": 1,
+   "src": 1026,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1569193,
+   "n": "The Void's Lively Cards (Level 150+)",
+   "l": 150,
+   "t": 7,
+   "s": 4,
+   "src": 1026,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1569194,
+   "n": "The Void's Mythic Cards (Level 150+)",
+   "l": 150,
+   "t": 7,
+   "s": 3,
+   "src": 1026,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1569195,
+   "n": "The Void's Stormy Cards (Level 150+)",
+   "l": 150,
+   "t": 7,
+   "s": 2,
+   "src": 1026,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1614258,
+   "n": "Hunhau's Comet Deck (Level 160+)",
+   "l": 160,
+   "t": 7,
+   "s": 1,
+   "src": 1030,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1614261,
+   "n": "Hunhau's Crying Sky Deck (Level 160+)",
+   "l": 160,
+   "t": 7,
+   "s": 2,
+   "src": 1030,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1614260,
+   "n": "Hunhau's Heavenly Deck (Level 160+)",
+   "l": 160,
+   "t": 7,
+   "s": 3,
+   "src": 1030,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1614257,
+   "n": "Hunhau's Meteoric Deck (Level 160+)",
+   "l": 160,
+   "t": 7,
+   "s": 0,
+   "src": 1030,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1614256,
+   "n": "Hunhau's Singularity Deck (Level 160+)",
+   "l": 160,
+   "t": 7,
+   "s": 5,
+   "src": 1030,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1614255,
+   "n": "Hunhau's Vacuum Deck (Level 160+)",
+   "l": 160,
+   "t": 7,
+   "s": 6,
+   "src": 1030,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1614259,
+   "n": "Hunhau's Xenoform Deck (Level 160+)",
+   "l": 160,
+   "t": 7,
+   "s": 4,
+   "src": 1030,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1588809,
+   "n": "Nullity's Balanced Cards (Level 160+)",
+   "l": 160,
+   "t": 7,
+   "s": 6,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1588810,
+   "n": "Nullity's Deadly Cards (Level 160+)",
+   "l": 160,
+   "t": 7,
+   "s": 5,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1588811,
+   "n": "Nullity's Fiery Cards (Level 160+)",
+   "l": 160,
+   "t": 7,
+   "s": 0,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1588812,
+   "n": "Nullity's Frigid Cards (Level 160+)",
+   "l": 160,
+   "t": 7,
+   "s": 1,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1588813,
+   "n": "Nullity's Lively Cards (Level 160+)",
+   "l": 160,
+   "t": 7,
+   "s": 4,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1588815,
+   "n": "Nullity's Stormy Cards (Level 160+)",
+   "l": 160,
+   "t": 7,
+   "s": 2,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1588816,
+   "n": "The Void's Balanced Cards (Level 160+)",
+   "l": 160,
+   "t": 7,
+   "s": 6,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1588817,
+   "n": "The Void's Deadly Cards (Level 160+)",
+   "l": 160,
+   "t": 7,
+   "s": 5,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1588818,
+   "n": "The Void's Fiery Cards (Level 160+)",
+   "l": 160,
+   "t": 7,
+   "s": 0,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1588819,
+   "n": "The Void's Frigid Cards (Level 160+)",
+   "l": 160,
+   "t": 7,
+   "s": 1,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1588820,
+   "n": "The Void's Lively Cards (Level 160+)",
+   "l": 160,
+   "t": 7,
+   "s": 4,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1588821,
+   "n": "The Void's Mythic Cards (Level 160+)",
+   "l": 160,
+   "t": 7,
+   "s": 3,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1588822,
+   "n": "The Void's Stormy Cards (Level 160+)",
+   "l": 160,
+   "t": 7,
+   "s": 2,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1605914,
+   "n": "Xibalba Comet Deck (Level 160+)",
+   "l": 160,
+   "t": 7,
+   "s": 1,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1605917,
+   "n": "Xibalba Crying Sky Deck (Level 160+)",
+   "l": 160,
+   "t": 7,
+   "s": 2,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1605916,
+   "n": "Xibalba Heavenly Deck (Level 160+)",
+   "l": 160,
+   "t": 7,
+   "s": 3,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1605913,
+   "n": "Xibalba Meteoric Deck (Level 160+)",
+   "l": 160,
+   "t": 7,
+   "s": 0,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1605912,
+   "n": "Xibalba Singularity Deck (Level 160+)",
+   "l": 160,
+   "t": 7,
+   "s": 5,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1605911,
+   "n": "Xibalba Vacuum Deck (Level 160+)",
+   "l": 160,
+   "t": 7,
+   "s": 6,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1605915,
+   "n": "Xibalba Xenoform Deck (Level 160+)",
+   "l": 160,
+   "t": 7,
+   "s": 4,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1696085,
+   "n": "Clever Crimefighter's Notes (Level 170+)",
+   "l": 170,
+   "t": 7,
+   "s": 3,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1696092,
+   "n": "Clever Private Eye's Notes (Level 170+)",
+   "l": 170,
+   "t": 7,
+   "s": 3,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1696083,
+   "n": "Crafty Crimefighter's Notes (Level 170+)",
+   "l": 170,
+   "t": 7,
+   "s": 1,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1696090,
+   "n": "Crafty Private Eye's Notes (Level 170+)",
+   "l": 170,
+   "t": 7,
+   "s": 1,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1663337,
+   "n": "Daemonic Deck of Freezing (Level 170+)",
+   "l": 170,
+   "t": 7,
+   "s": 1,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1663338,
+   "n": "Daemonic Deck of Health (Level 170+)",
+   "l": 170,
+   "t": 7,
+   "s": 4,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1663339,
+   "n": "Daemonic Deck of Infamy (Level 170+)",
+   "l": 170,
+   "t": 7,
+   "s": 3,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1663336,
+   "n": "Daemonic Deck of Overheating (Level 170+)",
+   "l": 170,
+   "t": 7,
+   "s": 0,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1663335,
+   "n": "Daemonic Deck of Overwriting (Level 170+)",
+   "l": 170,
+   "t": 7,
+   "s": 5,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1663340,
+   "n": "Daemonic Deck of Surging (Level 170+)",
+   "l": 170,
+   "t": 7,
+   "s": 2,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1696084,
+   "n": "Dynamic Crimefighter's Notes (Level 170+)",
+   "l": 170,
+   "t": 7,
+   "s": 4,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1696091,
+   "n": "Dynamic Private Eye's Notes (Level 170+)",
+   "l": 170,
+   "t": 7,
+   "s": 4,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1696081,
+   "n": "Grave Crimefighter's Notes (Level 170+)",
+   "l": 170,
+   "t": 7,
+   "s": 5,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1696088,
+   "n": "Grave Private Eye's Notes (Level 170+)",
+   "l": 170,
+   "t": 7,
+   "s": 5,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1625764,
+   "n": "Hunhau's Comet Deck (Level 170+)",
+   "l": 170,
+   "t": 7,
+   "s": 1,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1625767,
+   "n": "Hunhau's Crying Sky Deck (Level 170+)",
+   "l": 170,
+   "t": 7,
+   "s": 2,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1625766,
+   "n": "Hunhau's Heavenly Deck (Level 170+)",
+   "l": 170,
+   "t": 7,
+   "s": 3,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1625763,
+   "n": "Hunhau's Meteoric Deck (Level 170+)",
+   "l": 170,
+   "t": 7,
+   "s": 0,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1625762,
+   "n": "Hunhau's Singularity Deck (Level 170+)",
+   "l": 170,
+   "t": 7,
+   "s": 5,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1625761,
+   "n": "Hunhau's Vacuum Deck (Level 170+)",
+   "l": 170,
+   "t": 7,
+   "s": 6,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1625765,
+   "n": "Hunhau's Xenoform Deck (Level 170+)",
+   "l": 170,
+   "t": 7,
+   "s": 4,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1696080,
+   "n": "Prudent Crimefighter's Notes (Level 170+)",
+   "l": 170,
+   "t": 7,
+   "s": 6,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1696087,
+   "n": "Prudent Private Eye's Notes (Level 170+)",
+   "l": 170,
+   "t": 7,
+   "s": 6,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1696086,
+   "n": "Shocking Crimefighter's Notes (Level 170+)",
+   "l": 170,
+   "t": 7,
+   "s": 2,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1696093,
+   "n": "Shocking Private Eye's Notes (Level 170+)",
+   "l": 170,
+   "t": 7,
+   "s": 2,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1663330,
+   "n": "Unreal Deck of Freezing (Level 170+)",
+   "l": 170,
+   "t": 7,
+   "s": 1,
+   "src": 1030,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1663331,
+   "n": "Unreal Deck of Health (Level 170+)",
+   "l": 170,
+   "t": 7,
+   "s": 4,
+   "src": 1030,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1663332,
+   "n": "Unreal Deck of Infamy (Level 170+)",
+   "l": 170,
+   "t": 7,
+   "s": 3,
+   "src": 1030,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1663329,
+   "n": "Unreal Deck of Overheating (Level 170+)",
+   "l": 170,
+   "t": 7,
+   "s": 0,
+   "src": 1030,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1663328,
+   "n": "Unreal Deck of Overwriting (Level 170+)",
+   "l": 170,
+   "t": 7,
+   "s": 5,
+   "src": 1030,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1663333,
+   "n": "Unreal Deck of Surging (Level 170+)",
+   "l": 170,
+   "t": 7,
+   "s": 2,
+   "src": 1030,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1625757,
+   "n": "Xibalba Comet Deck (Level 170+)",
+   "l": 170,
+   "t": 7,
+   "s": 1,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1625760,
+   "n": "Xibalba Crying Sky Deck (Level 170+)",
+   "l": 170,
+   "t": 7,
+   "s": 2,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1625759,
+   "n": "Xibalba Heavenly Deck (Level 170+)",
+   "l": 170,
+   "t": 7,
+   "s": 3,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1625756,
+   "n": "Xibalba Meteoric Deck (Level 170+)",
+   "l": 170,
+   "t": 7,
+   "s": 0,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1625755,
+   "n": "Xibalba Singularity Deck (Level 170+)",
+   "l": 170,
+   "t": 7,
+   "s": 5,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1625754,
+   "n": "Xibalba Vacuum Deck (Level 170+)",
+   "l": 170,
+   "t": 7,
+   "s": 6,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1625758,
+   "n": "Xibalba Xenoform Deck (Level 170+)",
+   "l": 170,
+   "t": 7,
+   "s": 4,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1712385,
+   "n": "Ardent Crimefighter's Notes (Level 180+)",
+   "l": 180,
+   "t": 7,
+   "s": 0,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1712392,
+   "n": "Ardent Private Eye's Notes (Level 180+)",
+   "l": 180,
+   "t": 7,
+   "s": 0,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1712388,
+   "n": "Clever Crimefighter's Notes (Level 180+)",
+   "l": 180,
+   "t": 7,
+   "s": 3,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1712395,
+   "n": "Clever Private Eye's Notes (Level 180+)",
+   "l": 180,
+   "t": 7,
+   "s": 3,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1712386,
+   "n": "Crafty Crimefighter's Notes (Level 180+)",
+   "l": 180,
+   "t": 7,
+   "s": 1,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1712393,
+   "n": "Crafty Private Eye's Notes (Level 180+)",
+   "l": 180,
+   "t": 7,
+   "s": 1,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1712387,
+   "n": "Dynamic Crimefighter's Notes (Level 180+)",
+   "l": 180,
+   "t": 7,
+   "s": 4,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1712394,
+   "n": "Dynamic Private Eye's Notes (Level 180+)",
+   "l": 180,
+   "t": 7,
+   "s": 4,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1739779,
+   "n": "Emblematic Hanami Cards (Level 180+)",
+   "l": 180,
+   "t": 7,
+   "s": 3,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1739807,
+   "n": "Emblematic Sakura Cards (Level 180+)",
+   "l": 180,
+   "t": 7,
+   "s": 3,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1739777,
+   "n": "Frozen Hanami Cards (Level 180+)",
+   "l": 180,
+   "t": 7,
+   "s": 1,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1739805,
+   "n": "Frozen Sakura Cards (Level 180+)",
+   "l": 180,
+   "t": 7,
+   "s": 1,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1712384,
+   "n": "Grave Crimefighter's Notes (Level 180+)",
+   "l": 180,
+   "t": 7,
+   "s": 5,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1712391,
+   "n": "Grave Private Eye's Notes (Level 180+)",
+   "l": 180,
+   "t": 7,
+   "s": 5,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1739774,
+   "n": "Peaceful Hanami Cards (Level 180+)",
+   "l": 180,
+   "t": 7,
+   "s": 6,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1739802,
+   "n": "Peaceful Sakura Cards (Level 180+)",
+   "l": 180,
+   "t": 7,
+   "s": 6,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1712383,
+   "n": "Prudent Crimefighter's Notes (Level 180+)",
+   "l": 180,
+   "t": 7,
+   "s": 6,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1712390,
+   "n": "Prudent Private Eye's Notes (Level 180+)",
+   "l": 180,
+   "t": 7,
+   "s": 6,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1739776,
+   "n": "Scorching Hanami Cards (Level 180+)",
+   "l": 180,
+   "t": 7,
+   "s": 0,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1739804,
+   "n": "Scorching Sakura Cards (Level 180+)",
+   "l": 180,
+   "t": 7,
+   "s": 0,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1712389,
+   "n": "Shocking Crimefighter's Notes (Level 180+)",
+   "l": 180,
+   "t": 7,
+   "s": 2,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1739780,
+   "n": "Shocking Hanami Cards (Level 180+)",
+   "l": 180,
+   "t": 7,
+   "s": 2,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1712396,
+   "n": "Shocking Private Eye's Notes (Level 180+)",
+   "l": 180,
+   "t": 7,
+   "s": 2,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1739808,
+   "n": "Shocking Sakura Cards (Level 180+)",
+   "l": 180,
+   "t": 7,
+   "s": 2,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1739778,
+   "n": "Vibrant Hanami Cards (Level 180+)",
+   "l": 180,
+   "t": 7,
+   "s": 4,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1739806,
+   "n": "Vibrant Sakura Cards (Level 180+)",
+   "l": 180,
+   "t": 7,
+   "s": 4,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1739775,
+   "n": "Withering Hanami Cards (Level 180+)",
+   "l": 180,
+   "t": 7,
+   "s": 5,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  },
+  {
+   "tid": 1739803,
+   "n": "Withering Sakura Cards (Level 180+)",
+   "l": 180,
+   "t": 7,
+   "s": 5,
+   "src": 1028,
+   "bd": 0,
+   "bg": ""
+  }
+ ]
+}

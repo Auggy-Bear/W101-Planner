@@ -1,0 +1,3915 @@
+{
+ "count": 391,
+ "jewels": [
+  {
+   "id": 1360471,
+   "n": "Sharp-Eye Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-Accuracy-All01",
+   "type": "Accuracy",
+   "effect": "Accuracy",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360560,
+   "n": "Sharp-Shot Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-Accuracy-All02",
+   "type": "Accuracy",
+   "effect": "Accuracy",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360472,
+   "n": "Balance-Eye Citrine",
+   "level": 15,
+   "school": "Balance",
+   "object": "Jewel-ST-Talent-Accuracy-Balance01",
+   "type": "Accuracy",
+   "effect": "Accuracy",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2963.webp"
+  },
+  {
+   "id": 1360500,
+   "n": "Balance-It Citrine",
+   "level": 15,
+   "school": "Balance",
+   "object": "Jewel-ST-Talent-Accuracy-Balance02",
+   "type": "Accuracy",
+   "effect": "Accuracy",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2963.webp"
+  },
+  {
+   "id": 1360561,
+   "n": "Balance-Sniper Citrine",
+   "level": 15,
+   "school": "Balance",
+   "object": "Jewel-ST-Talent-Accuracy-Balance03",
+   "type": "Accuracy",
+   "effect": "Accuracy",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2963.webp"
+  },
+  {
+   "id": 1360473,
+   "n": "Death-Eye Onyx",
+   "level": 15,
+   "school": "Death",
+   "object": "Jewel-ST-Talent-Accuracy-Death01",
+   "type": "Accuracy",
+   "effect": "Accuracy",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2964.webp"
+  },
+  {
+   "id": 1360501,
+   "n": "Death-Shot Onyx",
+   "level": 15,
+   "school": "Death",
+   "object": "Jewel-ST-Talent-Accuracy-Death02",
+   "type": "Accuracy",
+   "effect": "Accuracy",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2964.webp"
+  },
+  {
+   "id": 1360562,
+   "n": "Death-Sniper Onyx",
+   "level": 15,
+   "school": "Death",
+   "object": "Jewel-ST-Talent-Accuracy-Death03",
+   "type": "Accuracy",
+   "effect": "Accuracy",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2964.webp"
+  },
+  {
+   "id": 1360474,
+   "n": "Fire-Eye Ruby",
+   "level": 15,
+   "school": "Fire",
+   "object": "Jewel-ST-Talent-Accuracy-Fire01",
+   "type": "Accuracy",
+   "effect": "Accuracy",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2965.webp"
+  },
+  {
+   "id": 1360502,
+   "n": "Fire-Shot Ruby",
+   "level": 15,
+   "school": "Fire",
+   "object": "Jewel-ST-Talent-Accuracy-Fire02",
+   "type": "Accuracy",
+   "effect": "Accuracy",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2965.webp"
+  },
+  {
+   "id": 1360563,
+   "n": "Fire-Sniper Ruby",
+   "level": 15,
+   "school": "Fire",
+   "object": "Jewel-ST-Talent-Accuracy-Fire03",
+   "type": "Accuracy",
+   "effect": "Accuracy",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2965.webp"
+  },
+  {
+   "id": 1360475,
+   "n": "Ice-Eye Sapphire",
+   "level": 15,
+   "school": "Ice",
+   "object": "Jewel-ST-Talent-Accuracy-Ice01",
+   "type": "Accuracy",
+   "effect": "Accuracy",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2966.webp"
+  },
+  {
+   "id": 1360503,
+   "n": "Ice-Shot Sapphire",
+   "level": 15,
+   "school": "Ice",
+   "object": "Jewel-ST-Talent-Accuracy-Ice02",
+   "type": "Accuracy",
+   "effect": "Accuracy",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2966.webp"
+  },
+  {
+   "id": 1360564,
+   "n": "Ice-Sniper Sapphire",
+   "level": 15,
+   "school": "Ice",
+   "object": "Jewel-ST-Talent-Accuracy-Ice03",
+   "type": "Accuracy",
+   "effect": "Accuracy",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2966.webp"
+  },
+  {
+   "id": 1360476,
+   "n": "Life-Eye Jade",
+   "level": 15,
+   "school": "Life",
+   "object": "Jewel-ST-Talent-Accuracy-Life01",
+   "type": "Accuracy",
+   "effect": "Accuracy",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2967.webp"
+  },
+  {
+   "id": 1360504,
+   "n": "Life-Shot Jade",
+   "level": 15,
+   "school": "Life",
+   "object": "Jewel-ST-Talent-Accuracy-Life02",
+   "type": "Accuracy",
+   "effect": "Accuracy",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2967.webp"
+  },
+  {
+   "id": 1360565,
+   "n": "Life-Sniper Jade",
+   "level": 15,
+   "school": "Life",
+   "object": "Jewel-ST-Talent-Accuracy-Life03",
+   "type": "Accuracy",
+   "effect": "Accuracy",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2967.webp"
+  },
+  {
+   "id": 1360477,
+   "n": "Myth-Eye Peridot",
+   "level": 15,
+   "school": "Myth",
+   "object": "Jewel-ST-Talent-Accuracy-Myth01",
+   "type": "Accuracy",
+   "effect": "Accuracy",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2968.webp"
+  },
+  {
+   "id": 1360505,
+   "n": "Myth-Shot Peridot",
+   "level": 15,
+   "school": "Myth",
+   "object": "Jewel-ST-Talent-Accuracy-Myth02",
+   "type": "Accuracy",
+   "effect": "Accuracy",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2968.webp"
+  },
+  {
+   "id": 1360566,
+   "n": "Myth-Sniper Peridot",
+   "level": 15,
+   "school": "Myth",
+   "object": "Jewel-ST-Talent-Accuracy-Myth03",
+   "type": "Accuracy",
+   "effect": "Accuracy",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2968.webp"
+  },
+  {
+   "id": 1360478,
+   "n": "Storm-Eye Amethyst",
+   "level": 15,
+   "school": "Storm",
+   "object": "Jewel-ST-Talent-Accuracy-Storm01",
+   "type": "Accuracy",
+   "effect": "Accuracy",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2971.webp"
+  },
+  {
+   "id": 1360506,
+   "n": "Storm-Shot Amethyst",
+   "level": 15,
+   "school": "Storm",
+   "object": "Jewel-ST-Talent-Accuracy-Storm02",
+   "type": "Accuracy",
+   "effect": "Accuracy",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2971.webp"
+  },
+  {
+   "id": 1360567,
+   "n": "Storm-Sniper Amethyst",
+   "level": 15,
+   "school": "Storm",
+   "object": "Jewel-ST-Talent-Accuracy-Storm03",
+   "type": "Accuracy",
+   "effect": "Accuracy",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2971.webp"
+  },
+  {
+   "id": 1360611,
+   "n": "Armor Breaker Opal",
+   "level": 50,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-ArmorPiercing-02",
+   "type": "Armor Piercing",
+   "effect": "ArmorPiercing",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360568,
+   "n": "Armor Piercer Opal",
+   "level": 50,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-ArmorPiercing-01",
+   "type": "Armor Piercing",
+   "effect": "ArmorPiercing",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360569,
+   "n": "Blocker Opal",
+   "level": 50,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-Block-All01",
+   "type": "Block",
+   "effect": "Block",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360612,
+   "n": "Defender Opal",
+   "level": 50,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-Block-All02",
+   "type": "Block",
+   "effect": "Block",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360570,
+   "n": "Critical Hitter Opal",
+   "level": 50,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-CriticalHit-All01",
+   "type": "Critical",
+   "effect": "CriticalHit",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360613,
+   "n": "Critical Striker Opal",
+   "level": 50,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-CriticalHit-All02",
+   "type": "Critical",
+   "effect": "CriticalHit",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360614,
+   "n": "Balance Assailant Citrine",
+   "level": 50,
+   "school": "Balance",
+   "object": "Jewel-ST-Talent-CriticalHit-Balance02",
+   "type": "Critical",
+   "effect": "CriticalHit",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2963.webp"
+  },
+  {
+   "id": 1360571,
+   "n": "Balance Striker Citrine",
+   "level": 50,
+   "school": "Balance",
+   "object": "Jewel-ST-Talent-CriticalHit-Balance01",
+   "type": "Critical",
+   "effect": "CriticalHit",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2963.webp"
+  },
+  {
+   "id": 1360615,
+   "n": "Death Assailant Onyx",
+   "level": 50,
+   "school": "Death",
+   "object": "Jewel-ST-Talent-CriticalHit-Death02",
+   "type": "Critical",
+   "effect": "CriticalHit",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2964.webp"
+  },
+  {
+   "id": 1360572,
+   "n": "Death Striker Onyx",
+   "level": 50,
+   "school": "Death",
+   "object": "Jewel-ST-Talent-CriticalHit-Death01",
+   "type": "Critical",
+   "effect": "CriticalHit",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2964.webp"
+  },
+  {
+   "id": 1360616,
+   "n": "Fire Assailant Ruby",
+   "level": 50,
+   "school": "Fire",
+   "object": "Jewel-ST-Talent-CriticalHit-Fire02",
+   "type": "Critical",
+   "effect": "CriticalHit",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2965.webp"
+  },
+  {
+   "id": 1360573,
+   "n": "Fire Striker Ruby",
+   "level": 50,
+   "school": "Fire",
+   "object": "Jewel-ST-Talent-CriticalHit-Fire01",
+   "type": "Critical",
+   "effect": "CriticalHit",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2965.webp"
+  },
+  {
+   "id": 1360617,
+   "n": "Ice Assailant Sapphire",
+   "level": 50,
+   "school": "Ice",
+   "object": "Jewel-ST-Talent-CriticalHit-Ice02",
+   "type": "Critical",
+   "effect": "CriticalHit",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2966.webp"
+  },
+  {
+   "id": 1360574,
+   "n": "Ice Striker Sapphire",
+   "level": 50,
+   "school": "Ice",
+   "object": "Jewel-ST-Talent-CriticalHit-Ice01",
+   "type": "Critical",
+   "effect": "CriticalHit",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2966.webp"
+  },
+  {
+   "id": 1360618,
+   "n": "Life Assailant Jade",
+   "level": 50,
+   "school": "Life",
+   "object": "Jewel-ST-Talent-CriticalHit-Life02",
+   "type": "Critical",
+   "effect": "CriticalHit",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2967.webp"
+  },
+  {
+   "id": 1360575,
+   "n": "Life Striker Jade",
+   "level": 50,
+   "school": "Life",
+   "object": "Jewel-ST-Talent-CriticalHit-Life01",
+   "type": "Critical",
+   "effect": "CriticalHit",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2967.webp"
+  },
+  {
+   "id": 1360619,
+   "n": "Myth Assailant Peridot",
+   "level": 50,
+   "school": "Myth",
+   "object": "Jewel-ST-Talent-CriticalHit-Myth02",
+   "type": "Critical",
+   "effect": "CriticalHit",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2968.webp"
+  },
+  {
+   "id": 1360576,
+   "n": "Myth Striker Peridot",
+   "level": 50,
+   "school": "Myth",
+   "object": "Jewel-ST-Talent-CriticalHit-Myth01",
+   "type": "Critical",
+   "effect": "CriticalHit",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2968.webp"
+  },
+  {
+   "id": 1360620,
+   "n": "Storm Assailant Amethyst",
+   "level": 50,
+   "school": "Storm",
+   "object": "Jewel-ST-Talent-CriticalHit-Storm02",
+   "type": "Critical",
+   "effect": "CriticalHit",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2971.webp"
+  },
+  {
+   "id": 1360577,
+   "n": "Storm Striker Amethyst",
+   "level": 50,
+   "school": "Storm",
+   "object": "Jewel-ST-Talent-CriticalHit-Storm01",
+   "type": "Critical",
+   "effect": "CriticalHit",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2971.webp"
+  },
+  {
+   "id": 1360539,
+   "n": "Pain-Bringer Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-Damage-All01",
+   "type": "Damage",
+   "effect": "Damage",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360578,
+   "n": "Pain-Giver Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-Damage-All02",
+   "type": "Damage",
+   "effect": "Damage",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360479,
+   "n": "Balance-Boon Citrine",
+   "level": 15,
+   "school": "Balance",
+   "object": "Jewel-ST-Talent-Damage-Balance01",
+   "type": "Damage",
+   "effect": "Damage",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2963.webp"
+  },
+  {
+   "id": 1360579,
+   "n": "Balance-Dealer Citrine",
+   "level": 15,
+   "school": "Balance",
+   "object": "Jewel-ST-Talent-Damage-Balance03",
+   "type": "Damage",
+   "effect": "Damage",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2963.webp"
+  },
+  {
+   "id": 1360507,
+   "n": "Balance-Giver Citrine",
+   "level": 15,
+   "school": "Balance",
+   "object": "Jewel-ST-Talent-Damage-Balance02",
+   "type": "Damage",
+   "effect": "Damage",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2963.webp"
+  },
+  {
+   "id": 1360480,
+   "n": "Death-Boon Onyx",
+   "level": 15,
+   "school": "Death",
+   "object": "Jewel-ST-Talent-Damage-Death01",
+   "type": "Damage",
+   "effect": "Damage",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2964.webp"
+  },
+  {
+   "id": 1360580,
+   "n": "Death-Dealer Onyx",
+   "level": 15,
+   "school": "Death",
+   "object": "Jewel-ST-Talent-Damage-Death03",
+   "type": "Damage",
+   "effect": "Damage",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2964.webp"
+  },
+  {
+   "id": 1360508,
+   "n": "Death-Giver Onyx",
+   "level": 15,
+   "school": "Death",
+   "object": "Jewel-ST-Talent-Damage-Death02",
+   "type": "Damage",
+   "effect": "Damage",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2964.webp"
+  },
+  {
+   "id": 1360481,
+   "n": "Fire-Boon Ruby",
+   "level": 15,
+   "school": "Fire",
+   "object": "Jewel-ST-Talent-Damage-Fire01",
+   "type": "Damage",
+   "effect": "Damage",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2965.webp"
+  },
+  {
+   "id": 1360581,
+   "n": "Fire-Dealer Ruby",
+   "level": 15,
+   "school": "Fire",
+   "object": "Jewel-ST-Talent-Damage-Fire03",
+   "type": "Damage",
+   "effect": "Damage",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2965.webp"
+  },
+  {
+   "id": 1360509,
+   "n": "Fire-Giver Ruby",
+   "level": 15,
+   "school": "Fire",
+   "object": "Jewel-ST-Talent-Damage-Fire02",
+   "type": "Damage",
+   "effect": "Damage",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2965.webp"
+  },
+  {
+   "id": 1360482,
+   "n": "Ice-Boon Sapphire",
+   "level": 15,
+   "school": "Ice",
+   "object": "Jewel-ST-Talent-Damage-Ice01",
+   "type": "Damage",
+   "effect": "Damage",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2966.webp"
+  },
+  {
+   "id": 1360582,
+   "n": "Ice-Dealer Sapphire",
+   "level": 15,
+   "school": "Ice",
+   "object": "Jewel-ST-Talent-Damage-Ice03",
+   "type": "Damage",
+   "effect": "Damage",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2966.webp"
+  },
+  {
+   "id": 1360510,
+   "n": "Ice-Giver Sapphire",
+   "level": 15,
+   "school": "Ice",
+   "object": "Jewel-ST-Talent-Damage-Ice02",
+   "type": "Damage",
+   "effect": "Damage",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2966.webp"
+  },
+  {
+   "id": 1360483,
+   "n": "Life-Boon Jade",
+   "level": 15,
+   "school": "Life",
+   "object": "Jewel-ST-Talent-Damage-Life01",
+   "type": "Damage",
+   "effect": "Damage",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2967.webp"
+  },
+  {
+   "id": 1360583,
+   "n": "Life-Bringer Jade",
+   "level": 15,
+   "school": "Life",
+   "object": "Jewel-ST-Talent-Damage-Life03",
+   "type": "Damage",
+   "effect": "Damage",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2967.webp"
+  },
+  {
+   "id": 1360511,
+   "n": "Life-Giver Jade",
+   "level": 15,
+   "school": "Life",
+   "object": "Jewel-ST-Talent-Damage-Life02",
+   "type": "Damage",
+   "effect": "Damage",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2967.webp"
+  },
+  {
+   "id": 1360484,
+   "n": "Myth-Boon Peridot",
+   "level": 15,
+   "school": "Myth",
+   "object": "Jewel-ST-Talent-Damage-Myth01",
+   "type": "Damage",
+   "effect": "Damage",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2968.webp"
+  },
+  {
+   "id": 1360584,
+   "n": "Myth-Dealer Peridot",
+   "level": 15,
+   "school": "Myth",
+   "object": "Jewel-ST-Talent-Damage-Myth03",
+   "type": "Damage",
+   "effect": "Damage",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2968.webp"
+  },
+  {
+   "id": 1360512,
+   "n": "Myth-Giver Peridot",
+   "level": 15,
+   "school": "Myth",
+   "object": "Jewel-ST-Talent-Damage-Myth02",
+   "type": "Damage",
+   "effect": "Damage",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2968.webp"
+  },
+  {
+   "id": 1360485,
+   "n": "Storm-Boon Amethyst",
+   "level": 15,
+   "school": "Storm",
+   "object": "Jewel-ST-Talent-Damage-Storm01",
+   "type": "Damage",
+   "effect": "Damage",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2971.webp"
+  },
+  {
+   "id": 1360585,
+   "n": "Storm-Dealer Amethyst",
+   "level": 15,
+   "school": "Storm",
+   "object": "Jewel-ST-Talent-Damage-Storm03",
+   "type": "Damage",
+   "effect": "Damage",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2971.webp"
+  },
+  {
+   "id": 1360513,
+   "n": "Storm-Giver Amethyst",
+   "level": 15,
+   "school": "Storm",
+   "object": "Jewel-ST-Talent-Damage-Storm02",
+   "type": "Damage",
+   "effect": "Damage",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2971.webp"
+  },
+  {
+   "id": 1360542,
+   "n": "Healer Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-LifeHealing-01",
+   "type": "Healing",
+   "effect": "LifeHealing",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360541,
+   "n": "Healthy Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-IncHealing-01",
+   "type": "Healing",
+   "effect": "IncHealing",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360587,
+   "n": "Lively Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-IncHealing-02",
+   "type": "Healing",
+   "effect": "IncHealing",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360588,
+   "n": "Medic Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-LifeHealing-02",
+   "type": "Healing",
+   "effect": "LifeHealing",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360817,
+   "n": "Immunity Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-Immunity-Self01",
+   "type": "Other",
+   "effect": "Immunity",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360689,
+   "n": "Unbreakable Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-Immunity-Self02",
+   "type": "Other",
+   "effect": "Immunity",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1446116,
+   "n": "Chi-Focus Citrine",
+   "level": 15,
+   "school": "Balance",
+   "object": "Jewel-ST-BH-Balance-02",
+   "type": "Other",
+   "effect": "Balance",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2963.webp"
+  },
+  {
+   "id": 1446108,
+   "n": "Ninjitsu Citrine",
+   "level": 15,
+   "school": "Balance",
+   "object": "Jewel-ST-BH-Balance-01",
+   "type": "Other",
+   "effect": "Balance",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2963.webp"
+  },
+  {
+   "id": 1446048,
+   "n": "TESTING PURPOSES",
+   "level": 0,
+   "school": "Balance",
+   "object": "Jewel-ST-FX-Test",
+   "type": "Other",
+   "effect": "Test",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2963.webp"
+  },
+  {
+   "id": 1446107,
+   "n": "Dire Omen Onyx",
+   "level": 15,
+   "school": "Death",
+   "object": "Jewel-ST-BH-Death-01",
+   "type": "Other",
+   "effect": "Death",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2964.webp"
+  },
+  {
+   "id": 1446115,
+   "n": "Mortal Toil Onyx",
+   "level": 15,
+   "school": "Death",
+   "object": "Jewel-ST-BH-Death-02",
+   "type": "Other",
+   "effect": "Death",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2964.webp"
+  },
+  {
+   "id": 1446102,
+   "n": "Fire and Brimstone Ruby",
+   "level": 15,
+   "school": "Fire",
+   "object": "Jewel-ST-BH-Fire-01",
+   "type": "Other",
+   "effect": "Fire",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2965.webp"
+  },
+  {
+   "id": 1446110,
+   "n": "Melting Point Ruby",
+   "level": 15,
+   "school": "Fire",
+   "object": "Jewel-ST-BH-Fire-02",
+   "type": "Other",
+   "effect": "Fire",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2965.webp"
+  },
+  {
+   "id": 1446103,
+   "n": "Bitter Winter Sapphire",
+   "level": 15,
+   "school": "Ice",
+   "object": "Jewel-ST-BH-Ice-01",
+   "type": "Other",
+   "effect": "Ice",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2966.webp"
+  },
+  {
+   "id": 1446111,
+   "n": "Frozen Solid Sapphire",
+   "level": 15,
+   "school": "Ice",
+   "object": "Jewel-ST-BH-Ice-02",
+   "type": "Other",
+   "effect": "Ice",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2966.webp"
+  },
+  {
+   "id": 1446106,
+   "n": "Hard Life Jade",
+   "level": 15,
+   "school": "Life",
+   "object": "Jewel-ST-BH-Life-01",
+   "type": "Other",
+   "effect": "Life",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2967.webp"
+  },
+  {
+   "id": 1446114,
+   "n": "Lifesaver Jade",
+   "level": 15,
+   "school": "Life",
+   "object": "Jewel-ST-BH-Life-02",
+   "type": "Other",
+   "effect": "Life",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2967.webp"
+  },
+  {
+   "id": 1446105,
+   "n": "Stuff of Legends Peridot",
+   "level": 15,
+   "school": "Myth",
+   "object": "Jewel-ST-BH-Myth-01",
+   "type": "Other",
+   "effect": "Myth",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2968.webp"
+  },
+  {
+   "id": 1446113,
+   "n": "Twist of Fate Peridot",
+   "level": 15,
+   "school": "Myth",
+   "object": "Jewel-ST-BH-Myth-02",
+   "type": "Other",
+   "effect": "Myth",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2968.webp"
+  },
+  {
+   "id": 1446112,
+   "n": "High Voltage Amethyst",
+   "level": 15,
+   "school": "Storm",
+   "object": "Jewel-ST-BH-Storm-02",
+   "type": "Other",
+   "effect": "Storm",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2971.webp"
+  },
+  {
+   "id": 1446104,
+   "n": "Sinking Feeling Amethyst",
+   "level": 15,
+   "school": "Storm",
+   "object": "Jewel-ST-BH-Storm-01",
+   "type": "Other",
+   "effect": "Storm",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2971.webp"
+  },
+  {
+   "id": 1360486,
+   "n": "Add Health Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-Health01",
+   "type": "Pet Stats",
+   "effect": "Health01",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360534,
+   "n": "Adroit Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-Stat02-StrInt02",
+   "type": "Pet Stats",
+   "effect": "Stat02",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1688314,
+   "n": "Archmastery Boost Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-Archmastery-All01",
+   "type": "Pet Stats",
+   "effect": "Archmastery",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360546,
+   "n": "Astute Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-Stat01-Int03",
+   "type": "Pet Stats",
+   "effect": "Stat01",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360533,
+   "n": "Attentive Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-Stat02-IntWill02",
+   "type": "Pet Stats",
+   "effect": "Stat02",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360607,
+   "n": "Best of Show Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-Stat02-StrInt04",
+   "type": "Pet Stats",
+   "effect": "Stat02",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360778,
+   "n": "Big Energy Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-Energy-02",
+   "type": "Pet Stats",
+   "effect": "Energy",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360598,
+   "n": "Brilliant Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-Stat01-Int04",
+   "type": "Pet Stats",
+   "effect": "Stat01",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360496,
+   "n": "Calculating Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-Stat01-Int01",
+   "type": "Pet Stats",
+   "effect": "Stat01",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360527,
+   "n": "Canny Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-Stat01-Will02",
+   "type": "Pet Stats",
+   "effect": "Stat01",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360559,
+   "n": "Careful Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-Stat02-WillPwr03",
+   "type": "Pet Stats",
+   "effect": "Stat02",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360609,
+   "n": "Cautious Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-Stat02-StrWill04",
+   "type": "Pet Stats",
+   "effect": "Stat02",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360497,
+   "n": "Cheeky Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-Stat01-Pwr01",
+   "type": "Pet Stats",
+   "effect": "Stat01",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360551,
+   "n": "Courageous Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-Stat02-AgiPwr03",
+   "type": "Pet Stats",
+   "effect": "Stat02",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360549,
+   "n": "Crafty Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-Stat01-Will03",
+   "type": "Pet Stats",
+   "effect": "Stat01",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360602,
+   "n": "Cunning Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-Stat02-AgiInt04",
+   "type": "Pet Stats",
+   "effect": "Stat02",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360557,
+   "n": "Dashing Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-Stat02-StrPwr03",
+   "type": "Pet Stats",
+   "effect": "Stat02",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1523883,
+   "n": "Debilitation Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-AM-All-06",
+   "type": "Pet Stats",
+   "effect": "All",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360536,
+   "n": "Dependable Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-Stat02-StrWill02",
+   "type": "Pet Stats",
+   "effect": "Stat02",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360530,
+   "n": "Determined Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-Stat02-AgiStr02",
+   "type": "Pet Stats",
+   "effect": "Stat02",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360495,
+   "n": "Dogged Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-Stat01-Agi01",
+   "type": "Pet Stats",
+   "effect": "Stat01",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360545,
+   "n": "Durable Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-Stat01-Agi03",
+   "type": "Pet Stats",
+   "effect": "Stat01",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360525,
+   "n": "Eager Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-Stat01-Pwr02",
+   "type": "Pet Stats",
+   "effect": "Stat01",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360604,
+   "n": "Early Bird Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-Stat02-AgiWill04",
+   "type": "Pet Stats",
+   "effect": "Stat02",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360528,
+   "n": "Effective Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-Stat02-AgiInt02",
+   "type": "Pet Stats",
+   "effect": "Stat02",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360535,
+   "n": "Effervescent Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-Stat02-StrPwr02",
+   "type": "Pet Stats",
+   "effect": "Stat02",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360550,
+   "n": "Efficient Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-Stat02-AgiInt03",
+   "type": "Pet Stats",
+   "effect": "Stat02",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360777,
+   "n": "Energy Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-Energy-01",
+   "type": "Pet Stats",
+   "effect": "Energy",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360674,
+   "n": "Enfeeble Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-ModAllStats-All01",
+   "type": "Pet Stats",
+   "effect": "ModAllStats",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360698,
+   "n": "Enfeeblement Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-ModAllStats-All02",
+   "type": "Pet Stats",
+   "effect": "ModAllStats",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360487,
+   "n": "Extra Mana Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-Mana01",
+   "type": "Pet Stats",
+   "effect": "Mana01",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1523884,
+   "n": "Ferocity Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-AM-All-07",
+   "type": "Pet Stats",
+   "effect": "All",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360621,
+   "n": "Fishing Luck Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-Fishing-Luck01",
+   "type": "Pet Stats",
+   "effect": "Fishing",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1523885,
+   "n": "Flourishing Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-AM-All-08",
+   "type": "Pet Stats",
+   "effect": "All",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360537,
+   "n": "Forceful Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-Stat02-WillPwr02",
+   "type": "Pet Stats",
+   "effect": "Stat02",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360554,
+   "n": "Gifted Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-Stat02-IntPwr03",
+   "type": "Pet Stats",
+   "effect": "Stat02",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360781,
+   "n": "Gold Miner Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-Gold-01",
+   "type": "Pet Stats",
+   "effect": "Gold",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1523881,
+   "n": "Headstrong Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-AM-All-04",
+   "type": "Pet Stats",
+   "effect": "All",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360514,
+   "n": "Health Boost Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-Health02",
+   "type": "Pet Stats",
+   "effect": "Health02",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360586,
+   "n": "Health Bounty Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-Health04",
+   "type": "Pet Stats",
+   "effect": "Health04",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360540,
+   "n": "Health Gift Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-Health03",
+   "type": "Pet Stats",
+   "effect": "Health03",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360498,
+   "n": "Hearty Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-Stat01-Str01",
+   "type": "Pet Stats",
+   "effect": "Stat01",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360779,
+   "n": "Huge Energy Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-Energy-03",
+   "type": "Pet Stats",
+   "effect": "Energy",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1523882,
+   "n": "Intensity Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-AM-All-05",
+   "type": "Pet Stats",
+   "effect": "All",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360529,
+   "n": "Intrepid Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-Stat02-AgiPwr02",
+   "type": "Pet Stats",
+   "effect": "Stat02",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360555,
+   "n": "Intuitive Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-Stat02-IntWill03",
+   "type": "Pet Stats",
+   "effect": "Stat02",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1519385,
+   "n": "Invigorating Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-AM-All-01",
+   "type": "Pet Stats",
+   "effect": "All",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360515,
+   "n": "Mana Boost Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-Mana02",
+   "type": "Pet Stats",
+   "effect": "Mana02",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360589,
+   "n": "Mana Bounty Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-Mana04",
+   "type": "Pet Stats",
+   "effect": "Mana04",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360543,
+   "n": "Mana Gift Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-Mana03",
+   "type": "Pet Stats",
+   "effect": "Mana03",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1446117,
+   "n": "Miasma Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-BH-All-02",
+   "type": "Pet Stats",
+   "effect": "All",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360600,
+   "n": "Mighty Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-Stat01-Str04",
+   "type": "Pet Stats",
+   "effect": "Stat01",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360606,
+   "n": "Perceptive Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-Stat02-IntWill04",
+   "type": "Pet Stats",
+   "effect": "Stat02",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360538,
+   "n": "Pip Boost Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-Conversion-Pips01",
+   "type": "Pet Stats",
+   "effect": "Conversion",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360826,
+   "n": "Pip o'Plenty Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-Pips",
+   "type": "Pet Stats",
+   "effect": "Pips",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1519387,
+   "n": "Plague Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-AM-All-03",
+   "type": "Pet Stats",
+   "effect": "All",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360599,
+   "n": "Powerful Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-Stat01-Pwr04",
+   "type": "Pet Stats",
+   "effect": "Stat01",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360532,
+   "n": "Quick-Witted Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-Stat02-IntPwr02",
+   "type": "Pet Stats",
+   "effect": "Stat02",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360597,
+   "n": "Relentless Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-Stat01-Agi04",
+   "type": "Pet Stats",
+   "effect": "Stat01",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360605,
+   "n": "Resourceful Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-Stat02-IntPwr04",
+   "type": "Pet Stats",
+   "effect": "Stat02",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360526,
+   "n": "Rugged Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-Stat01-Str02",
+   "type": "Pet Stats",
+   "effect": "Stat01",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360524,
+   "n": "Sharp Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-Stat01-Int02",
+   "type": "Pet Stats",
+   "effect": "Stat01",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360643,
+   "n": "Sideswipe Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-ModAgi-All01",
+   "type": "Pet Stats",
+   "effect": "ModAgi",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360547,
+   "n": "Spirited Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-Stat01-Pwr03",
+   "type": "Pet Stats",
+   "effect": "Stat01",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360556,
+   "n": "Stalwart Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-Stat02-StrInt03",
+   "type": "Pet Stats",
+   "effect": "Stat02",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360523,
+   "n": "Steadfast Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-Stat01-Agi02",
+   "type": "Pet Stats",
+   "effect": "Stat01",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360531,
+   "n": "Sturdy Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-Stat02-AgiWill02",
+   "type": "Pet Stats",
+   "effect": "Stat02",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360548,
+   "n": "Tenacious Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-Stat01-Str03",
+   "type": "Pet Stats",
+   "effect": "Stat01",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360601,
+   "n": "Thinkin' Cap Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-Stat01-Will04",
+   "type": "Pet Stats",
+   "effect": "Stat01",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360552,
+   "n": "Tireless Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-Stat02-AgiStr03",
+   "type": "Pet Stats",
+   "effect": "Stat02",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1519386,
+   "n": "Transcendent Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-AM-All-02",
+   "type": "Pet Stats",
+   "effect": "All",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360780,
+   "n": "Ultra Energy Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-Energy-04",
+   "type": "Pet Stats",
+   "effect": "Energy",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1446109,
+   "n": "Undauntable Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-BH-All-01",
+   "type": "Pet Stats",
+   "effect": "All",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360603,
+   "n": "Unshakeable Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-Stat02-AgiStr04",
+   "type": "Pet Stats",
+   "effect": "Stat02",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360558,
+   "n": "Vigilant Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-Stat02-StrWill03",
+   "type": "Pet Stats",
+   "effect": "Stat02",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360608,
+   "n": "Vigorous Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-Stat02-StrPwr04",
+   "type": "Pet Stats",
+   "effect": "Stat02",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360553,
+   "n": "Well Trained Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-Stat02-AgiWill03",
+   "type": "Pet Stats",
+   "effect": "Stat02",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360677,
+   "n": "Wipeout Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-ModAgi-All02",
+   "type": "Pet Stats",
+   "effect": "ModAgi",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360499,
+   "n": "Wise Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-Stat01-Will01",
+   "type": "Pet Stats",
+   "effect": "Stat01",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360544,
+   "n": "Spell-Defying Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-Resist-All01",
+   "type": "Resist",
+   "effect": "Resist",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360622,
+   "n": "Spell-Proof Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-Resist-All02",
+   "type": "Resist",
+   "effect": "Resist",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360488,
+   "n": "Balance-Off Citrine",
+   "level": 15,
+   "school": "Balance",
+   "object": "Jewel-ST-Talent-Resist-Balance01",
+   "type": "Resist",
+   "effect": "Resist",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2963.webp"
+  },
+  {
+   "id": 1360590,
+   "n": "Balance-Ward Citrine",
+   "level": 15,
+   "school": "Balance",
+   "object": "Jewel-ST-Talent-Resist-Balance03",
+   "type": "Resist",
+   "effect": "Resist",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2963.webp"
+  },
+  {
+   "id": 1360516,
+   "n": "Unbalancer Citrine",
+   "level": 15,
+   "school": "Balance",
+   "object": "Jewel-ST-Talent-Resist-Balance02",
+   "type": "Resist",
+   "effect": "Resist",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2963.webp"
+  },
+  {
+   "id": 1360489,
+   "n": "Death-Away Onyx",
+   "level": 15,
+   "school": "Death",
+   "object": "Jewel-ST-Talent-Resist-Death01",
+   "type": "Resist",
+   "effect": "Resist",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2964.webp"
+  },
+  {
+   "id": 1360517,
+   "n": "Death-Proof Onyx",
+   "level": 15,
+   "school": "Death",
+   "object": "Jewel-ST-Talent-Resist-Death02",
+   "type": "Resist",
+   "effect": "Resist",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2964.webp"
+  },
+  {
+   "id": 1360591,
+   "n": "Death-Ward Onyx",
+   "level": 15,
+   "school": "Death",
+   "object": "Jewel-ST-Talent-Resist-Death03",
+   "type": "Resist",
+   "effect": "Resist",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2964.webp"
+  },
+  {
+   "id": 1360490,
+   "n": "Fire-Away Ruby",
+   "level": 15,
+   "school": "Fire",
+   "object": "Jewel-ST-Talent-Resist-Fire01",
+   "type": "Resist",
+   "effect": "Resist",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2965.webp"
+  },
+  {
+   "id": 1360518,
+   "n": "Fire-Proof Ruby",
+   "level": 15,
+   "school": "Fire",
+   "object": "Jewel-ST-Talent-Resist-Fire02",
+   "type": "Resist",
+   "effect": "Resist",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2965.webp"
+  },
+  {
+   "id": 1360592,
+   "n": "Fire-Ward Ruby",
+   "level": 15,
+   "school": "Fire",
+   "object": "Jewel-ST-Talent-Resist-Fire03",
+   "type": "Resist",
+   "effect": "Resist",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2965.webp"
+  },
+  {
+   "id": 1360491,
+   "n": "Ice-Away Sapphire",
+   "level": 15,
+   "school": "Ice",
+   "object": "Jewel-ST-Talent-Resist-Ice01",
+   "type": "Resist",
+   "effect": "Resist",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2966.webp"
+  },
+  {
+   "id": 1360519,
+   "n": "Ice-Proof Sapphire",
+   "level": 15,
+   "school": "Ice",
+   "object": "Jewel-ST-Talent-Resist-Ice02",
+   "type": "Resist",
+   "effect": "Resist",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2966.webp"
+  },
+  {
+   "id": 1360593,
+   "n": "Ice-Ward Sapphire",
+   "level": 15,
+   "school": "Ice",
+   "object": "Jewel-ST-Talent-Resist-Ice03",
+   "type": "Resist",
+   "effect": "Resist",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2966.webp"
+  },
+  {
+   "id": 1360492,
+   "n": "Life-Away Jade",
+   "level": 15,
+   "school": "Life",
+   "object": "Jewel-ST-Talent-Resist-Life01",
+   "type": "Resist",
+   "effect": "Resist",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2967.webp"
+  },
+  {
+   "id": 1360520,
+   "n": "Life-Proof Jade",
+   "level": 15,
+   "school": "Life",
+   "object": "Jewel-ST-Talent-Resist-Life02",
+   "type": "Resist",
+   "effect": "Resist",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2967.webp"
+  },
+  {
+   "id": 1360594,
+   "n": "Life-Ward Jade",
+   "level": 15,
+   "school": "Life",
+   "object": "Jewel-ST-Talent-Resist-Life03",
+   "type": "Resist",
+   "effect": "Resist",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2967.webp"
+  },
+  {
+   "id": 1360493,
+   "n": "Myth-Away Peridot",
+   "level": 15,
+   "school": "Myth",
+   "object": "Jewel-ST-Talent-Resist-Myth01",
+   "type": "Resist",
+   "effect": "Resist",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2968.webp"
+  },
+  {
+   "id": 1360521,
+   "n": "Myth-Proof Peridot",
+   "level": 15,
+   "school": "Myth",
+   "object": "Jewel-ST-Talent-Resist-Myth02",
+   "type": "Resist",
+   "effect": "Resist",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2968.webp"
+  },
+  {
+   "id": 1360595,
+   "n": "Myth-Ward Peridot",
+   "level": 15,
+   "school": "Myth",
+   "object": "Jewel-ST-Talent-Resist-Myth03",
+   "type": "Resist",
+   "effect": "Resist",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2968.webp"
+  },
+  {
+   "id": 1360494,
+   "n": "Storm-Away Amethyst",
+   "level": 15,
+   "school": "Storm",
+   "object": "Jewel-ST-Talent-Resist-Storm01",
+   "type": "Resist",
+   "effect": "Resist",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2971.webp"
+  },
+  {
+   "id": 1360522,
+   "n": "Storm-Proof Amethyst",
+   "level": 15,
+   "school": "Storm",
+   "object": "Jewel-ST-Talent-Resist-Storm02",
+   "type": "Resist",
+   "effect": "Resist",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2971.webp"
+  },
+  {
+   "id": 1360596,
+   "n": "Storm-Ward Amethyst",
+   "level": 15,
+   "school": "Storm",
+   "object": "Jewel-ST-Talent-Resist-Storm03",
+   "type": "Resist",
+   "effect": "Resist",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2971.webp"
+  },
+  {
+   "id": 1360719,
+   "n": "Accurate Talent Opal",
+   "level": 52,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-Spell-Sun6",
+   "type": "Spell",
+   "effect": "Spell",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360754,
+   "n": "Amplify Talent Opal",
+   "level": 52,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-Spell-Star2",
+   "type": "Spell",
+   "effect": "Spell",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360732,
+   "n": "Berserk Talent Opal",
+   "level": 66,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-Spell-Star6",
+   "type": "Spell",
+   "effect": "Spell",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360769,
+   "n": "Cat Bandit Opal",
+   "level": 54,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-Spell-Moon3",
+   "type": "Spell",
+   "effect": "Spell",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360773,
+   "n": "Colossus Opal",
+   "level": 56,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-Spell-Moon7",
+   "type": "Spell",
+   "effect": "Spell",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360757,
+   "n": "Conviction Talent Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-Spell-Star7",
+   "type": "Spell",
+   "effect": "Spell",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360771,
+   "n": "Draconian Opal",
+   "level": 58,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-Spell-Moon5",
+   "type": "Spell",
+   "effect": "Spell",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360756,
+   "n": "Empowerment Talent Opal",
+   "level": 58,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-Spell-Star5",
+   "type": "Spell",
+   "effect": "Spell",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360774,
+   "n": "Fire Elemental Opal",
+   "level": 57,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-Spell-Moon8",
+   "type": "Spell",
+   "effect": "Spell",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360753,
+   "n": "Fortify Talent Opal",
+   "level": 50,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-Spell-Star1",
+   "type": "Spell",
+   "effect": "Spell",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360763,
+   "n": "Gargantuan Talent Opal",
+   "level": 58,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-Spell-Sun4",
+   "type": "Spell",
+   "effect": "Spell",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360718,
+   "n": "Giant Talent Opal",
+   "level": 52,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-Spell-Sun2",
+   "type": "Spell",
+   "effect": "Spell",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360767,
+   "n": "Gobbler Opal",
+   "level": 50,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-Spell-Moon1",
+   "type": "Spell",
+   "effect": "Spell",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360731,
+   "n": "Infallible Talent Opal",
+   "level": 54,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-Spell-Star3",
+   "type": "Spell",
+   "effect": "Spell",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360708,
+   "n": "Keen Eyes Talent Opal",
+   "level": 50,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-Spell-Sun5",
+   "type": "Spell",
+   "effect": "Spell",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360768,
+   "n": "Mander Opal",
+   "level": 52,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-Spell-Moon2",
+   "type": "Spell",
+   "effect": "Spell",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360758,
+   "n": "Mend Talent Opal",
+   "level": 66,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-Spell-Star8",
+   "type": "Spell",
+   "effect": "Spell",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360728,
+   "n": "Monstrous Talent Opal",
+   "level": 56,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-Spell-Sun3",
+   "type": "Spell",
+   "effect": "Spell",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360770,
+   "n": "Ninja Pig Opal",
+   "level": 56,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-Spell-Moon4",
+   "type": "Spell",
+   "effect": "Spell",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360729,
+   "n": "Sniper Talent Opal",
+   "level": 56,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-Spell-Sun7",
+   "type": "Spell",
+   "effect": "Spell",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360775,
+   "n": "Storm Elemental Opal",
+   "level": 58,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-Spell-Moon9",
+   "type": "Spell",
+   "effect": "Spell",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360707,
+   "n": "Strong Talent Opal",
+   "level": 50,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-Spell-Sun1",
+   "type": "Spell",
+   "effect": "Spell",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360772,
+   "n": "Treant Opal",
+   "level": 55,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-Spell-Moon6",
+   "type": "Spell",
+   "effect": "Spell",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360764,
+   "n": "Unstoppable Talent Opal",
+   "level": 58,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-Spell-Sun8",
+   "type": "Spell",
+   "effect": "Spell",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360755,
+   "n": "Vengeance Talent Opal",
+   "level": 56,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-Spell-Star4",
+   "type": "Spell",
+   "effect": "Spell",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360730,
+   "n": "Aura Crush Citrine",
+   "level": 75,
+   "school": "Balance",
+   "object": "Jewel-ST-Talent-Spell-Supernova",
+   "type": "Spell",
+   "effect": "Spell",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2963.webp"
+  },
+  {
+   "id": 1360734,
+   "n": "Balanceblade Talent Citrine",
+   "level": 15,
+   "school": "Balance",
+   "object": "Jewel-ST-Talent-Spell-Balance04",
+   "type": "Spell",
+   "effect": "Spell",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2963.webp"
+  },
+  {
+   "id": 1360750,
+   "n": "Clock Spider Citrine",
+   "level": 15,
+   "school": "Balance",
+   "object": "Jewel-ST-Talent-Spell-SpiderBalance01",
+   "type": "Spell",
+   "effect": "Spell",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2963.webp"
+  },
+  {
+   "id": 1360720,
+   "n": "Feeling Weak Citrine",
+   "level": 15,
+   "school": "Balance",
+   "object": "Jewel-ST-Talent-Spell-Balance02",
+   "type": "Spell",
+   "effect": "Spell",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2963.webp"
+  },
+  {
+   "id": 1360709,
+   "n": "Hexster Citrine",
+   "level": 15,
+   "school": "Balance",
+   "object": "Jewel-ST-Talent-Spell-Balance01",
+   "type": "Spell",
+   "effect": "Spell",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2963.webp"
+  },
+  {
+   "id": 1360749,
+   "n": "Mulligan's Shuffle Citrine",
+   "level": 20,
+   "school": "Balance",
+   "object": "Jewel-ST-Talent-Spell-Reshuffle",
+   "type": "Spell",
+   "effect": "Spell",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2963.webp"
+  },
+  {
+   "id": 1360710,
+   "n": "Power Player Citrine",
+   "level": 22,
+   "school": "Balance",
+   "object": "Jewel-ST-Talent-Spell-Balance03",
+   "type": "Spell",
+   "effect": "Spell",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2963.webp"
+  },
+  {
+   "id": 1360699,
+   "n": "Purloin Health Talent Citrine",
+   "level": 25,
+   "school": "Balance",
+   "object": "Jewel-ST-Talent-Spell-Balance05",
+   "type": "Spell",
+   "effect": "Spell",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2963.webp"
+  },
+  {
+   "id": 1360722,
+   "n": "Animate Skeleton Onyx",
+   "level": 28,
+   "school": "Death",
+   "object": "Jewel-ST-Talent-Spell-Death06",
+   "type": "Spell",
+   "effect": "Spell",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2964.webp"
+  },
+  {
+   "id": 1360751,
+   "n": "Black Widow Onyx",
+   "level": 15,
+   "school": "Death",
+   "object": "Jewel-ST-Talent-Spell-SpiderDeath01",
+   "type": "Spell",
+   "effect": "Spell",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2964.webp"
+  },
+  {
+   "id": 1360700,
+   "n": "Curse Giver Onyx",
+   "level": 18,
+   "school": "Death",
+   "object": "Jewel-ST-Talent-Spell-Death01",
+   "type": "Spell",
+   "effect": "Spell",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2964.webp"
+  },
+  {
+   "id": 1360712,
+   "n": "Feinting Spell Onyx",
+   "level": 26,
+   "school": "Death",
+   "object": "Jewel-ST-Talent-Spell-Death02",
+   "type": "Spell",
+   "effect": "Spell",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2964.webp"
+  },
+  {
+   "id": 1360738,
+   "n": "Infector Onyx",
+   "level": 15,
+   "school": "Death",
+   "object": "Jewel-ST-Talent-Spell-Death04",
+   "type": "Spell",
+   "effect": "Spell",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2964.webp"
+  },
+  {
+   "id": 1360711,
+   "n": "No Pain, No Gain Onyx",
+   "level": 35,
+   "school": "Death",
+   "object": "Jewel-ST-Talent-Spell-DarkPact",
+   "type": "Spell",
+   "effect": "Spell",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2964.webp"
+  },
+  {
+   "id": 1360721,
+   "n": "Plaguebringer Onyx",
+   "level": 30,
+   "school": "Death",
+   "object": "Jewel-ST-Talent-Spell-Death03",
+   "type": "Spell",
+   "effect": "Spell",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2964.webp"
+  },
+  {
+   "id": 1360701,
+   "n": "Steal Health Talent Onyx",
+   "level": 25,
+   "school": "Death",
+   "object": "Jewel-ST-Talent-Spell-Death05",
+   "type": "Spell",
+   "effect": "Spell",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2964.webp"
+  },
+  {
+   "id": 1360739,
+   "n": "The Deer Knight Rises Onyx",
+   "level": 15,
+   "school": "Death",
+   "object": "Jewel-ST-Talent-Spell-DeerKnight",
+   "type": "Spell",
+   "effect": "Spell",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2964.webp"
+  },
+  {
+   "id": 1360723,
+   "n": "Blade of Fire Ruby",
+   "level": 15,
+   "school": "Fire",
+   "object": "Jewel-ST-Talent-Spell-Fire03",
+   "type": "Spell",
+   "effect": "Spell",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2965.webp"
+  },
+  {
+   "id": 1360733,
+   "n": "Blazing Oak Ruby",
+   "level": 15,
+   "school": "Fire",
+   "object": "Jewel-ST-Talent-Spell-TreantFire",
+   "type": "Spell",
+   "effect": "Spell",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2965.webp"
+  },
+  {
+   "id": 1360702,
+   "n": "Elf on Fire Ruby",
+   "level": 15,
+   "school": "Fire",
+   "object": "Jewel-ST-Talent-Spell-Fire01",
+   "type": "Spell",
+   "effect": "Spell",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2965.webp"
+  },
+  {
+   "id": 1360740,
+   "n": "Get Sunbird Ruby",
+   "level": 15,
+   "school": "Fire",
+   "object": "Jewel-ST-Talent-Spell-Fire04",
+   "type": "Spell",
+   "effect": "Spell",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2965.webp"
+  },
+  {
+   "id": 1360713,
+   "n": "Power-Taker Ruby",
+   "level": 25,
+   "school": "Fire",
+   "object": "Jewel-ST-Talent-Spell-Fire02",
+   "type": "Spell",
+   "effect": "Spell",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2965.webp"
+  },
+  {
+   "id": 1360742,
+   "n": "Pyrosaurus Rex Ruby",
+   "level": 42,
+   "school": "Fire",
+   "object": "Jewel-ST-Talent-Spell-Firezilla",
+   "type": "Spell",
+   "effect": "Spell",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2965.webp"
+  },
+  {
+   "id": 1360741,
+   "n": "Screen Ruby",
+   "level": 38,
+   "school": "Fire",
+   "object": "Jewel-ST-Talent-Spell-Fire05",
+   "type": "Spell",
+   "effect": "Spell",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2965.webp"
+  },
+  {
+   "id": 1360703,
+   "n": "Bad Snowman Sapphire",
+   "level": 15,
+   "school": "Ice",
+   "object": "Jewel-ST-Talent-Spell-Ice01",
+   "type": "Spell",
+   "effect": "Spell",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2966.webp"
+  },
+  {
+   "id": 1360714,
+   "n": "Blade of Ice Sapphire",
+   "level": 38,
+   "school": "Ice",
+   "object": "Jewel-ST-Talent-Spell-Ice02",
+   "type": "Spell",
+   "effect": "Spell",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2966.webp"
+  },
+  {
+   "id": 1360766,
+   "n": "Blizzard Lizard Sapphire",
+   "level": 42,
+   "school": "Ice",
+   "object": "Jewel-ST-Talent-Spell-Icezilla",
+   "type": "Spell",
+   "effect": "Spell",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2966.webp"
+  },
+  {
+   "id": 1360744,
+   "n": "Crystallize Sapphire",
+   "level": 18,
+   "school": "Ice",
+   "object": "Jewel-ST-Talent-Spell-IceArmor",
+   "type": "Spell",
+   "effect": "Spell",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2966.webp"
+  },
+  {
+   "id": 1360736,
+   "n": "Rage of Winter Sapphire",
+   "level": 26,
+   "school": "Ice",
+   "object": "Jewel-ST-Talent-Spell-Blizzard",
+   "type": "Spell",
+   "effect": "Spell",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2966.webp"
+  },
+  {
+   "id": 1360724,
+   "n": "SnowBorn Sapphire",
+   "level": 26,
+   "school": "Ice",
+   "object": "Jewel-ST-Talent-Spell-Ice03",
+   "type": "Spell",
+   "effect": "Spell",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2966.webp"
+  },
+  {
+   "id": 1360735,
+   "n": "Time Skip Sapphire",
+   "level": 30,
+   "school": "Ice",
+   "object": "Jewel-ST-Talent-Spell-BlindingLight",
+   "type": "Spell",
+   "effect": "Spell",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2966.webp"
+  },
+  {
+   "id": 1360743,
+   "n": "Tower Shield Sapphire",
+   "level": 16,
+   "school": "Ice",
+   "object": "Jewel-ST-Talent-Spell-Ice04",
+   "type": "Spell",
+   "effect": "Spell",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2966.webp"
+  },
+  {
+   "id": 1360725,
+   "n": "Blade of Life Jade",
+   "level": 20,
+   "school": "Life",
+   "object": "Jewel-ST-Talent-Spell-Life03",
+   "type": "Spell",
+   "effect": "Spell",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2967.webp"
+  },
+  {
+   "id": 1360752,
+   "n": "Brown Recluse Jade",
+   "level": 15,
+   "school": "Life",
+   "object": "Jewel-ST-Talent-Spell-SpiderLife01",
+   "type": "Spell",
+   "effect": "Spell",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2967.webp"
+  },
+  {
+   "id": 1360765,
+   "n": "Greensleeves Jade",
+   "level": 38,
+   "school": "Life",
+   "object": "Jewel-ST-Talent-Spell-Dryad",
+   "type": "Spell",
+   "effect": "Spell",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2967.webp"
+  },
+  {
+   "id": 1360715,
+   "n": "Heart o'Pixie Jade",
+   "level": 15,
+   "school": "Life",
+   "object": "Jewel-ST-Talent-Spell-Life02",
+   "type": "Spell",
+   "effect": "Spell",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2967.webp"
+  },
+  {
+   "id": 1360745,
+   "n": "Spartan Jade",
+   "level": 35,
+   "school": "Life",
+   "object": "Jewel-ST-Talent-Spell-LegionShield",
+   "type": "Spell",
+   "effect": "Spell",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2967.webp"
+  },
+  {
+   "id": 1360746,
+   "n": "Spirit Armor Jade",
+   "level": 16,
+   "school": "Life",
+   "object": "Jewel-ST-Talent-Spell-Life04",
+   "type": "Spell",
+   "effect": "Spell",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2967.webp"
+  },
+  {
+   "id": 1360704,
+   "n": "Sprite Time Jade",
+   "level": 15,
+   "school": "Life",
+   "object": "Jewel-ST-Talent-Spell-Life01",
+   "type": "Spell",
+   "effect": "Spell",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2967.webp"
+  },
+  {
+   "id": 1360762,
+   "n": "Boss Toad Peridot",
+   "level": 22,
+   "school": "Myth",
+   "object": "Jewel-ST-Talent-Spell-StreetSweeper",
+   "type": "Spell",
+   "effect": "Spell",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2968.webp"
+  },
+  {
+   "id": 1360716,
+   "n": "Buff Minion Talent Peridot",
+   "level": 15,
+   "school": "Myth",
+   "object": "Jewel-ST-Talent-Spell-Myth02",
+   "type": "Spell",
+   "effect": "Spell",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2968.webp"
+  },
+  {
+   "id": 1360747,
+   "n": "Bullheaded Peridot",
+   "level": 33,
+   "school": "Myth",
+   "object": "Jewel-ST-Talent-Spell-Minotaur01",
+   "type": "Spell",
+   "effect": "Spell",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2968.webp"
+  },
+  {
+   "id": 1360737,
+   "n": "Button Tom Peridot",
+   "level": 15,
+   "school": "Myth",
+   "object": "Jewel-ST-Talent-Spell-CatThug",
+   "type": "Spell",
+   "effect": "Spell",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2968.webp"
+  },
+  {
+   "id": 1360726,
+   "n": "Go Humongo Peridot",
+   "level": 22,
+   "school": "Myth",
+   "object": "Jewel-ST-Talent-Spell-Myth03",
+   "type": "Spell",
+   "effect": "Spell",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2968.webp"
+  },
+  {
+   "id": 1360705,
+   "n": "Mend Minion Talent Peridot",
+   "level": 23,
+   "school": "Myth",
+   "object": "Jewel-ST-Talent-Spell-Myth01",
+   "type": "Spell",
+   "effect": "Spell",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2968.webp"
+  },
+  {
+   "id": 1360748,
+   "n": "PierceMonger Peridot",
+   "level": 50,
+   "school": "Myth",
+   "object": "Jewel-ST-Talent-Spell-Myth04",
+   "type": "Spell",
+   "effect": "Spell",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2968.webp"
+  },
+  {
+   "id": 1360706,
+   "n": "Big Sparky Amethyst",
+   "level": 15,
+   "school": "Storm",
+   "object": "Jewel-ST-Talent-Spell-Storm01",
+   "type": "Spell",
+   "effect": "Spell",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2971.webp"
+  },
+  {
+   "id": 1360717,
+   "n": "Blade Flurry Amethyst",
+   "level": 15,
+   "school": "Storm",
+   "object": "Jewel-ST-Talent-Spell-Storm02",
+   "type": "Spell",
+   "effect": "Spell",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2971.webp"
+  },
+  {
+   "id": 1360759,
+   "n": "Disarmament Amethyst",
+   "level": 15,
+   "school": "Storm",
+   "object": "Jewel-ST-Talent-Spell-Storm04",
+   "type": "Spell",
+   "effect": "Spell",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2971.webp"
+  },
+  {
+   "id": 1360727,
+   "n": "Storm-Tooth Amethyst",
+   "level": 15,
+   "school": "Storm",
+   "object": "Jewel-ST-Talent-Spell-Storm03",
+   "type": "Spell",
+   "effect": "Spell",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2971.webp"
+  },
+  {
+   "id": 1360760,
+   "n": "Stormclaw Amethyst",
+   "level": 15,
+   "school": "Storm",
+   "object": "Jewel-ST-Talent-Spell-StormCat",
+   "type": "Spell",
+   "effect": "Spell",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2971.webp"
+  },
+  {
+   "id": 1360761,
+   "n": "Thunder Lizard Amethyst",
+   "level": 42,
+   "school": "Storm",
+   "object": "Jewel-ST-Talent-Spell-Stormzilla",
+   "type": "Spell",
+   "effect": "Spell",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2971.webp"
+  },
+  {
+   "id": 1360623,
+   "n": "Stun Recalcitrant Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-StunResistance-02",
+   "type": "Stun Resist",
+   "effect": "StunResistance",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360610,
+   "n": "Stun Resistant Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-StunResistance-01",
+   "type": "Stun Resist",
+   "effect": "StunResistance",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1369582,
+   "n": "Accelerated Learner Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-Combat-PetXP02",
+   "type": "Talent",
+   "effect": "Combat",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360671,
+   "n": "Big Boost Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-Boost-Self02",
+   "type": "Talent",
+   "effect": "Boost",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360641,
+   "n": "Boost Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-Boost-Self01",
+   "type": "Talent",
+   "effect": "Boost",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360632,
+   "n": "Dawdle Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-Boost-Front01",
+   "type": "Talent",
+   "effect": "Boost",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360678,
+   "n": "Delay Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-Boost-All01",
+   "type": "Talent",
+   "effect": "Boost",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360650,
+   "n": "Freeze Frame Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-Boost-Behind02",
+   "type": "Talent",
+   "effect": "Boost",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1369583,
+   "n": "Great Learner Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-Combat-PetXP03",
+   "type": "Talent",
+   "effect": "Combat",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360812,
+   "n": "Halt Leader Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-Boost-Leader02",
+   "type": "Talent",
+   "effect": "Boost",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1363077,
+   "n": "Harvest Helper Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-Combat-GardeningXP01",
+   "type": "Talent",
+   "effect": "Combat",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360823,
+   "n": "Mega-Boost Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-Boost-Self03",
+   "type": "Talent",
+   "effect": "Boost",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1363078,
+   "n": "Quick Learner Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-Combat-PetXP01",
+   "type": "Talent",
+   "effect": "Combat",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360665,
+   "n": "Slow Leader Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-Boost-Leader01",
+   "type": "Talent",
+   "effect": "Boost",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360628,
+   "n": "Slow Motion Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-Boost-Behind01",
+   "type": "Talent",
+   "effect": "Boost",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360656,
+   "n": "Slowpoke Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-Boost-Front02",
+   "type": "Talent",
+   "effect": "Boost",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360684,
+   "n": "Stop Leader Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-Boost-Leader03",
+   "type": "Talent",
+   "effect": "Boost",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360694,
+   "n": "Super Delay Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-Boost-All02",
+   "type": "Talent",
+   "effect": "Boost",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360796,
+   "n": "Ultra Boost Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-Boost-Self04",
+   "type": "Talent",
+   "effect": "Boost",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360793,
+   "n": "Ally Dragonblade Citrine",
+   "level": 15,
+   "school": "Balance",
+   "object": "Jewel-ST-Talent-CombatAlly-Dragonblade",
+   "type": "Talent",
+   "effect": "CombatAlly",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2963.webp"
+  },
+  {
+   "id": 1360792,
+   "n": "Ally Elemental Shield Citrine",
+   "level": 15,
+   "school": "Balance",
+   "object": "Jewel-ST-Talent-CombatAlly-ElementalShield",
+   "type": "Talent",
+   "effect": "CombatAlly",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2963.webp"
+  },
+  {
+   "id": 1360787,
+   "n": "Ally Precision Citrine",
+   "level": 15,
+   "school": "Balance",
+   "object": "Jewel-ST-Talent-CombatAlly-Precision",
+   "type": "Talent",
+   "effect": "CombatAlly",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2963.webp"
+  },
+  {
+   "id": 1360791,
+   "n": "Ally Spirit Shield Citrine",
+   "level": 15,
+   "school": "Balance",
+   "object": "Jewel-ST-Talent-CombatAlly-SpiritShield",
+   "type": "Talent",
+   "effect": "CombatAlly",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2963.webp"
+  },
+  {
+   "id": 1483001,
+   "n": "Balanceblade Citrine",
+   "level": 15,
+   "school": "Balance",
+   "object": "Jewel-ST-Talent-Combat-Balanceblade",
+   "type": "Talent",
+   "effect": "Combat",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2963.webp"
+  },
+  {
+   "id": 1360783,
+   "n": "Ally Dream Shield Onyx",
+   "level": 15,
+   "school": "Death",
+   "object": "Jewel-ST-Talent-CombatAlly-DreamShield",
+   "type": "Talent",
+   "effect": "CombatAlly",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2964.webp"
+  },
+  {
+   "id": 1360790,
+   "n": "Ally Glacial Shield Ruby",
+   "level": 15,
+   "school": "Fire",
+   "object": "Jewel-ST-Talent-CombatAlly-GlacialShield",
+   "type": "Talent",
+   "effect": "CombatAlly",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2965.webp"
+  },
+  {
+   "id": 1360786,
+   "n": "Ally Stun Block Sapphire",
+   "level": 15,
+   "school": "Ice",
+   "object": "Jewel-ST-Talent-CombatAlly-StunBlock",
+   "type": "Talent",
+   "effect": "CombatAlly",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2966.webp"
+  },
+  {
+   "id": 1360784,
+   "n": "Ally Tower Shield Sapphire",
+   "level": 15,
+   "school": "Ice",
+   "object": "Jewel-ST-Talent-CombatAlly-TowerShield",
+   "type": "Talent",
+   "effect": "CombatAlly",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2966.webp"
+  },
+  {
+   "id": 1360785,
+   "n": "Ally Volcanic Shield Sapphire",
+   "level": 15,
+   "school": "Ice",
+   "object": "Jewel-ST-Talent-CombatAlly-VolcanicShield",
+   "type": "Talent",
+   "effect": "CombatAlly",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2966.webp"
+  },
+  {
+   "id": 1483000,
+   "n": "Guardian Wall Sapphire",
+   "level": 15,
+   "school": "Ice",
+   "object": "Jewel-ST-Talent-Combat-TowerShield",
+   "type": "Talent",
+   "effect": "Combat",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2966.webp"
+  },
+  {
+   "id": 1360788,
+   "n": "Ally Legend Shield Jade",
+   "level": 15,
+   "school": "Life",
+   "object": "Jewel-ST-Talent-CombatAlly-LegendShield",
+   "type": "Talent",
+   "effect": "CombatAlly",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2967.webp"
+  },
+  {
+   "id": 1481459,
+   "n": "Fairy Friend Jade",
+   "level": 15,
+   "school": "Life",
+   "object": "Jewel-ST-Talent-Combat-Heal01",
+   "type": "Talent",
+   "effect": "Combat",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2967.webp"
+  },
+  {
+   "id": 1688319,
+   "n": "Spritely Jade",
+   "level": 15,
+   "school": "Life",
+   "object": "Jewel-ST-Talent-Combat-Heal02",
+   "type": "Talent",
+   "effect": "Combat",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2967.webp"
+  },
+  {
+   "id": 1549476,
+   "n": "Unicorn Jade",
+   "level": 15,
+   "school": "Life",
+   "object": "Jewel-ST-Talent-Combat-MassHeal01",
+   "type": "Talent",
+   "effect": "Combat",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2967.webp"
+  },
+  {
+   "id": 1360789,
+   "n": "Ally Ether Shield Peridot",
+   "level": 15,
+   "school": "Myth",
+   "object": "Jewel-ST-Talent-CombatAlly-EtherShield",
+   "type": "Talent",
+   "effect": "CombatAlly",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2968.webp"
+  },
+  {
+   "id": 1360782,
+   "n": "Ally Thermic Shield Amethyst",
+   "level": 15,
+   "school": "Storm",
+   "object": "Jewel-ST-Talent-CombatAlly-ThermicShield",
+   "type": "Talent",
+   "effect": "CombatAlly",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2971.webp"
+  },
+  {
+   "id": 1692733,
+   "n": "Energizing Battery Amethyst",
+   "level": 15,
+   "school": "Storm",
+   "object": "Jewel-ST-Talent-Combat-HealingCurrent",
+   "type": "Talent",
+   "effect": "Combat",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2971.webp"
+  },
+  {
+   "id": 1360804,
+   "n": "Baffle Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-RmvJump-Behind02",
+   "type": "Utility",
+   "effect": "RmvJump",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360624,
+   "n": "Banana Peel Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-ObBanana01",
+   "type": "Utility",
+   "effect": "ObBanana01",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360801,
+   "n": "Bananas! Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-ObBanana02",
+   "type": "Utility",
+   "effect": "ObBanana02",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360658,
+   "n": "Befuddle Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-RmvDuck-Front01",
+   "type": "Utility",
+   "effect": "RmvDuck",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360637,
+   "n": "Big Downer Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-RmvBuff-Leader01",
+   "type": "Utility",
+   "effect": "RmvBuff",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360649,
+   "n": "Big Drain Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-ModMrl-Behind02",
+   "type": "Utility",
+   "effect": "ModMrl",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360663,
+   "n": "Big Exhaust Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-ModMrl-Leader02",
+   "type": "Utility",
+   "effect": "ModMrl",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360822,
+   "n": "Big Hurry Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-ModRate-Self02",
+   "type": "Utility",
+   "effect": "ModRate",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360818,
+   "n": "Big Rally Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-ModCheerCost02",
+   "type": "Utility",
+   "effect": "ModCheerCost02",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360820,
+   "n": "Big Recovery Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-ModMrlJump-Self02",
+   "type": "Utility",
+   "effect": "ModMrlJump",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360664,
+   "n": "Big-Check Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-ModRate-Leader02",
+   "type": "Utility",
+   "effect": "ModRate",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360802,
+   "n": "Bombardier Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-ObBomb02",
+   "type": "Utility",
+   "effect": "ObBomb02",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360625,
+   "n": "Bomber Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-ObBomb01",
+   "type": "Utility",
+   "effect": "ObBomb01",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360695,
+   "n": "Bummer Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-StealMrl-All01",
+   "type": "Utility",
+   "effect": "StealMrl",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360696,
+   "n": "Catch Leader Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-LaneLock-Leader02",
+   "type": "Utility",
+   "effect": "LaneLock",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360683,
+   "n": "Catch Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-LaneLock-Leader01",
+   "type": "Utility",
+   "effect": "LaneLock",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360638,
+   "n": "Charge Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-ModMrl-Self01",
+   "type": "Utility",
+   "effect": "ModMrl",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360670,
+   "n": "Charge Up Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-ModMrl-Self02",
+   "type": "Utility",
+   "effect": "ModMrl",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360636,
+   "n": "Check Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-ModRate-Leader01",
+   "type": "Utility",
+   "effect": "ModRate",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360666,
+   "n": "Clay Post Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-ModCheer-Clay01",
+   "type": "Utility",
+   "effect": "ModCheer",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360642,
+   "n": "Clear Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-RmvDebuff-Self01",
+   "type": "Utility",
+   "effect": "RmvDebuff",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360662,
+   "n": "Clear Path Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-LaneChange-Leader01",
+   "type": "Utility",
+   "effect": "LaneChange",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360647,
+   "n": "Dead End Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-ObBarrier01",
+   "type": "Utility",
+   "effect": "ObBarrier01",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360673,
+   "n": "Deplete Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-ModMrl-All01",
+   "type": "Utility",
+   "effect": "ModMrl",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360667,
+   "n": "Dirt Post Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-ModCheer-Dirt01",
+   "type": "Utility",
+   "effect": "ModCheer",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360813,
+   "n": "Disconcert Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-RmvDuck-Leader01",
+   "type": "Utility",
+   "effect": "RmvDuck",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360652,
+   "n": "Distract Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-RmvDuck-Behind01",
+   "type": "Utility",
+   "effect": "RmvDuck",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360634,
+   "n": "Downer Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-RmvBuff-Front01",
+   "type": "Utility",
+   "effect": "RmvBuff",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360627,
+   "n": "Drain Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-ModMrl-Behind01",
+   "type": "Utility",
+   "effect": "ModMrl",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360807,
+   "n": "Dumbfound Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-RmvDuck-Front02",
+   "type": "Utility",
+   "effect": "RmvDuck",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360681,
+   "n": "Eat My Dirt Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-LaneLock-Behind02",
+   "type": "Utility",
+   "effect": "LaneLock",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360803,
+   "n": "Eat My Dust Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-LaneLock-Behind01",
+   "type": "Utility",
+   "effect": "LaneLock",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360635,
+   "n": "Exhaust Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-ModMrl-Leader01",
+   "type": "Utility",
+   "effect": "ModMrl",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360811,
+   "n": "Exhausted Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-ModMrl-Leader03",
+   "type": "Utility",
+   "effect": "ModMrl",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360685,
+   "n": "Flummox Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-RmvJump-Leader02",
+   "type": "Utility",
+   "effect": "RmvJump",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360668,
+   "n": "Grass Post Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-ModCheer-Grass01",
+   "type": "Utility",
+   "effect": "ModCheer",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360690,
+   "n": "Huge Rally Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-ModCheerCost03",
+   "type": "Utility",
+   "effect": "ModCheerCost03",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360672,
+   "n": "Hurry Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-ModRate-Self01",
+   "type": "Utility",
+   "effect": "ModRate",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360646,
+   "n": "Killjoy Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-RmvBuff-All01",
+   "type": "Utility",
+   "effect": "RmvBuff",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360661,
+   "n": "Leech Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-StealMrl-Front01",
+   "type": "Utility",
+   "effect": "StealMrl",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360806,
+   "n": "Lock Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-LaneLock-Front01",
+   "type": "Utility",
+   "effect": "LaneLock",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360697,
+   "n": "Mega Hurry Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-ModRate-Self04",
+   "type": "Utility",
+   "effect": "ModRate",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360693,
+   "n": "Mega-Deplete Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-ModMrl-All02",
+   "type": "Utility",
+   "effect": "ModMrl",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360810,
+   "n": "Mega-Leech Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-StealMrl-Front02",
+   "type": "Utility",
+   "effect": "StealMrl",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360675,
+   "n": "Mega-Upset Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-ModInst-All02",
+   "type": "Utility",
+   "effect": "ModInst",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360630,
+   "n": "Move It! Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-LaneChange-Front01",
+   "type": "Utility",
+   "effect": "LaneChange",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360800,
+   "n": "Musical Lane Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-LaneChange-All01",
+   "type": "Utility",
+   "effect": "LaneChange",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360653,
+   "n": "Mute Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-RmvCheer-Behind01",
+   "type": "Utility",
+   "effect": "RmvCheer",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360692,
+   "n": "No Passing Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-LaneLock-All01",
+   "type": "Utility",
+   "effect": "LaneLock",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360648,
+   "n": "Oil Slick Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-ObSlick01",
+   "type": "Utility",
+   "effect": "ObSlick01",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360633,
+   "n": "Overtake Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-ModRate-Front01",
+   "type": "Utility",
+   "effect": "ModRate",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360654,
+   "n": "Perplex Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-RmvJump-Behind01",
+   "type": "Utility",
+   "effect": "RmvJump",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360808,
+   "n": "Pipe Down! Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-RmvCheer-Front02",
+   "type": "Utility",
+   "effect": "RmvCheer",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360669,
+   "n": "Rally Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-ModCheerCost01",
+   "type": "Utility",
+   "effect": "ModCheerCost01",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360639,
+   "n": "Recovery Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-ModMrlJump-Self01",
+   "type": "Utility",
+   "effect": "ModMrlJump",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360821,
+   "n": "Restorative Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-ModMrlDuck-Self02",
+   "type": "Utility",
+   "effect": "ModMrlDuck",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360640,
+   "n": "Restore Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-ModMrlDuck-Self01",
+   "type": "Utility",
+   "effect": "ModMrlDuck",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360816,
+   "n": "Sap Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-StealMrl-Leader01",
+   "type": "Utility",
+   "effect": "StealMrl",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360626,
+   "n": "Scoot Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-LaneChange-Behind01",
+   "type": "Utility",
+   "effect": "LaneChange",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360814,
+   "n": "Shh! Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-RmvCheer-Leader01",
+   "type": "Utility",
+   "effect": "RmvCheer",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360686,
+   "n": "Shush! Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-RmvCheer-Leader02",
+   "type": "Utility",
+   "effect": "RmvCheer",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360659,
+   "n": "Silence Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-RmvCheer-Front01",
+   "type": "Utility",
+   "effect": "RmvCheer",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360631,
+   "n": "Siphon Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-ModMrl-Front01",
+   "type": "Utility",
+   "effect": "ModMrl",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360655,
+   "n": "Siphonizer Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-ModMrl-Front02",
+   "type": "Utility",
+   "effect": "ModMrl",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360679,
+   "n": "Slick-n-Slide Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-ObSlick02",
+   "type": "Utility",
+   "effect": "ObSlick02",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360824,
+   "n": "Spiffy-Pop Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-Teleport01",
+   "type": "Utility",
+   "effect": "Teleport01",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360629,
+   "n": "Stall Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-ModRate-Behind01",
+   "type": "Utility",
+   "effect": "ModRate",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360680,
+   "n": "Stonewall Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-ObBarrier02",
+   "type": "Utility",
+   "effect": "ObBarrier02",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360809,
+   "n": "Stumble On Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-RmvJump-Front02",
+   "type": "Utility",
+   "effect": "RmvJump",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360660,
+   "n": "Stumble Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-RmvJump-Front01",
+   "type": "Utility",
+   "effect": "RmvJump",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360815,
+   "n": "Stupefy Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-RmvJump-Leader01",
+   "type": "Utility",
+   "effect": "RmvJump",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360691,
+   "n": "Super Hurry Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-ModRate-Self03",
+   "type": "Utility",
+   "effect": "ModRate",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360687,
+   "n": "Super-Dizzy Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-RmvDuck-Leader02",
+   "type": "Utility",
+   "effect": "RmvDuck",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360682,
+   "n": "Super-Lock Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-LaneLock-Front02",
+   "type": "Utility",
+   "effect": "LaneLock",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360657,
+   "n": "Super-Pass Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-ModRate-Front02",
+   "type": "Utility",
+   "effect": "ModRate",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360688,
+   "n": "Super-Sap Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-StealMrl-Leader02",
+   "type": "Utility",
+   "effect": "StealMrl",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360651,
+   "n": "Super-Stall Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-ModRate-Behind02",
+   "type": "Utility",
+   "effect": "ModRate",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360819,
+   "n": "Supercharge Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-ModMrl-Self03",
+   "type": "Utility",
+   "effect": "ModMrl",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360805,
+   "n": "Think Fast! Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-RmvDuck-Behind02",
+   "type": "Utility",
+   "effect": "RmvDuck",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360799,
+   "n": "Ultra Charge Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-ModMrl-Self04",
+   "type": "Utility",
+   "effect": "ModMrl",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360794,
+   "n": "Ultra Exhaustion Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-ModMrl-Leader04",
+   "type": "Utility",
+   "effect": "ModMrl",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360798,
+   "n": "Ultra Hurry Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-ModRate-Self05",
+   "type": "Utility",
+   "effect": "ModRate",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360797,
+   "n": "Ultra Mute Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-RmvCheer-Behind02",
+   "type": "Utility",
+   "effect": "RmvCheer",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360795,
+   "n": "Ultra Rally Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-ModCheerCost04",
+   "type": "Utility",
+   "effect": "ModCheerCost04",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360644,
+   "n": "Upset Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-ModInst-All01",
+   "type": "Utility",
+   "effect": "ModInst",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360645,
+   "n": "Weaken Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-ModDrv-All01",
+   "type": "Utility",
+   "effect": "ModDrv",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360676,
+   "n": "Weakenizer Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-ModDrv-All02",
+   "type": "Utility",
+   "effect": "ModDrv",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  },
+  {
+   "id": 1360825,
+   "n": "Wisp Bonus Opal",
+   "level": 15,
+   "school": "Any",
+   "object": "Jewel-ST-Talent-Wisp-Bonus01",
+   "type": "Utility",
+   "effect": "Wisp",
+   "icon": "https://assets.wizard404.com/787971/Data/GameData/_Shared/WorldData/GUI/EquipmentIcons/Equipment_Complete_Color47_Index_2969.webp"
+  }
+ ]
+}
