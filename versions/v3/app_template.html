@@ -1442,6 +1442,11 @@ function syncTabs(){
     b.classList.toggle('on', +b.dataset.t === state.typeIndex));
 }
 
+// Item.acq is an index into DATA.acqStrings; fall back to old string data.
+function acqText(it){
+  const value = it?.acq;
+  return typeof value === 'number' ? (DATA.acqStrings?.[value] || '') : (value || '');
+}
 function srcTags(it){
   const out = [], full = [];
   for (let b = 0; b < SOURCES.length; b++){
@@ -1456,7 +1461,7 @@ function srcTags(it){
   const pvp = it.pvp
     ? ` <span class="pvptag" title="PvP-only item">PvP</span>`
     : '';
-  const tip = [full.join(', ') || 'No source', it.acq || ''].filter(Boolean).join('\n');
+  const tip = [full.join(', ') || 'No source', acqText(it)].filter(Boolean).join('\n');
   return `<span title="${escAttr(tip)}">${out.join(' ')}</span>${badge}${pvp}`;
 }
 function renderGemList(){
@@ -2381,7 +2386,7 @@ function petAttributeBonuses(){
 function petTalentInfo(t){
   if (!t) return '';
   const stats = (t.stats || []).map(s => `+${s.value} ${s.stat_name}`).join(' · ');
-  const effects = (t.effects || []).map(e => e.effect_name).filter(Boolean).join(' · ');
+  const effects = (t.effects || []).map(e => typeof e === 'string' ? e : e.effect_name).filter(Boolean).join(' · ');
   const power = t.power?.power_description || '';
   return [stats, effects, power].filter(Boolean).join(' · ');
 }

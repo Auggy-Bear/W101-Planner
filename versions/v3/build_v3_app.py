@@ -190,6 +190,9 @@ def main():
     print(f'wizard404 sets: {len(sets)}')
 
     items = []
+    # Acquisition text repeats across thousands of items; store it once.
+    acq_strings = []
+    acq_index = {}
     seen_name = set()
     dropped = 0
     for record in overlay.records:
@@ -225,7 +228,11 @@ def main():
             'badge:pvp' in record.get('flags', set()),
         )
         item['src'] = mask
-        item['acq'] = acquisition_detail(detail, mobs)
+        acq = acquisition_detail(detail, mobs)
+        if acq not in acq_index:
+            acq_index[acq] = len(acq_strings)
+            acq_strings.append(acq)
+        item['acq'] = acq_index[acq]
         item['md'] = len(mobs)
         item['w'] = worlds
         item['tr'] = 1 if 'flag_notrade' not in record.get('flags', set()) else 0
@@ -322,8 +329,13 @@ def main():
                 'r': talent.get('rank'),
                 'd': talent.get('description') or '',
                 'stats': talent.get('max_stat_list') or [],
-                'effects': talent.get('effect_list') or [],
-                'power': talent.get('pet_power_info'),
+                'effects': [e.get('effect_name') for e in (talent.get('effect_list') or []) if e.get('effect_name')],
+                'power': (
+                    {
+                        'power_description': talent['pet_power_info'].get('power_description') or '',
+                        'power_display_name': talent['pet_power_info'].get('power_display_name') or '',
+                    } if talent.get('pet_power_info') else None
+                ),
             })
     print(f'pet talents: {len(pet_talents)}')
     data = {
@@ -342,6 +354,7 @@ def main():
         'gems': json.load(open(args.gems, encoding='utf-8')),
         'pins': json.load(open(args.pins, encoding='utf-8')),
         'items': items,
+        'acqStrings': acq_strings,
         'charAssets': char_assets,
         'petTalents': pet_talents,
         'petJewels': pet_jewels,
